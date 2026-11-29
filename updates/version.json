@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.1.6",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.6/UP-v1.1.6.apk",
-  "changelog": "打印卷每道题后留 5 行浅色横线答题区，打印出来直接在纸上写；一道题加答题区不跨页。"
+  "versionCode": 21,
+  "versionName": "1.1.7",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.7/UP-v1.1.7.apk",
+  "changelog": "通义千问改走业务空间自己的推理域名，解决新密钥报 403；报错提示分 401/403 说明原因。"
 }
