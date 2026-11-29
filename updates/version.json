@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.1.8",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.8/UP-v1.1.8.apk",
-  "changelog": "通义千问换成在售的 Qwen3-VL-Plus 模型（原 qwen2.5-vl-72b-instruct 已下架，报 403）。"
+  "versionCode": 23,
+  "versionName": "1.1.9",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.9/UP-v1.1.9.apk",
+  "changelog": "判卷讲解排版：固定分段格式，小节标题加粗变绿，每题得分加粗，不确定处标琥珀色。"
 }
