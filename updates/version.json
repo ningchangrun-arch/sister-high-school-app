@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.1.9",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.9/UP-v1.1.9.apk",
-  "changelog": "判卷讲解排版：固定分段格式，小节标题加粗变绿，每题得分加粗，不确定处标琥珀色。"
+  "versionCode": 24,
+  "versionName": "1.1.10",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.10/UP-v1.1.10.apk",
+  "changelog": "判卷乱码修复：AI改用纯文字写数学符号（向量AB、≠），并加了一层兜底清理，残留的LaTeX符号自动转成文字。"
 }
