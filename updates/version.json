@@ -1,6 +1,1 @@
-{
-  "versionCode": 25,
-  "versionName": "1.1.11",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.11/UP-v1.1.11.apk",
-  "changelog": "修复判卷闪退：LaTeX清理正则的括号转义问题已修正，并加了兜底，排版失败也不会闪退。"
-}
+{"apkUrl":"https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.12/UP-v1.1.12.apk","changelog":"内容全部填齐：高考3500词+作文高频词、课本单元词释义、985张配图、3504个单词发音；同步已接通LeanCloud（需在设置里填应用凭证）。","versionCode":26,"versionName":"1.1.12"}
