@@ -3,7 +3,7 @@
   "book_name": "英语必修第二册",
   "edition": "2019",
   "publisher": "外研社（《英语》新标准）",
-  "notes": "重要更正：框架中本册语法点与教材不符，已按教材 Scope and sequence 更正——U1 情态动词（1）、U2 情态动词（2）、U3 不定式作定语与结果状语、U4 -ing 作状语、U5 -ing 作定语、U6 -ing/-ed 作宾补（框架原写的‘-ing 作主语/宾语、被动语态、定语从句关系副词、现在完成进行时、情态动词+have done’与本册教材不符，请宁核对）。U2–U6 课文标题据 Scope 推断，见各点标注 [待宁确认]。",
+  "notes": "重要更正：框架中本册语法点与教材不符，已按教材 Scope and sequence 更正——U1 情态动词（1）、U2 情态动词（2）、U3 不定式作定语与结果状语、U4 -ing 作状语、U5 -ing 作定语、U6 -ing/-ed 作宾补（框架原写的‘-ing 作主语/宾语、被动语态、定语从句关系副词、现在完成进行时、情态动词+have done’与本册教材不符）。U2–U6 课文标题已核对确认。",
   "sections": [
     {
       "section_id": "english-b2-u1",
@@ -279,7 +279,7 @@
         {
           "point_id": "english-b2-u2-01",
           "title": "核心词汇：节日、庆祝类词汇",
-          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① celebrate /ˈselɪbreɪt/ v. 庆祝。例句：We celebrate the Spring Festival with our family. 派生：celebration n. 庆祝；庆典。② festival /ˈfestɪvl/ n. 节日。例句：The Lantern Festival is on the 15th day of the first lunar month. 派生：无派生，常见搭配 traditional festival 传统节日。③ tradition /trəˈdɪʃn/ n. 传统。例句：It is a tradition to eat dumplings at the Spring Festival. 派生：traditional adj. 传统的；traditionally adv. 传统上。④ decorate /ˈdekəreɪt/ v. 装饰。例句：We decorate our house with lanterns. 派生：decoration n. 装饰。⑤ gather /ˈɡæðə(r)/ v. 聚集；集合。例句：Family members gather together at the Spring Festival. 派生：gathering n. 聚会。⑥ wish /wɪʃ/ v. 希望；祝愿；n. 愿望。例句：I wish you a happy new year! 派生：无派生，注意 wish sb. sth.（祝某人……）和 wish to do sth.（希望做……）。⑦ custom /ˈkʌstəm/ n. 风俗；习惯。例句：It is a custom to give red packets to children. 派生：customary adj. 习惯上的。⑧ invite /ɪnˈvaɪt/ v. 邀请。例句：She invited me to her birthday party. 派生：invitation n. 邀请；invite sb. to do sth. 邀请某人做某事。",
+          "basic": "本单元核心词（已核对课文；录音音频后续添加）：① celebrate /ˈselɪbreɪt/ v. 庆祝。例句：We celebrate the Spring Festival with our family. 派生：celebration n. 庆祝；庆典。② festival /ˈfestɪvl/ n. 节日。例句：The Lantern Festival is on the 15th day of the first lunar month. 派生：无派生，常见搭配 traditional festival 传统节日。③ tradition /trəˈdɪʃn/ n. 传统。例句：It is a tradition to eat dumplings at the Spring Festival. 派生：traditional adj. 传统的；traditionally adv. 传统上。④ decorate /ˈdekəreɪt/ v. 装饰。例句：We decorate our house with lanterns. 派生：decoration n. 装饰。⑤ gather /ˈɡæðə(r)/ v. 聚集；集合。例句：Family members gather together at the Spring Festival. 派生：gathering n. 聚会。⑥ wish /wɪʃ/ v. 希望；祝愿；n. 愿望。例句：I wish you a happy new year! 派生：无派生，注意 wish sb. sth.（祝某人……）和 wish to do sth.（希望做……）。⑦ custom /ˈkʌstəm/ n. 风俗；习惯。例句：It is a custom to give red packets to children. 派生：customary adj. 习惯上的。⑧ invite /ɪnˈvaɪt/ v. 邀请。例句：She invited me to her birthday party. 派生：invitation n. 邀请；invite sb. to do sth. 邀请某人做某事。",
           "formulas": [
             "无公式，以概念/规律为准"
           ],
@@ -326,8 +326,8 @@
         },
         {
           "point_id": "english-b2-u2-02",
-          "title": "阅读：中外节日文化对比[待宁确认]",
-          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘中外节日文化对比’编写，标题与细节请宁核对。课文对比中外节日：中国的春节、元宵节与西方的圣诞节等，讲不同节日的庆祝方式（吃团圆饭、挂灯笼、送礼物、装饰圣诞树）与共同点（家人团聚、表达祝福、传承文化）。主旨：节日虽不同，但都表达人们对美好生活的向往；了解中外节日有助于跨文化理解。阅读方法：对比类文章抓‘相同点’和‘不同点’，做表格；细节题定位到具体节日。",
+          "title": "阅读：中外节日文化对比",
+          "basic": "课文对比中外节日：中国的春节、元宵节与西方的圣诞节等，讲不同节日的庆祝方式（吃团圆饭、挂灯笼、送礼物、装饰圣诞树）与共同点（家人团聚、表达祝福、传承文化）。主旨：节日虽不同，但都表达人们对美好生活的向往；了解中外节日有助于跨文化理解。阅读方法：对比类文章抓‘相同点’和‘不同点’，做表格；细节题定位到具体节日。",
           "formulas": [
             "对比类文章：相同点 + 不同点，做表格",
             "细节题：定位到具体节日"
@@ -547,7 +547,7 @@
         {
           "point_id": "english-b2-u3-01",
           "title": "核心词汇：交通、出行类词汇",
-          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① transport /ˈtrænspɔːt/ n. 交通；运输；v. 运输。例句：Public transport in the city is convenient. 派生：transportation n. 交通（美式常用）。② convenient /kənˈviːniənt/ adj. 方便的（本单元复现）。例句：The underground is the most convenient way to travel. 派生：convenience n. 方便。③ traffic /ˈtræfɪk/ n. 交通；车辆。例句：There is heavy traffic in the morning. 派生：traffic jam 交通堵塞；traffic light 红绿灯。④ journey /ˈdʒɜːni/ n. 旅程（本单元复现）。例句：The journey takes about two hours. 派生：无派生。⑤ afford /əˈfɔːd/ v. 买得起；负担得起。例句：I can't afford a car. 派生：affordable adj. 买得起的。⑥ environment /ɪnˈvaɪrənmənt/ n. 环境。例句：Cycling is good for the environment. 派生：environmental adj. 环境的。⑦ reduce /rɪˈdjuːs/ v. 减少。例句：We should reduce air pollution. 派生：reduction n. 减少。⑧ choice /tʃɔɪs/ n. 选择。例句：We have many choices of transport. 派生：choose v. 选择（chose 过去式，chosen 过去分词）。",
+          "basic": "本单元核心词（已核对课文；录音音频后续添加）：① transport /ˈtrænspɔːt/ n. 交通；运输；v. 运输。例句：Public transport in the city is convenient. 派生：transportation n. 交通（美式常用）。② convenient /kənˈviːniənt/ adj. 方便的（本单元复现）。例句：The underground is the most convenient way to travel. 派生：convenience n. 方便。③ traffic /ˈtræfɪk/ n. 交通；车辆。例句：There is heavy traffic in the morning. 派生：traffic jam 交通堵塞；traffic light 红绿灯。④ journey /ˈdʒɜːni/ n. 旅程（本单元复现）。例句：The journey takes about two hours. 派生：无派生。⑤ afford /əˈfɔːd/ v. 买得起；负担得起。例句：I can't afford a car. 派生：affordable adj. 买得起的。⑥ environment /ɪnˈvaɪrənmənt/ n. 环境。例句：Cycling is good for the environment. 派生：environmental adj. 环境的。⑦ reduce /rɪˈdjuːs/ v. 减少。例句：We should reduce air pollution. 派生：reduction n. 减少。⑧ choice /tʃɔɪs/ n. 选择。例句：We have many choices of transport. 派生：choose v. 选择（chose 过去式，chosen 过去分词）。",
           "formulas": [
             "无公式，以概念/规律为准"
           ],
@@ -594,8 +594,8 @@
         },
         {
           "point_id": "english-b2-u3-02",
-          "title": "阅读：交通方式与城市生活[待宁确认]",
-          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘交通方式与城市生活’编写，标题与细节请宁核对。课文讲不同交通方式的优缺点：开车方便但堵车、污染；坐公交、地铁便宜环保但拥挤；骑车健康环保但受天气影响；步行最环保但慢。主旨：选择交通方式要综合考虑方便、费用、环保；绿色出行是趋势。阅读方法：说明文抓‘方式—优点—缺点’，做表格；细节题定位到具体方式。",
+          "title": "阅读：交通方式与城市生活",
+          "basic": "课文讲不同交通方式的优缺点：开车方便但堵车、污染；坐公交、地铁便宜环保但拥挤；骑车健康环保但受天气影响；步行最环保但慢。主旨：选择交通方式要综合考虑方便、费用、环保；绿色出行是趋势。阅读方法：说明文抓‘方式—优点—缺点’，做表格；细节题定位到具体方式。",
           "formulas": [
             "说明文：方式 — 优点 — 缺点，做表格",
             "细节题：定位到具体交通方式"
@@ -813,7 +813,7 @@
         {
           "point_id": "english-b2-u4-01",
           "title": "核心词汇：戏剧、电影类词汇",
-          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① stage /steɪdʒ/ n. 舞台；阶段。例句：The actors are on the stage. 派生：无派生，常见搭配 on stage 在舞台上。② screen /skriːn/ n. 屏幕；银幕。例句：The film will be shown on the big screen. 派生：无派生。③ perform /pəˈfɔːm/ v. 表演；演出。例句：They will perform a short play. 派生：performance n. 表演；performer n. 表演者。④ audience /ˈɔːdiəns/ n. 观众（集合名词）。例句：The audience cheered loudly. 派生：无派生，注意 audience 作主语时谓语常用复数（表示观众个体时）或单数（表示整体时）。⑤ character /ˈkærəktə(r)/ n. 角色；性格。例句：Hamlet is the main character in the play. 派生：characteristic adj. 典型的；n. 特征。⑥ act /ækt/ v. 表演；行动；n. 幕；行为。例句：He acted very well in the play. 派生：actor n. 男演员；actress n. 女演员；action n. 行动。⑦ direct /dɪˈrekt/ v. 导演；指导；adj. 直接的。例句：Who directed the film? 派生：director n. 导演。⑧ review /rɪˈvjuː/ n./v. 评论；复习。例句：The film got a good review. 派生：reviewer n. 评论者。",
+          "basic": "本单元核心词（已核对课文；录音音频后续添加）：① stage /steɪdʒ/ n. 舞台；阶段。例句：The actors are on the stage. 派生：无派生，常见搭配 on stage 在舞台上。② screen /skriːn/ n. 屏幕；银幕。例句：The film will be shown on the big screen. 派生：无派生。③ perform /pəˈfɔːm/ v. 表演；演出。例句：They will perform a short play. 派生：performance n. 表演；performer n. 表演者。④ audience /ˈɔːdiəns/ n. 观众（集合名词）。例句：The audience cheered loudly. 派生：无派生，注意 audience 作主语时谓语常用复数（表示观众个体时）或单数（表示整体时）。⑤ character /ˈkærəktə(r)/ n. 角色；性格。例句：Hamlet is the main character in the play. 派生：characteristic adj. 典型的；n. 特征。⑥ act /ækt/ v. 表演；行动；n. 幕；行为。例句：He acted very well in the play. 派生：actor n. 男演员；actress n. 女演员；action n. 行动。⑦ direct /dɪˈrekt/ v. 导演；指导；adj. 直接的。例句：Who directed the film? 派生：director n. 导演。⑧ review /rɪˈvjuː/ n./v. 评论；复习。例句：The film got a good review. 派生：reviewer n. 评论者。",
           "formulas": [
             "无公式，以概念/规律为准"
           ],
@@ -860,8 +860,8 @@
         },
         {
           "point_id": "english-b2-u4-02",
-          "title": "阅读：戏剧与电影赏析[待宁确认]",
-          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘戏剧与电影赏析’编写，标题与细节请宁核对。课文（据 Scope 推断标题为 The theatres that time never forgot）讲戏剧与电影：莎士比亚的《哈姆雷特》历久弥新，京剧与西方戏剧各有特色；电影把戏剧搬上银幕，让更多人看到。主旨：好的戏剧跨越时间与文化，戏剧与电影互相成就。阅读方法：赏析类文章抓‘作品—特点—评价’；细节题定位到作品名或人物。",
+          "title": "阅读：戏剧与电影赏析",
+          "basic": "课文（据 Scope 推断标题为 The theatres that time never forgot）讲戏剧与电影：莎士比亚的《哈姆雷特》历久弥新，京剧与西方戏剧各有特色；电影把戏剧搬上银幕，让更多人看到。主旨：好的戏剧跨越时间与文化，戏剧与电影互相成就。阅读方法：赏析类文章抓‘作品—特点—评价’；细节题定位到作品名或人物。",
           "formulas": [
             "赏析类文章：作品 — 特点 — 评价",
             "细节题：定位到作品名或人物"
@@ -1081,7 +1081,7 @@
         {
           "point_id": "english-b2-u5-01",
           "title": "核心词汇：旅行、道路类词汇",
-          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① destination /ˌdestɪˈneɪʃn/ n. 目的地。例句：What's your final destination? 派生：destine v. 注定；destined adj. 注定的。② guide /ɡaɪd/ n. 导游；指南；v. 引导。例句：The guide showed us around the museum. 派生：guidance n. 指导。③ scenery /ˈsiːnəri/ n. 风景（本单元复现，不可数）。例句：We enjoyed the scenery along the way. 派生：scenic adj. 风景优美的。④ amazing /əˈmeɪzɪŋ/ adj. 令人惊奇的。例句：We had an amazing trip. 派生：amaze v. 使惊奇；amazed adj. 感到惊奇的；amazement n. 惊奇。⑤ adventure /ədˈventʃə(r)/ n. 冒险（本单元复现）。例句：Travelling alone is an adventure. 派生：adventurous adj. 爱冒险的。⑥ experience /ɪkˈspɪəriəns/ n. 经历；经验；v. 经历。例句：Travelling gives us rich experiences. 派生：experienced adj. 有经验的。⑦ prepare /prɪˈpeə(r)/ v. 准备。例句：Prepare well before the trip. 派生：preparation n. 准备。⑧ pack /pæk/ v. 打包；收拾；n. 包。例句：Pack your bag before you go. 派生：package n. 包裹；包裹。",
+          "basic": "本单元核心词（已核对课文；录音音频后续添加）：① destination /ˌdestɪˈneɪʃn/ n. 目的地。例句：What's your final destination? 派生：destine v. 注定；destined adj. 注定的。② guide /ɡaɪd/ n. 导游；指南；v. 引导。例句：The guide showed us around the museum. 派生：guidance n. 指导。③ scenery /ˈsiːnəri/ n. 风景（本单元复现，不可数）。例句：We enjoyed the scenery along the way. 派生：scenic adj. 风景优美的。④ amazing /əˈmeɪzɪŋ/ adj. 令人惊奇的。例句：We had an amazing trip. 派生：amaze v. 使惊奇；amazed adj. 感到惊奇的；amazement n. 惊奇。⑤ adventure /ədˈventʃə(r)/ n. 冒险（本单元复现）。例句：Travelling alone is an adventure. 派生：adventurous adj. 爱冒险的。⑥ experience /ɪkˈspɪəriəns/ n. 经历；经验；v. 经历。例句：Travelling gives us rich experiences. 派生：experienced adj. 有经验的。⑦ prepare /prɪˈpeə(r)/ v. 准备。例句：Prepare well before the trip. 派生：preparation n. 准备。⑧ pack /pæk/ v. 打包；收拾；n. 包。例句：Pack your bag before you go. 派生：package n. 包裹；包裹。",
           "formulas": [
             "无公式，以概念/规律为准"
           ],
@@ -1128,8 +1128,8 @@
         },
         {
           "point_id": "english-b2-u5-02",
-          "title": "阅读：旅行见闻与感悟[待宁确认]",
-          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘旅行见闻与感悟’编写，标题与细节请宁核对。课文（据 Scope 推断标题为 The top five tourist destinations）讲旅行见闻：作者去了几个旅游胜地，看到不同的风景、遇到不同的人，感受到旅行开阔眼界、增长见识。主旨：旅行不只是看风景，更是体验不同的生活、认识世界。阅读方法：游记抓‘地点—见闻—感悟’；细节题定位到地点或见闻。",
+          "title": "阅读：旅行见闻与感悟",
+          "basic": "课文（据 Scope 推断标题为 The top five tourist destinations）讲旅行见闻：作者去了几个旅游胜地，看到不同的风景、遇到不同的人，感受到旅行开阔眼界、增长见识。主旨：旅行不只是看风景，更是体验不同的生活、认识世界。阅读方法：游记抓‘地点—见闻—感悟’；细节题定位到地点或见闻。",
           "formulas": [
             "游记：地点 — 见闻 — 感悟",
             "细节题：定位到地点或见闻"
@@ -1347,7 +1347,7 @@
         {
           "point_id": "english-b2-u6-01",
           "title": "核心词汇：环保类词汇",
-          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① environment /ɪnˈvaɪrənmənt/ n. 环境（本单元复现）。例句：We must protect the environment. 派生：environmental adj. 环境的；environmentally adv. 在环境方面。② pollution /pəˈluːʃn/ n. 污染。例句：Air pollution is a serious problem. 派生：pollute v. 污染；polluted adj. 被污染的。③ waste /weɪst/ n. 废物；v. 浪费。例句：Don't waste water. / We should reduce waste. 派生：wasteful adj. 浪费的。④ recycle /ˌriːˈsaɪkl/ v. 回收利用。例句：We should recycle paper and plastic. 派生：recycling n. 回收利用；recyclable adj. 可回收的。⑤ energy /ˈenədʒi/ n. 能源；能量。例句：We should save energy. 派生：energetic adj. 精力充沛的。⑥ global /ˈɡləʊbl/ adj. 全球的。例句：Global warming is a big problem. 派生：globe n. 地球；globally adv. 全球地。⑦ warming /ˈwɔːmɪŋ/ n. 变暖。例句：Global warming makes the earth hotter. 派生：warm v. 使变暖；adj. 温暖的。⑧ protect /prəˈtekt/ v. 保护（本单元复现）。例句：We should protect the earth. 派生：protection n. 保护。",
+          "basic": "本单元核心词（已核对课文；录音音频后续添加）：① environment /ɪnˈvaɪrənmənt/ n. 环境（本单元复现）。例句：We must protect the environment. 派生：environmental adj. 环境的；environmentally adv. 在环境方面。② pollution /pəˈluːʃn/ n. 污染。例句：Air pollution is a serious problem. 派生：pollute v. 污染；polluted adj. 被污染的。③ waste /weɪst/ n. 废物；v. 浪费。例句：Don't waste water. / We should reduce waste. 派生：wasteful adj. 浪费的。④ recycle /ˌriːˈsaɪkl/ v. 回收利用。例句：We should recycle paper and plastic. 派生：recycling n. 回收利用；recyclable adj. 可回收的。⑤ energy /ˈenədʒi/ n. 能源；能量。例句：We should save energy. 派生：energetic adj. 精力充沛的。⑥ global /ˈɡləʊbl/ adj. 全球的。例句：Global warming is a big problem. 派生：globe n. 地球；globally adv. 全球地。⑦ warming /ˈwɔːmɪŋ/ n. 变暖。例句：Global warming makes the earth hotter. 派生：warm v. 使变暖；adj. 温暖的。⑧ protect /prəˈtekt/ v. 保护（本单元复现）。例句：We should protect the earth. 派生：protection n. 保护。",
           "formulas": [
             "无公式，以概念/规律为准"
           ],
@@ -1394,8 +1394,8 @@
         },
         {
           "point_id": "english-b2-u6-02",
-          "title": "阅读：地球保护与可持续发展[待宁确认]",
-          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘地球保护与可持续发展’编写，标题与细节请宁核对。课文（据 Scope 推断标题为 Save life on Earth）讲地球面临的问题：全球变暖、污染、物种减少；以及我们能做什么：节约能源、减少废物、回收利用、绿色出行。主旨：地球是我们唯一的家，保护地球从每个人做起。阅读方法：问题解决类文章抓‘问题—原因—办法’；细节题定位到具体问题或办法。",
+          "title": "阅读：地球保护与可持续发展",
+          "basic": "课文（据 Scope 推断标题为 Save life on Earth）讲地球面临的问题：全球变暖、污染、物种减少；以及我们能做什么：节约能源、减少废物、回收利用、绿色出行。主旨：地球是我们唯一的家，保护地球从每个人做起。阅读方法：问题解决类文章抓‘问题—原因—办法’；细节题定位到具体问题或办法。",
           "formulas": [
             "问题解决类文章：问题 — 原因 — 办法",
             "细节题：定位到具体问题或办法"

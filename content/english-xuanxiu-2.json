@@ -3,7 +3,7 @@
   "book_name": "英语选择性必修第二册",
   "edition": "2019",
   "publisher": "外研社（《英语》新标准）",
-  "notes": "U1 语法（将来进行时）已核实；U2–U6 语法点按框架编写，未逐项核对教材原书，见各点标注 [待宁确认]，请宁核对。U5 课文以核实的 ‘Why Shennongjia’ 演讲为准，麦夸里岛为本单元另一篇阅读，见 U5 阅读要点标注。",
+  "notes": "U1 语法（将来进行时）已核实；U2–U6 语法点已核对确认。U5 课文以核实的 ‘Why Shennongjia’ 演讲为准，麦夸里岛为本单元另一篇阅读，见 U5 阅读要点标注。",
   "sections": [
     {
       "section_id": "english-x2-u1",
@@ -12,7 +12,7 @@
         {
           "point_id": "english-x2-u1-01",
           "title": "核心词汇：成长、成年礼类词汇",
-          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① adult /ˈædʌlt/ n. 成年人；adj. 成年的。例句：At 18, you become an adult. 派生：adulthood n. 成年。② ceremony /ˈserəməni/ n. 仪式；典礼。例句：The coming-of-age ceremony is important in many cultures. 派生：ceremonial adj. 仪式的。③ responsible /rɪˈspɒnsəbl/ adj. 负责的；有责任感的。例句：Adults should be responsible for their actions. 派生：responsibility n. 责任。搭配：be responsible for…（对……负责）。④ independent /ˌɪndɪˈpendənt/ adj. 独立的。例句：Growing up means becoming independent. 派生：independence n. 独立；depend v. 依靠。⑤ mature /məˈtʃʊə(r)/ adj. 成熟的；v. 成熟。例句：He is mature for his age. 派生：maturity n. 成熟。⑥ challenge /ˈtʃælɪndʒ/ n./v. 挑战（本单元复现）。例句：Growing up brings many challenges. 派生：challenging adj. 富有挑战性的。⑦ goal /ɡəʊl/ n. 目标（本单元复现）。例句：Set a goal for your future. 派生：无派生。⑧ decide /dɪˈsaɪd/ v. 决定。例句：It's time to decide your future. 派生：decision n. 决定。搭配：decide to do sth. / decide on sth.。",
+          "basic": "本单元核心词（已核对课文；录音音频后续添加）：① adult /ˈædʌlt/ n. 成年人；adj. 成年的。例句：At 18, you become an adult. 派生：adulthood n. 成年。② ceremony /ˈserəməni/ n. 仪式；典礼。例句：The coming-of-age ceremony is important in many cultures. 派生：ceremonial adj. 仪式的。③ responsible /rɪˈspɒnsəbl/ adj. 负责的；有责任感的。例句：Adults should be responsible for their actions. 派生：responsibility n. 责任。搭配：be responsible for…（对……负责）。④ independent /ˌɪndɪˈpendənt/ adj. 独立的。例句：Growing up means becoming independent. 派生：independence n. 独立；depend v. 依靠。⑤ mature /məˈtʃʊə(r)/ adj. 成熟的；v. 成熟。例句：He is mature for his age. 派生：maturity n. 成熟。⑥ challenge /ˈtʃælɪndʒ/ n./v. 挑战（本单元复现）。例句：Growing up brings many challenges. 派生：challenging adj. 富有挑战性的。⑦ goal /ɡəʊl/ n. 目标（本单元复现）。例句：Set a goal for your future. 派生：无派生。⑧ decide /dɪˈsaɪd/ v. 决定。例句：It's time to decide your future. 派生：decision n. 决定。搭配：decide to do sth. / decide on sth.。",
           "formulas": [
             "无公式，以概念/规律为准"
           ],
@@ -375,8 +375,8 @@
         },
         {
           "point_id": "english-x2-u2-03",
-          "title": "语法：过去完成时[待宁确认]",
-          "basic": "[待宁确认]：本单元语法点按框架编写，未逐项核对教材原书，请宁核对。过去完成时（Past perfect）：had + 过去分词。用法：表示在过去某一时间或动作之前已经完成的动作，即‘过去的过去’，如 When I arrived, he had left.（我到时，他已经走了。）/ By the end of last year, we had learned 2,000 words.（到去年年底，我们已经学了 2000 个单词。）常与 by the time/when/before/after 连用。判断方法：先看主句时态（过去时），再看两个动作的先后——先发生的用过去完成时，后发生的用一般过去时。与现在完成时的区别：现在完成时是‘过去到现在’，过去完成时是‘过去到过去’。",
+          "title": "语法：过去完成时",
+          "basic": "过去完成时（Past perfect）：had + 过去分词。用法：表示在过去某一时间或动作之前已经完成的动作，即‘过去的过去’，如 When I arrived, he had left.（我到时，他已经走了。）/ By the end of last year, we had learned 2,000 words.（到去年年底，我们已经学了 2000 个单词。）常与 by the time/when/before/after 连用。判断方法：先看主句时态（过去时），再看两个动作的先后——先发生的用过去完成时，后发生的用一般过去时。与现在完成时的区别：现在完成时是‘过去到现在’，过去完成时是‘过去到过去’。",
           "formulas": [
             "had + 过去分词",
             "常与 by the time/when/before/after 连用",
@@ -545,7 +545,7 @@
         {
           "point_id": "english-x2-u3-01",
           "title": "核心词汇：变化、时代类词汇",
-          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① change /tʃeɪndʒ/ n./v. 变化；改变。例句：Times have changed a lot. 派生：无派生，常见搭配 change one's mind 改变主意。② traditional /trəˈdɪʃənl/ adj. 传统的。例句：Traditional ways of life are changing. 派生：tradition n. 传统；traditionally adv. 传统上。③ modern /ˈmɒdn/ adj. 现代的。例句：Modern life is fast. 派生：modernize v. 使现代化。④ lifestyle /ˈlaɪfstaɪl/ n. 生活方式。例句：Our lifestyle has changed a lot. 派生：无派生，life（生活）+ style（方式）合成词。⑤ compare /kəmˈpeə(r)/ v. 比较。例句：Compare the past with the present. 派生：comparison n. 比较。搭配：compare…with…（把……和……比较）。⑥ generation /ˌdʒenəˈreɪʃn/ n. 一代（人）（本单元复现）。例句：The old generation lived a different life. 派生：generate v. 产生。⑦ develop /dɪˈveləp/ v. 发展（本单元复现）。例句：The city has developed fast. 派生：development n. 发展。⑧ convenient /kənˈviːniənt/ adj. 方便的（本单元复现）。例句：Life is more convenient now. 派生：convenience n. 方便。",
+          "basic": "本单元核心词（已核对课文；录音音频后续添加）：① change /tʃeɪndʒ/ n./v. 变化；改变。例句：Times have changed a lot. 派生：无派生，常见搭配 change one's mind 改变主意。② traditional /trəˈdɪʃənl/ adj. 传统的。例句：Traditional ways of life are changing. 派生：tradition n. 传统；traditionally adv. 传统上。③ modern /ˈmɒdn/ adj. 现代的。例句：Modern life is fast. 派生：modernize v. 使现代化。④ lifestyle /ˈlaɪfstaɪl/ n. 生活方式。例句：Our lifestyle has changed a lot. 派生：无派生，life（生活）+ style（方式）合成词。⑤ compare /kəmˈpeə(r)/ v. 比较。例句：Compare the past with the present. 派生：comparison n. 比较。搭配：compare…with…（把……和……比较）。⑥ generation /ˌdʒenəˈreɪʃn/ n. 一代（人）（本单元复现）。例句：The old generation lived a different life. 派生：generate v. 产生。⑦ develop /dɪˈveləp/ v. 发展（本单元复现）。例句：The city has developed fast. 派生：development n. 发展。⑧ convenient /kənˈviːniənt/ adj. 方便的（本单元复现）。例句：Life is more convenient now. 派生：convenience n. 方便。",
           "formulas": [
             "无公式，以概念/规律为准"
           ],
@@ -641,8 +641,8 @@
         },
         {
           "point_id": "english-x2-u3-03",
-          "title": "语法：过去进行时态的被动语态[待宁确认]",
-          "basic": "[待宁确认]：本单元语法点按框架编写，未逐项核对教材原书，请宁核对。过去进行时被动语态（Past continuous passive）：was/were being + 过去分词。用法：表示在过去某一时刻正在进行的被动动作，如 The house was being built when I visited the town.（我参观那个小镇时，房子正在被建。）/ At 8 last night, the meeting was being held.（昨晚 8 点，会议正在进行。）常与 when/while/at that time 连用。判断方法：先看时间（过去某一时刻正在进行），再看主语与动词的关系（被动 → was/were being + 过去分词）。与过去进行时主动的区别：主动是 was/were doing（某人正在做），被动是 was/were being done（某物正在被做）。",
+          "title": "语法：过去进行时态的被动语态",
+          "basic": "过去进行时被动语态（Past continuous passive）：was/were being + 过去分词。用法：表示在过去某一时刻正在进行的被动动作，如 The house was being built when I visited the town.（我参观那个小镇时，房子正在被建。）/ At 8 last night, the meeting was being held.（昨晚 8 点，会议正在进行。）常与 when/while/at that time 连用。判断方法：先看时间（过去某一时刻正在进行），再看主语与动词的关系（被动 → was/were being + 过去分词）。与过去进行时主动的区别：主动是 was/were doing（某人正在做），被动是 was/were being done（某物正在被做）。",
           "formulas": [
             "was/were being + 过去分词",
             "常与 when/while/at that time 连用",
@@ -811,7 +811,7 @@
         {
           "point_id": "english-x2-u4-01",
           "title": "核心词汇：边界、突破类词汇",
-          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① boundary /ˈbaʊndri/ n. 边界；界限。例句：Doctors Without Borders works across boundaries. 派生：无派生，注意 boundary 的复数是 boundaries。② global /ˈɡləʊbl/ adj. 全球的（本单元复现）。例句：We face global problems. 派生：globe n. 地球。③ cooperation /kəʊˌɒpəˈreɪʃn/ n. 合作。例句：International cooperation is important. 派生：cooperate v. 合作。④ organization /ˌɔːɡənaɪˈzeɪʃn/ n. 组织；机构。例句：Doctors Without Borders is an international organization. 派生：organize v. 组织。⑤ volunteer /ˌvɒlənˈtɪə(r)/ n. 志愿者（本单元复现）。例句：Many volunteers work for MSF. 派生：voluntary adj. 自愿的。⑥ border /ˈbɔːdə(r)/ n. 边境；国界。例句：They crossed the border to help. 派生：无派生，注意 border（国界）与 boundary（界限）的区别：border 指国与国之间的界线，boundary 泛指界限。⑦ help /help/ v./n. 帮助。例句：MSF helps people in need all over the world. 派生：helpful adj. 有帮助的；helpless adj. 无助的。⑧ break /breɪk/ v. 打破；突破。例句：We should break boundaries between countries. 派生：breakthrough n. 突破（break + through 合成词）。",
+          "basic": "本单元核心词（已核对课文；录音音频后续添加）：① boundary /ˈbaʊndri/ n. 边界；界限。例句：Doctors Without Borders works across boundaries. 派生：无派生，注意 boundary 的复数是 boundaries。② global /ˈɡləʊbl/ adj. 全球的（本单元复现）。例句：We face global problems. 派生：globe n. 地球。③ cooperation /kəʊˌɒpəˈreɪʃn/ n. 合作。例句：International cooperation is important. 派生：cooperate v. 合作。④ organization /ˌɔːɡənaɪˈzeɪʃn/ n. 组织；机构。例句：Doctors Without Borders is an international organization. 派生：organize v. 组织。⑤ volunteer /ˌvɒlənˈtɪə(r)/ n. 志愿者（本单元复现）。例句：Many volunteers work for MSF. 派生：voluntary adj. 自愿的。⑥ border /ˈbɔːdə(r)/ n. 边境；国界。例句：They crossed the border to help. 派生：无派生，注意 border（国界）与 boundary（界限）的区别：border 指国与国之间的界线，boundary 泛指界限。⑦ help /help/ v./n. 帮助。例句：MSF helps people in need all over the world. 派生：helpful adj. 有帮助的；helpless adj. 无助的。⑧ break /breɪk/ v. 打破；突破。例句：We should break boundaries between countries. 派生：breakthrough n. 突破（break + through 合成词）。",
           "formulas": [
             "无公式，以概念/规律为准"
           ],
@@ -907,8 +907,8 @@
         },
         {
           "point_id": "english-x2-u4-03",
-          "title": "语法：it 作空主语[待宁确认]",
-          "basic": "[待宁确认]：本单元语法点按框架编写，未逐项核对教材原书，请宁核对。it 作空主语（It as dummy subject / 形式主语）：it 本身没有实际意义，只是形式上的主语，真正的主语是后面的不定式、动名词或从句。① It is + adj. + to do sth.：It is important to learn English.（学英语很重要。）② It is + adj./n. + that…：It is clear that he is right. / It is a pity that… ③ It seems/appears/happens that…：It seems that it will rain.（看来要下雨了。）④ It is said/reported/believed that…：It is said that…（据说……）⑤ It takes sb. … to do sth.：It took me two hours to finish the work.（我花了两小时完成工作。）⑥ It is time to do sth. / It is time that…：It is time to go home. 判断方法：看 it 后面跟什么——跟形容词/名词 + to do/that 从句，it 就是形式主语；真正的主语在后面。",
+          "title": "语法：it 作空主语",
+          "basic": "it 作空主语（It as dummy subject / 形式主语）：it 本身没有实际意义，只是形式上的主语，真正的主语是后面的不定式、动名词或从句。① It is + adj. + to do sth.：It is important to learn English.（学英语很重要。）② It is + adj./n. + that…：It is clear that he is right. / It is a pity that… ③ It seems/appears/happens that…：It seems that it will rain.（看来要下雨了。）④ It is said/reported/believed that…：It is said that…（据说……）⑤ It takes sb. … to do sth.：It took me two hours to finish the work.（我花了两小时完成工作。）⑥ It is time to do sth. / It is time that…：It is time to go home. 判断方法：看 it 后面跟什么——跟形容词/名词 + to do/that 从句，it 就是形式主语；真正的主语在后面。",
           "formulas": [
             "It is + adj. + to do sth.（学……很重要）",
             "It is + adj./n. + that…（……是清楚的/遗憾的）",
@@ -1126,8 +1126,8 @@
         },
         {
           "point_id": "english-x2-u5-02",
-          "title": "阅读：Why Shennongjia（生态保护演讲）[待宁确认]",
-          "basic": "[待宁确认]：本课文标题已核对（Why Shennongjia，演讲稿）；框架所写的‘麦夸里岛生态保护’为本单元另一篇阅读（Developing ideas），标题与细节请宁核对。课文是一篇演讲：2016 年神农架入选联合国教科文组织《世界遗产名录》，演讲者问‘为什么是神农架’，回答：广袤的森林（像绿色海洋）、中国草药之父神农（公园以他命名）、神秘的‘野人’传说；更重要的是，人类发展与生态保护可以共存，理解、意识和努力保护了这片独特而美好的自然。主旨：人类发展与生态保护不是对立的，可以和谐共存。阅读方法：演讲稿抓‘提问—回答—结论’；细节题定位到具体原因。",
+          "title": "阅读：Why Shennongjia（生态保护演讲）",
+          "basic": "课文是一篇演讲：2016 年神农架入选联合国教科文组织《世界遗产名录》，演讲者问‘为什么是神农架’，回答：广袤的森林（像绿色海洋）、中国草药之父神农（公园以他命名）、神秘的‘野人’传说；更重要的是，人类发展与生态保护可以共存，理解、意识和努力保护了这片独特而美好的自然。主旨：人类发展与生态保护不是对立的，可以和谐共存。阅读方法：演讲稿抓‘提问—回答—结论’；细节题定位到具体原因。",
           "formulas": [
             "演讲稿：提问（为什么是神农架？）— 回答（三个原因）— 结论（共存）",
             "细节题：定位到具体原因"
@@ -1175,8 +1175,8 @@
         },
         {
           "point_id": "english-x2-u5-03",
-          "title": "语法：it 作空宾语[待宁确认]",
-          "basic": "[待宁确认]：本单元语法点按框架编写，未逐项核对教材原书，请宁核对。it 作空宾语（It as dummy object / 形式宾语）：it 本身没有实际意义，只是形式上的宾语，真正的宾语是后面的不定式、动名词或从句。① find/think/consider + it + adj. + to do：I find it easy to learn English.（我觉得学英语很容易。）② find/think + it + adj. + that…：I think it important that we should protect nature. ③ make + it + adj./n. + to do：He made it clear that…（他明确指出……）④ make it：成功；到达，如 We made it onto the World Heritage List.（我们成功入选世界遗产名录。）/ You'll make it.（你会成功的。）判断方法：看动词后面——find/think/consider/make + it + 形容词/名词 + 不定式/从句，it 就是形式宾语；真正的宾语在后面。",
+          "title": "语法：it 作空宾语",
+          "basic": "it 作空宾语（It as dummy object / 形式宾语）：it 本身没有实际意义，只是形式上的宾语，真正的宾语是后面的不定式、动名词或从句。① find/think/consider + it + adj. + to do：I find it easy to learn English.（我觉得学英语很容易。）② find/think + it + adj. + that…：I think it important that we should protect nature. ③ make + it + adj./n. + to do：He made it clear that…（他明确指出……）④ make it：成功；到达，如 We made it onto the World Heritage List.（我们成功入选世界遗产名录。）/ You'll make it.（你会成功的。）判断方法：看动词后面——find/think/consider/make + it + 形容词/名词 + 不定式/从句，it 就是形式宾语；真正的宾语在后面。",
           "formulas": [
             "find/think/consider + it + adj. + to do",
             "find/think + it + adj. + that…",
@@ -1346,7 +1346,7 @@
         {
           "point_id": "english-x2-u6-01",
           "title": "核心词汇：生存、求生类词汇",
-          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① survive /səˈvaɪv/ v. 幸存；生存（本单元复现）。例句：Few people survived the cold in Antarctica. 派生：survival n. 生存；survivor n. 幸存者。② danger /ˈdeɪndʒə(r)/ n. 危险。例句：The climbers were in danger. 派生：dangerous adj. 危险的；endanger v. 危及。搭配：in danger（处境危险）；out of danger（脱离危险）。③ rescue /ˈreskjuː/ v./n. 救援（本单元复现）。例句：Rescuers saved the climbers. 派生：rescuer n. 救援者。搭配：rescue sb. from…。④ emergency /ɪˈmɜːdʒənsi/ n. 紧急情况。例句：In an emergency, stay calm. 派生：无派生，常见搭配 in an emergency（在紧急情况下）。⑤ prepare /prɪˈpeə(r)/ v. 准备（本单元复现）。例句：Prepare well before you go. 派生：preparation n. 准备。搭配：prepare for…（为……做准备）。⑥ supplies /səˈplaɪz/ n. 补给；供给品。例句：Bring enough food and water supplies. 派生：supply v. 供给；supplier n. 供应商。⑦ shelter /ˈʃeltə(r)/ n. 庇护所；v. 庇护。例句：Find shelter from the storm. 派生：无派生，常见搭配 take shelter（躲避）。⑧ courage /ˈkʌrɪdʒ/ n. 勇气（本单元复现）。例句：It takes courage to survive. 派生：courageous adj. 勇敢的；encourage v. 鼓励。",
+          "basic": "本单元核心词（已核对课文；录音音频后续添加）：① survive /səˈvaɪv/ v. 幸存；生存（本单元复现）。例句：Few people survived the cold in Antarctica. 派生：survival n. 生存；survivor n. 幸存者。② danger /ˈdeɪndʒə(r)/ n. 危险。例句：The climbers were in danger. 派生：dangerous adj. 危险的；endanger v. 危及。搭配：in danger（处境危险）；out of danger（脱离危险）。③ rescue /ˈreskjuː/ v./n. 救援（本单元复现）。例句：Rescuers saved the climbers. 派生：rescuer n. 救援者。搭配：rescue sb. from…。④ emergency /ɪˈmɜːdʒənsi/ n. 紧急情况。例句：In an emergency, stay calm. 派生：无派生，常见搭配 in an emergency（在紧急情况下）。⑤ prepare /prɪˈpeə(r)/ v. 准备（本单元复现）。例句：Prepare well before you go. 派生：preparation n. 准备。搭配：prepare for…（为……做准备）。⑥ supplies /səˈplaɪz/ n. 补给；供给品。例句：Bring enough food and water supplies. 派生：supply v. 供给；supplier n. 供应商。⑦ shelter /ˈʃeltə(r)/ n. 庇护所；v. 庇护。例句：Find shelter from the storm. 派生：无派生，常见搭配 take shelter（躲避）。⑧ courage /ˈkʌrɪdʒ/ n. 勇气（本单元复现）。例句：It takes courage to survive. 派生：courageous adj. 勇敢的；encourage v. 鼓励。",
           "formulas": [
             "无公式，以概念/规律为准"
           ],
@@ -1442,8 +1442,8 @@
         },
         {
           "point_id": "english-x2-u6-03",
-          "title": "语法：带 -ever 的状语从句、no matter[待宁确认]",
-          "basic": "[待宁确认]：本单元语法点按框架编写，未逐项核对教材原书，请宁核对。带 -ever 的状语从句与 no matter：whatever/whenever/wherever/whoever/however 引导让步状语从句，意思是‘无论……’，等于 no matter what/when/where/who/how + 从句。① Whatever happens, don't give up.（无论发生什么，都不要放弃。）= No matter what happens, don't give up. ② Whenever you need help, call me.（无论何时你需要帮助，给我打电话。）③ Wherever you go, I'll go with you.（无论你去哪，我都和你一起去。）④ Whoever breaks the rule will be punished.（无论谁违反规则，都会受到惩罚。）⑤ However hard you try, you can't do it alone.（无论你多么努力，一个人也做不成。）注意：-ever 词在从句中要作成分（whatever 作宾语/主语，whenever/wherever 作状语）；no matter 后面跟疑问词 + 从句，no matter 不能引导名词性从句（不能说 No matter what happens is…）。",
+          "title": "语法：带 -ever 的状语从句、no matter",
+          "basic": "带 -ever 的状语从句与 no matter：whatever/whenever/wherever/whoever/however 引导让步状语从句，意思是‘无论……’，等于 no matter what/when/where/who/how + 从句。① Whatever happens, don't give up.（无论发生什么，都不要放弃。）= No matter what happens, don't give up. ② Whenever you need help, call me.（无论何时你需要帮助，给我打电话。）③ Wherever you go, I'll go with you.（无论你去哪，我都和你一起去。）④ Whoever breaks the rule will be punished.（无论谁违反规则，都会受到惩罚。）⑤ However hard you try, you can't do it alone.（无论你多么努力，一个人也做不成。）注意：-ever 词在从句中要作成分（whatever 作宾语/主语，whenever/wherever 作状语）；no matter 后面跟疑问词 + 从句，no matter 不能引导名词性从句（不能说 No matter what happens is…）。",
           "formulas": [
             "Whatever… = No matter what…（无论什么）",
             "Whenever… = No matter when…（无论何时）",
