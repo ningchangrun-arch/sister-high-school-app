@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.1.5",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.5/UP-v1.1.5.apk",
-  "changelog": "公式本默认全部收起，点哪个组头展开哪个；点公式行跳回知识点详情。"
+  "versionCode": 20,
+  "versionName": "1.1.6",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.6/UP-v1.1.6.apk",
+  "changelog": "打印卷每道题后留 5 行浅色横线答题区，打印出来直接在纸上写；一道题加答题区不跨页。"
 }
