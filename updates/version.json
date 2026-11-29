@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.1.10",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.10/UP-v1.1.10.apk",
-  "changelog": "判卷乱码修复：AI改用纯文字写数学符号（向量AB、≠），并加了一层兜底清理，残留的LaTeX符号自动转成文字。"
+  "versionCode": 25,
+  "versionName": "1.1.11",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.11/UP-v1.1.11.apk",
+  "changelog": "修复判卷闪退：LaTeX清理正则的括号转义问题已修正，并加了兜底，排版失败也不会闪退。"
 }
