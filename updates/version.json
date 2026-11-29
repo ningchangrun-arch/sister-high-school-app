@@ -1,1 +1,6 @@
-{"apkUrl":"https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.12/UP-v1.1.12.apk","changelog":"内容全部填齐：高考3500词+作文高频词、课本单元词释义、985张配图、3504个单词发音；同步已接通LeanCloud（需在设置里填应用凭证）。","versionCode":26,"versionName":"1.1.12"}
+{
+  "versionCode": 27,
+  "versionName": "1.1.13",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.13/UP-v1.1.13.apk",
+  "changelog": "AI 答疑老师：语音输入（点麦克风说话提问）+ 女老师讲课视频形象（打开答疑页自动循环播放，静音）"
+}
