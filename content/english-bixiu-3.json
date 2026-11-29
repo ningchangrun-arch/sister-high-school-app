@@ -1,0 +1,1608 @@
+{
+  "book_id": "english-bixiu-3",
+  "book_name": "英语必修第三册",
+  "edition": "2019",
+  "publisher": "外研社（《英语》新标准）",
+  "notes": "重要更正：框架中本册语法点与教材不符，已按教材 Scope and sequence 更正——U1 -ed 作状语、U2 -ed 作定语、U3 现在完成时被动语态、U4 现在进行时被动语态、U5 过去将来时、U6 省略句（框架原写的‘名词性从句、it 作形式主语/宾语、倒装句、虚拟语气’与本册教材不符，请宁核对）。U1 词表已核对课文；其余单元词表未逐词核对教材附录，见各点标注 [待宁确认]。",
+  "sections": [
+    {
+      "section_id": "english-b3-u1",
+      "section_name": "Unit 1 Knowing me, knowing you",
+      "points": [
+        {
+          "point_id": "english-b3-u1-01",
+          "title": "核心词汇：性格、自我认知类词汇",
+          "basic": "本单元核心词（已核对课文；录音音频后续添加）：① awkward /ˈɔːkwəd/ adj. 尴尬的；令人难堪的。课文例句：This is so totally awkward. 派生：awkwardly adv. 尴尬地；awkwardness n. 尴尬。② embarrassed /ɪmˈbærəst/ adj. 尴尬的；难为情的。课文例句：Embarrassed and ashamed, I can't concentrate on anything. 派生：embarrass v. 使尴尬；embarrassment n. 尴尬。③ ashamed /əˈʃeɪmd/ adj. 羞愧的。课文例句：Embarrassed and ashamed, I can't concentrate. 派生：shame n. 羞愧；shameful adj. 可耻的。④ concentrate /ˈkɒnsntreɪt/ v. 集中（注意力）。课文例句：I can't concentrate on anything. 派生：concentration n. 集中；专心。搭配：concentrate on sth. 专注于……。⑤ apologise /əˈpɒlədʒaɪz/ v. 道歉。课文例句：First, apologise to your teammate. 派生：apology n. 道歉。搭配：apologise to sb. for sth. 向某人道歉。⑥ resolve /rɪˈzɒlv/ v. 解决；决定。课文例句：…communicating with each other clearly and resolving conflicts. 派生：resolution n. 解决；决心。⑦ conflict /ˈkɒnflɪkt/ n. 冲突；矛盾。课文例句：resolving conflicts. 派生：无派生，注意 conflict 作动词时重音在后（/kənˈflɪkt/），意为‘冲突；抵触’。⑧ let off steam 发泄（怒气、情绪）。课文例句：I was just letting off steam really, because I was so angry. 派生：无，固定短语。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：人际关系场景拼图——尴尬的场面（awkward/embarrassed）、低头羞愧（ashamed）、无法集中注意力（concentrate）、道歉的握手（apologise）、解决冲突的对话（resolve/conflict）、跑步发泄（let off steam）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘和人闹别扭了怎么办’转，记的时候按‘情绪—行动’串起来。第一步，记情绪词：awkward（尴尬的场面）、embarrassed（人感到尴尬）、ashamed（羞愧）；第二步，记行动词：apologise（道歉）、resolve conflicts（解决冲突）、concentrate on（集中注意力）、let off steam（发泄）；第三步，记搭配：apologise to sb. for sth.，concentrate on sth.，resolve conflicts。严格地说：每个词过四关——读音、意思、例句、派生，情绪词要分清 -ed 是‘人感到’。一句话总结：情绪词、行动词两组记，动词记搭配。",
+          "example": {
+            "stem": "Embarrassed and ashamed, I can't _____ on anything. A．concentrate B．apologise C．resolve D．conflict",
+            "solution": "思路：课文原句：Embarrassed and ashamed, I can't concentrate on anything.（尴尬又羞愧，我什么都集中不了注意力。）答案：A。易错步骤：选 B apologise——apologise 是‘道歉’，后面不跟 on anything。"
+          },
+          "pitfall": "最容易错的是 embarrassed 和 awkward：embarrassed 是‘人感到尴尬’，awkward 是‘场面/处境尴尬’，主语不同。另一个易错点是 apologise 的搭配：apologise to sb. for sth.，to 后面是人，for 后面是事。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "This is so totally _____. I don't know what to say.（ ）",
+              "options": [
+                "A．awkward",
+                "B．ashamed",
+                "C．concentrated",
+                "D．resolved"
+              ],
+              "answer": "A",
+              "explanation": "‘这太尴尬了’，awkward 形容场面尴尬。"
+            },
+            {
+              "stem": "First, _____ to your teammate for what you said.（ ）",
+              "options": [
+                "A．concentrate",
+                "B．apologise",
+                "C．resolve",
+                "D．conflict"
+              ],
+              "answer": "B",
+              "explanation": "‘先向队友道歉’，apologise to sb. for sth.。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u1-02",
+          "title": "阅读：Absolute agony!（求助信与回信）",
+          "basic": "课文是两封信：Ben 写给 Agony Aunt（知心姐姐）的求助信，和 Agony Aunt 的回信。Ben 是篮球队员，输球后抱怨队友（point guard），把气话告诉了最好的朋友，朋友又传了出去，Ben 既生队友的气，又生朋友的气，还感到尴尬羞愧。回信引用谚语 ‘Loose lips sink ships.’（言多必失），指出 Ben 也有责任（letting off steam 时说话不经思考），建议：① 向队友道歉；② 和朋友谈清楚；③ 最重要的是管住自己的嘴（think first, speak later）。主旨：遇到人际冲突，先反省自己，再沟通解决。阅读方法：书信体先分清写信人和收信人，再抓‘问题—原因—建议’；细节题定位到具体建议。",
+          "formulas": [
+            "书信体：写信人 — 问题 — 原因 — 建议",
+            "细节题：定位到具体建议（先…再…最后…）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：左右对照——左边 Ben 烦恼地抱着篮球，头顶三个气泡（生队友的气、生朋友的气、尴尬羞愧）；右边 Agony Aunt 的回信要点三条：向队友道歉、和朋友谈清楚、think first, speak later；中间是谚语 Loose lips sink ships.。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇课文像一次‘心理咨询’，Ben 说了一堆烦恼，Agony Aunt 一步步帮他理清。第一步，分清两封信：第一封是 Ben 的问题（输球、抱怨、传话），第二封是回信的建议；第二步，抓建议的顺序：先向队友道歉，再和朋友谈，最后管住自己的嘴——顺序不能乱；第三步，主旨看结尾：think first, speak later（三思而后言）。严格地说：书信体 = 问题 + 原因 + 建议，细节题定位建议，主旨题看结尾。一句话总结：先分两封信，再抓建议顺序，结尾是主旨。",
+          "example": {
+            "stem": "What does Agony Aunt advise Ben to do first? A．Talk to his friend. B．Apologise to his teammate. C．Leave the basketball team. D．Keep quiet and do nothing.",
+            "solution": "思路：回信说：First, apologise to your teammate.（首先，向队友道歉。）答案：B。易错步骤：选 A——和朋友谈是第二步（Then, talk to your friend.），不是第一步。"
+          },
+          "pitfall": "最容易错的是建议的顺序：先队友、再朋友、最后反省自己，顺序是考点。另一个易错点是谚语：Loose lips sink ships. 意思是‘言多必失’，不是‘船会沉’的字面意思。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "The saying ‘Loose lips sink ships’ means（ ）",
+              "options": [
+                "A．言多必失",
+                "B．船会沉没",
+                "C．嘴唇会沉船",
+                "D．不要坐船"
+              ],
+              "answer": "A",
+              "explanation": "谚语意思是‘言多必失’：话说太多会惹麻烦。"
+            },
+            {
+              "stem": "According to Agony Aunt, Ben himself is（ ）",
+              "options": [
+                "A．completely right",
+                "B．partly to blame",
+                "C．not a good player",
+                "D．too shy to speak"
+              ],
+              "answer": "B",
+              "explanation": "回信说：it's partly your fault（这部分是你的错），因为他 letting off steam 时说话不经思考。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u1-03",
+          "title": "语法：-ed 作状语",
+          "basic": "-ed 作状语（-ed as adverbial）：过去分词作状语，表示时间、原因、条件、让步、伴随等，逻辑主语是主句主语，且与分词是被动关系。① 表原因：Disappointed by his behaviour, I said all this to my best friend.（因为对他的行为失望，我把这些都告诉了最好的朋友。）② 表时间：Seen from the top of the hill, the park looks beautiful.（从山顶看，公园很美。）③ 表伴随：Filled with anger, you tend to say whatever comes to your mind.（满腔怒火时，你往往想到什么说什么。）④ 表条件：Given more time, we could do it better.（如果多给些时间，我们能做得更好。）判断方法：先看分词与主语的关系——被动用 -ed，主动用 -ing；再看意义（时间/原因/条件/伴随）。",
+          "formulas": [
+            "表原因：Disappointed by…, I…（因为……）",
+            "表时间：Seen from…, …（从……看）",
+            "表伴随：Filled with…, …（满怀……）",
+            "表条件：Given…, …（如果给予……）"
+          ],
+          "derived_formulas": [
+            "-ed 作状语：分词与主语是被动关系（Disappointed 的主语 I 是被失望的对象）",
+            "-ing 作状语：分词与主语是主动关系（Walking…, I met…）",
+            "逻辑主语必须与主句主语一致，否则是悬垂分词"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：左右对照表——左边 -ed 作状语（被动，例 Disappointed by his behaviour, I said…；Seen from the top…），右边 -ing 作状语（主动，例 Walking in the street, I met…）；下方写判断口诀‘被动 -ed，主动 -ing’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：-ed 作状语像给主句加一个‘被动背景’，背景里的人是‘被……’的。第一步，看分词与主语的关系：主语是被失望、被看到、被充满的，用 -ed；主语自己在做动作，用 -ing；第二步，看意义：是‘因为……’（原因）、‘从……看’（时间/地点）还是‘如果……’（条件）；第三步，检查主语一致：分词的逻辑主语必须和主句主语是同一个人。严格地说：-ed 作状语 = 被动 + 意义（时间/原因/条件/伴随），主动用 -ing，被动用 -ed。一句话总结：被动用 -ed，主动用 -ing，主语必须一致。",
+          "example": {
+            "stem": "_____ by his behaviour, I said all this to my best friend. A．Disappoint B．Disappointing C．Disappointed D．To disappoint",
+            "solution": "思路：课文原句：Disappointed by his behaviour, I said…（因为对他的行为失望……）。‘我’是被失望的对象，是被动关系，用过去分词 Disappointed。答案：C。易错步骤：选 B Disappointing——-ing 表主动，‘我’不是让别人失望，而是自己感到失望，要用 -ed。"
+          },
+          "pitfall": "最容易错的是 -ed 和 -ing 作状语混用：先看分词与主语的关系，被动用 -ed，主动用 -ing。另一个易错点是悬垂分词：分词的逻辑主语必须和主句主语一致。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "_____ from the top of the hill, the park looks more beautiful.（ ）",
+              "options": [
+                "A．See",
+                "B．Seeing",
+                "C．Seen",
+                "D．To see"
+              ],
+              "answer": "C",
+              "explanation": "‘从山顶看’，公园是被看的，被动关系，用 Seen。"
+            },
+            {
+              "stem": "_____ with anger, he said something he didn't mean.（ ）",
+              "options": [
+                "A．Fill",
+                "B．Filling",
+                "C．Filled",
+                "D．To fill"
+              ],
+              "answer": "C",
+              "explanation": "‘满腔怒火’，他是被怒火充满的，被动关系，用 Filled。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u1-04",
+          "title": "写作：自我介绍与他人评价",
+          "basic": "本单元写作任务：写一篇自我介绍 / 推荐‘最美的人’（按框架：自我介绍与他人评价）。结构：① 开头：介绍自己或要评价的人（姓名、身份）；② 主体：写性格特点（kind/honest/hard-working），每个特点配一个具体事例（For example, …）；③ 结尾：总结评价（In my opinion, … is…）。语言要点：一般现在时写性格；用形容词写特点；用 For example 引出事例；评价用 I think… / In my opinion…",
+          "formulas": [
+            "开头：姓名 + 身份",
+            "主体：性格特点 + 具体事例（For example, …）",
+            "结尾：总结评价（In my opinion, …）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一篇自我介绍手稿，配人物画像；关键句用不同颜色标出：开头（姓名身份）、主体（特点+事例）、结尾（评价）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：介绍一个人不能只贴标签（‘他很好’），要讲一件小事证明他确实好。第一步，开头写姓名和身份；第二步，主体写两三个性格特点，每个特点配一个具体事例（For example, he…）；第三步，结尾总结评价。严格地说：人物介绍 = 特点 + 事例，特点没有事例就是空话。一句话总结：先说是谁，再说特点加事例，最后总结评价。",
+          "example": {
+            "stem": "下面哪句最适合放在人物介绍的主体部分？A．My name is Li Hua. B．He is honest. For example, he never tells lies. C．In my opinion, he is a good friend. D．He is 17 years old.",
+            "solution": "思路：主体要写‘特点 + 事例’。B 先说特点 honest，再用 For example 给事例，正确；A、D 是开头信息，C 是结尾评价。答案：B。易错步骤：只写特点不写事例——‘他很诚实’后面必须跟一件具体的事，不然就是空话。"
+          },
+          "pitfall": "最容易错的是人物介绍只有标签没有事例：每个特点后面都要跟 For example…。另一个易错点是事例不具体：‘他帮助过我’太笼统，要写‘那次我生病，他帮我补了三天课’这样具体的。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写人物介绍时，介绍性格特点后最适合写（ ）",
+              "options": [
+                "A．具体事例",
+                "B．家庭住址",
+                "C．个人爱好",
+                "D．未来计划"
+              ],
+              "answer": "A",
+              "explanation": "特点后面要跟具体事例证明。"
+            },
+            {
+              "stem": "下列哪句适合写进人物介绍的结尾？（ ）",
+              "options": [
+                "A．He is 17 years old.",
+                "B．In my opinion, he is the most beautiful person I know.",
+                "C．He likes playing football.",
+                "D．He never tells lies."
+              ],
+              "answer": "B",
+              "explanation": "结尾总结评价，用 In my opinion…。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用 -ed 形式填空（作状语，2题）",
+        "阅读理解：Absolute agony! 细节与推理（2题）",
+        "写作：写一篇自我介绍（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "_____ by his friend, Ben felt very hurt.（ ）",
+            "options": [
+              "A．Treat",
+              "B．Treating",
+              "C．Treated",
+              "D．To treat"
+            ],
+            "answer": "C",
+            "explanation": "‘被朋友这样对待’，Ben 是被对待的对象，被动关系，用 Treated。"
+          },
+          {
+            "stem": "_____ a letter to Agony Aunt, Ben asked for help.（ ）",
+            "options": [
+              "A．Write",
+              "B．Writing",
+              "C．Written",
+              "D．To write"
+            ],
+            "answer": "B",
+            "explanation": "‘写信给 Agony Aunt 求助’，Ben 自己在写，主动关系，用 Writing 作状语。"
+          },
+          {
+            "stem": "Embarrassed and _____, I can't concentrate on anything.（ ）",
+            "options": [
+              "A．ashamed",
+              "B．shame",
+              "C．ashaming",
+              "D．shameful"
+            ],
+            "answer": "A",
+            "explanation": "课文原句：Embarrassed and ashamed, I can't concentrate on anything. 两个 -ed 形容词并列。"
+          },
+          {
+            "stem": "The old saying ‘Loose lips sink ships’ warns us to（ ）",
+            "options": [
+              "A．speak more",
+              "B．think before we speak",
+              "C．keep ships safe",
+              "D．talk to friends"
+            ],
+            "answer": "B",
+            "explanation": "谚语‘言多必失’提醒我们三思而后言（think first, speak later）。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：人际冲突（10 空，考查本单元词汇与 -ed 状语）",
+          "阅读理解：求助信（4 小题，主旨+细节+推理）",
+          "语法填空：用 -ing/-ed 形式填空（5 空）",
+          "书面表达：写一篇自我介绍（80 词左右，特点+事例）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b3-u2",
+      "section_name": "Unit 2 Making a difference",
+      "points": [
+        {
+          "point_id": "english-b3-u2-01",
+          "title": "核心词汇：公益、改变类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① volunteer /ˌvɒlənˈtɪə(r)/ n. 志愿者；v. 自愿做。例句：She volunteers at a nursing home every weekend. 派生：voluntary adj. 自愿的；voluntarily adv. 自愿地。② devote /dɪˈvəʊt/ v. 奉献；致力于。例句：He devoted his life to helping others. 派生：devotion n. 奉献；devoted adj. 忠诚的。搭配：devote…to…（把……奉献给……）。③ contribute /kənˈtrɪbjuːt/ v. 贡献；捐献。例句：Everyone can contribute to society. 派生：contribution n. 贡献。搭配：contribute to…（为……做贡献）。④ benefit /ˈbenɪfɪt/ n. 益处；v. 使受益。例句：Volunteering benefits both others and ourselves. 派生：beneficial adj. 有益的。搭配：benefit from…（从……受益）。⑤ society /səˈsaɪəti/ n. 社会。例句：We should do something for society. 派生：social adj. 社会的。⑥ willing /ˈwɪlɪŋ/ adj. 愿意的；乐意的。例句：He is willing to help others. 派生：willingly adv. 乐意地；willingness n. 意愿。搭配：be willing to do sth. 愿意做某事。⑦ generous /ˈdʒenərəs/ adj. 慷慨的；大方的。例句：She is generous with her time. 派生：generosity n. 慷慨。⑧ in need 需要帮助的。例句：We should help those in need. 派生：无，固定短语；needy adj. 贫困的。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：公益场景拼图——志愿者服务（volunteer）、奉献一生（devote）、捐款（contribute）、受益的笑脸（benefit）、社区（society）、乐意帮忙（willing）、慷慨捐赠（generous）、帮助需要的人（in need）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘帮别人’转，记的时候按‘人—行动—结果’串起来。第一步，记人词：volunteer（志愿者）、society（社会）；第二步，记行动词：devote…to…（奉献给……）、contribute to…（为……做贡献）、be willing to do（愿意做）；第三步，记结果词：benefit（受益）、generous（慷慨）。严格地说：每个词过四关——读音、意思、例句、派生，动词重点记搭配（devote…to…、contribute to…）。一句话总结：人、行动、结果三组记，动词记搭配。",
+          "example": {
+            "stem": "He _____ his life to helping poor children. A．devoted B．contributed C．benefited D．volunteered",
+            "solution": "思路：‘把一生奉献给帮助贫困儿童’，devote…to… 是固定搭配。答案：A。易错步骤：选 B contribute——contribute to 是‘为……做贡献’，后面跟的是受惠对象（society），不是‘一生’。"
+          },
+          "pitfall": "最容易错的是 devote 和 contribute：devote…to…（把时间/生命奉献给……），contribute to…（为……做贡献）。另一个易错点是 benefit：benefit from…（从……受益），benefit sb.（使某人受益），主语别弄反。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Everyone can _____ to society in their own way.（ ）",
+              "options": [
+                "A．devote",
+                "B．contribute",
+                "C．benefit",
+                "D．volunteer"
+              ],
+              "answer": "B",
+              "explanation": "‘为社会做贡献’用 contribute to…。"
+            },
+            {
+              "stem": "She is _____ to help others at any time.（ ）",
+              "options": [
+                "A．willing",
+                "B．generous",
+                "C．voluntary",
+                "D．social"
+              ],
+              "answer": "A",
+              "explanation": "‘她随时愿意帮助别人’，be willing to do sth.。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u2-02",
+          "title": "阅读：小行动大改变的人物故事[待宁确认]",
+          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘小行动大改变的人物故事’编写，标题与细节请宁核对。课文（据 Scope 推断标题为 The well that changed the world）讲一个小人物用小行动带来大改变的故事：有人为缺水的村子打了一口井，改变了全村人的生活。主旨：小行动也能带来大改变（small actions can make a big difference）；每个人都能为世界做点什么。阅读方法：记叙文抓‘人物—行动—结果’；细节题定位到具体行动或结果。",
+          "formulas": [
+            "记叙文：人物 — 行动 — 结果",
+            "细节题：定位到具体行动或结果"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一口井改变村庄的故事拼图——缺水的村子、打井的人、流出清水的井、村民的笑脸，配文字‘Small actions can make a big difference.’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一颗‘小石子激起大浪花’，一个人打了一口井，全村人的生活都变了。第一步，抓人物：谁做了什么？第二步，抓行动：他具体做了什么（打井）？第三步，抓结果：村子发生了什么变化？严格地说：记叙文 = 人物 + 行动 + 结果，细节题定位行动或结果，主旨题看结尾的感悟。一句话总结：先找人物行动，再看结果变化，结尾见主旨。",
+          "example": {
+            "stem": "What changed the village? A．A new road. B．A well. C．A new school. D．A hospital.",
+            "solution": "思路：课文讲一口井改变了村庄。答案：B。易错步骤：选 C‘新学校’——学校可能是后来建的，但改变村子的起因是一口井。"
+          },
+          "pitfall": "最容易错的是把‘结果’当成‘起因’：井是起因，村子的变化是结果。做题先分清‘做了什么’和‘带来了什么’。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "The passage tells us that（ ）",
+              "options": [
+                "A．only rich people can make a difference",
+                "B．small actions can make a big difference",
+                "C．we should wait for others to help",
+                "D．one person can't change anything"
+              ],
+              "answer": "B",
+              "explanation": "主旨：小行动也能带来大改变。"
+            },
+            {
+              "stem": "The man in the passage is best described as（ ）",
+              "options": [
+                "A．selfish",
+                "B．kind and helpful",
+                "C．rich and famous",
+                "D．lazy"
+              ],
+              "answer": "B",
+              "explanation": "他为村子打井，是善良乐于助人的人。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u2-03",
+          "title": "语法：-ed 作定语",
+          "basic": "-ed 作定语（-ed as attributive）：过去分词作定语，修饰名词，表示被动或完成。① 单个分词作定语：放在名词前面，如 a broken window（破了的窗户）、an injured man（受伤的人）、a written report（写好的报告）。② 分词短语作定语：放在名词后面，如 the book written by Lu Xun（鲁迅写的书）、the house built in 1990（1990 年建的房子）。③ 与 -ing 作定语的区别：-ed 表被动/完成（a broken window），-ing 表主动/进行（a moving car）。判断方法：看名词与分词的关系——被动用 -ed，主动用 -ing；单个分词放前面，分词短语放后面。",
+          "formulas": [
+            "单个分词：a broken window（名词前）",
+            "分词短语：the book written by…（名词后）",
+            "-ed 表被动/完成；-ing 表主动/进行"
+          ],
+          "derived_formulas": [
+            "-ed 作定语：名词与分词是被动关系（a broken window）",
+            "-ing 作定语：名词与分词是主动关系（a moving car）",
+            "单个分词放名词前，分词短语放名词后"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：左右对照表——左边 -ed 作定语（被动/完成，例 a broken window、the book written by Lu Xun），右边 -ing 作定语（主动/进行，例 a moving car、the boy playing football）；下方写判断口诀‘被动 -ed，主动 -ing’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：-ed 作定语像给名词贴‘被……过’的标签。第一步，看名词和分词的关系：名词是被打破、被写、被建的，用 -ed；名词自己在做动作，用 -ing；第二步，看位置：单个分词放名词前面（a broken window），分词短语放名词后面（the book written by Lu Xun）；第三步，记口诀：被动 -ed，主动 -ing。严格地说：-ed 作定语 = 名词 + 被动完成的动作；-ing 作定语 = 名词 + 主动进行的动作。一句话总结：被动用 -ed，主动用 -ing，单个在前、短语在后。",
+          "example": {
+            "stem": "The book _____ by Lu Xun is very popular. A．write B．writing C．written D．to write",
+            "solution": "思路：‘鲁迅写的书’，书与写是被动关系，用过去分词 written 作定语。答案：C。易错步骤：选 B writing——writing 表主动，书不能自己写自己，要用 written。"
+          },
+          "pitfall": "最容易错的是 -ed 和 -ing 作定语混用：先看名词与分词的关系，被动用 -ed，主动用 -ing。另一个易错点是位置：分词短语要放在名词后面（the book written by Lu Xun），别放到前面。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "The _____ window needs repairing.（ ）",
+              "options": [
+                "A．break",
+                "B．breaking",
+                "C．broken",
+                "D．to break"
+              ],
+              "answer": "C",
+              "explanation": "‘破了的窗户’，窗户与打破是被动关系，用 broken。"
+            },
+            {
+              "stem": "The man _____ in the accident was taken to hospital.（ ）",
+              "options": [
+                "A．injure",
+                "B．injuring",
+                "C．injured",
+                "D．to injure"
+              ],
+              "answer": "C",
+              "explanation": "‘在事故中受伤的人’，人与受伤是被动关系，用 injured。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u2-04",
+          "title": "写作：公益活动报道",
+          "basic": "本单元写作任务：写一篇公益活动报道（按框架：公益活动报道）。结构：① 开头：活动的时间、地点、参加人（On…, volunteers…）；② 主体：活动内容（做了什么）+ 活动意义（帮助了谁、带来了什么变化）；③ 结尾：感受与呼吁（I think… / Let's…）。语言要点：一般过去时写活动经过；用数字写成果（帮助了多少人、捐了多少钱）；呼吁用 Let's…",
+          "formulas": [
+            "开头：时间 + 地点 + 参加人",
+            "主体：活动内容 + 活动意义",
+            "结尾：感受 + 呼吁（Let's…）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一篇公益活动报道手稿，配志愿者服务照片；关键句用不同颜色标出：开头（时间地点参加人）、主体（内容+意义）、结尾（感受呼吁）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写公益报道像当‘小记者’，先说活动是哪天、在哪、谁参加的，再说大家干了什么、帮到了谁，最后说自己的感受。第一步，开头写时间、地点、参加人；第二步，主体写活动内容和意义，意义最好用数字（帮助了 50 个孩子、捐了 1000 元）；第三步，结尾写感受和呼吁。严格地说：报道 = 时间地点人物 + 内容 + 意义 + 感受，缺了意义就只是流水账。一句话总结：先说时间地点人物，再说内容意义，最后感受呼吁。",
+          "example": {
+            "stem": "下面哪句最适合放在公益活动报道的主体部分？A．On Sunday, volunteers went to the nursing home. B．The volunteers helped 50 old people and gave them gifts. C．Let's join hands to help those in need. D．I think volunteering is meaningful.",
+            "solution": "思路：主体要写活动内容和意义。B 写了具体内容和数字，正确；A 是开头，C、D 是结尾。答案：B。易错步骤：把开头句当成主体——主体要写具体干了什么、帮到了谁。"
+          },
+          "pitfall": "最容易错的是报道没有数字：‘帮助了很多人’太笼统，要写‘帮助了 50 位老人’这样具体的数字。另一个易错点是时态：活动经过用过去时，感受用现在时，别混用。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写公益活动报道时，写活动经过最适合用的时态是（ ）",
+              "options": [
+                "A．一般过去时",
+                "B．一般现在时",
+                "C．一般将来时",
+                "D．现在完成时"
+              ],
+              "answer": "A",
+              "explanation": "写过去的活动经过用一般过去时。"
+            },
+            {
+              "stem": "下列哪句适合写进报道的结尾？（ ）",
+              "options": [
+                "A．On Sunday, we went to the nursing home.",
+                "B．We cleaned the rooms and talked with the old people.",
+                "C．Let's join hands to help those in need.",
+                "D．The nursing home is in the north of the city."
+              ],
+              "answer": "C",
+              "explanation": "结尾呼吁行动，用 Let's…。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用 -ed 形式填空（作定语，2题）",
+        "阅读理解：小行动大改变 细节与推理（2题）",
+        "写作：写一篇公益活动报道（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "The _____ boy was taken to hospital at once.（ ）",
+            "options": [
+              "A．injure",
+              "B．injuring",
+              "C．injured",
+              "D．to injure"
+            ],
+            "answer": "C",
+            "explanation": "‘受伤的男孩’，男孩与受伤是被动关系，用 injured。"
+          },
+          {
+            "stem": "The house _____ in 1990 is still in good condition.（ ）",
+            "options": [
+              "A．build",
+              "B．building",
+              "C．built",
+              "D．to build"
+            ],
+            "answer": "C",
+            "explanation": "‘1990 年建的房子’，房子与建造是被动关系，用 built。"
+          },
+          {
+            "stem": "She _____ her time to helping others.（ ）",
+            "options": [
+              "A．devotes",
+              "B．contributes",
+              "C．benefits",
+              "D．volunteers"
+            ],
+            "answer": "A",
+            "explanation": "‘把时间奉献给帮助别人’，devote…to…。"
+          },
+          {
+            "stem": "Volunteering _____ both others and ourselves.（ ）",
+            "options": [
+              "A．benefits",
+              "B．contributes",
+              "C．devotes",
+              "D．generous"
+            ],
+            "answer": "A",
+            "explanation": "‘做志愿者对别人和自己都有益’，benefit 作动词‘使受益’。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：志愿者的一天（10 空，考查本单元词汇与 -ed 定语）",
+          "阅读理解：公益人物故事（4 小题，主旨+细节+推理）",
+          "语法填空：用 -ing/-ed 形式填空（5 空）",
+          "书面表达：写一篇公益活动报道（80 词左右，内容+意义+呼吁）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b3-u3",
+      "section_name": "Unit 3 The world of science",
+      "points": [
+        {
+          "point_id": "english-b3-u3-01",
+          "title": "核心词汇：科学类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① invention /ɪnˈvenʃn/ n. 发明；发明物。例句：The invention of the telephone changed the world. 派生：invent v. 发明；inventor n. 发明家。② experiment /ɪkˈsperɪmənt/ n. 实验；v. 做实验。例句：Franklin did an experiment with a kite. 派生：experimental adj. 实验的。③ discover /dɪˈskʌvə(r)/ v. 发现。例句：Scientists discovered a new planet. 派生：discovery n. 发现。④ science /ˈsaɪəns/ n. 科学。例句：Science helps us understand the world. 派生：scientific adj. 科学的；scientist n. 科学家。⑤ electricity /ɪˌlekˈtrɪsəti/ n. 电。例句：Electricity is widely used today. 派生：electric adj. 电的；electrical adj. 与电有关的。⑥ phenomenon /fɪˈnɒmɪnən/ n. 现象（复数 phenomena）。例句：Lightning is a natural phenomenon. 派生：无派生，注意复数是 phenomena。⑦ prove /pruːv/ v. 证明。例句：The experiment proved his idea. 派生：proof n. 证据；证明。⑧ career /kəˈrɪə(r)/ n. 职业；事业。例句：She wants a career in science. 派生：无派生，常见搭配 career in science 科学事业。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：科学场景拼图——电话发明（invention）、风筝实验（experiment）、发现新行星（discover）、实验室（science）、闪电（electricity/phenomenon）、证明（prove）、科学家职业（career）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘科学发现’转，记的时候按‘人—行动—结果’串起来。第一步，记人词：scientist（科学家）、inventor（发明家）；第二步，记行动词：discover（发现）、invent（发明）、experiment（做实验）、prove（证明）；第三步，记结果词：invention（发明物）、discovery（发现）、phenomenon（现象）。严格地说：每个词过四关——读音、意思、例句、派生，discover—discovery、invent—invention 是一对一的派生。一句话总结：人、行动、结果三组记，派生一对一记。",
+          "example": {
+            "stem": "Franklin's experiment _____ that lightning is electricity. A．proved B．discovered C．invented D．phenomenon",
+            "solution": "思路：‘富兰克林的实验证明了闪电就是电’，用 prove（证明）。答案：A。易错步骤：选 B discovered——discover 是‘发现（新东西）’，prove 是‘证明（观点）’，实验是证明观点，不是发现。"
+          },
+          "pitfall": "最容易错的是 discover 和 invent：discover 是‘发现本来就存在的东西’（新行星），invent 是‘发明原来没有的东西’（电话）。另一个易错点是 phenomenon 的复数：phenomena，不是 phenomenons。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "The telephone was a great _____.（ ）",
+              "options": [
+                "A．invention",
+                "B．inventor",
+                "C．discovery",
+                "D．experiment"
+              ],
+              "answer": "A",
+              "explanation": "‘电话是一项伟大的发明’，invention 是‘发明物’；inventor 是发明家。"
+            },
+            {
+              "stem": "Scientists have _____ a new planet.（ ）",
+              "options": [
+                "A．invented",
+                "B．discovered",
+                "C．proved",
+                "D．phenomenon"
+              ],
+              "answer": "B",
+              "explanation": "‘科学家发现了一颗新行星’，行星本来就存在，用 discover。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u3-02",
+          "title": "阅读：科学发现与科学家[待宁确认]",
+          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘科学发现与科学家’编写，标题与细节请宁核对。课文（据 Scope 推断标题为 Life in the year 3000）讲科学改变生活：过去人们无法想象今天的生活（电话、电灯、互联网），未来 3000 年的生活会更神奇；科学发现来自好奇心和坚持。主旨：科学让生活更美好，保持好奇、勇于探索。阅读方法：科普文抓‘过去—现在—未来’的时间线；细节题定位到具体发明或时间。",
+          "formulas": [
+            "科普文：过去 — 现在 — 未来（时间线）",
+            "细节题：定位到具体发明或时间"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：时间轴——过去（马车、油灯）、现在（汽车、电灯、互联网）、未来 3000 年（想象中的飞行汽车、机器人），配文字‘科学让生活更美好’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一条‘时间轴’，从过去走到现在，再走到未来。第一步，分时间：过去人们用什么？现在用什么？未来会怎样？第二步，抓发明：每个时代的代表发明是什么？第三步，主旨看结尾：科学来自好奇心和坚持。严格地说：科普文 = 时间线 + 发明 + 感悟，细节题定位发明或时间，主旨题看结尾。一句话总结：跟着时间轴走，发明是细节，结尾见主旨。",
+          "example": {
+            "stem": "What made scientific discoveries possible according to the passage? A．Money. B．Curiosity and hard work. C．Good luck only. D．Famous teachers.",
+            "solution": "思路：科学发现来自好奇心和坚持不懈的努力。答案：B。易错步骤：选 C‘只靠运气’——运气可能有帮助，但主因是好奇心和努力。"
+          },
+          "pitfall": "最容易错的是把‘偶然’当成‘主因’：有些发现有偶然因素，但文章强调的是好奇心和坚持。做题要定位到作者的观点句。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "In the year 3000, life will probably be（ ）",
+              "options": [
+                "A．the same as today",
+                "B．very different from today",
+                "C．worse than today",
+                "D．without science"
+              ],
+              "answer": "B",
+              "explanation": "未来 3000 年的生活会与今天大不相同。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how science changes our life",
+                "B．how to do experiments",
+                "C．the life of Franklin",
+                "D．how to invent things"
+              ],
+              "answer": "A",
+              "explanation": "全文讲科学如何改变生活。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u3-03",
+          "title": "语法：现在完成时被动语态",
+          "basic": "现在完成时被动语态（Present perfect passive）：have/has been + 过去分词。用法：① 过去发生的动作对现在有影响，且主语是动作的承受者，如 The well has been used for many years.（这口井已经用了很多年。）/ The telephone has been invented for over 100 years.（电话发明至今已 100 多年。）② 常与 since/for/already/yet/just 连用，如 The bridge has been built since 2020. ③ 与一般过去时被动语态的区别：现在完成时被动语态强调‘到现在为止’的结果，一般过去时被动语态强调‘过去某个时间’的动作，如 The house was built in 1990.（1990 年建的。）判断方法：先看时间状语（since/for → 完成时），再看主语与动词的关系（被动 → be + 过去分词）。",
+          "formulas": [
+            "have/has been + 过去分词",
+            "常与 since/for/already/yet/just 连用",
+            "与一般过去时被动语态的区别：完成时强调‘到现在为止’，过去时强调‘过去某时’"
+          ],
+          "derived_formulas": [
+            "have been done（现在完成时被动）≠ was/were done（一般过去时被动）",
+            "since + 过去时间点；for + 一段时间",
+            "否定：have/has not been done；疑问：Have/Has + 主语 + been done?"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：时间轴——过去某个点（was built in 1990）与到现在为止的一段（has been used since 1990）；下方写结构 have/has been + 过去分词，并列出 since/for/already/yet/just 四个标志词。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：现在完成时被动语态像‘从过去到现在的一条线’，线上发生的事到现在还有影响。第一步，看时间状语：since/for/already/yet 是完成时的信号；第二步，看主语：主语是被做的，用 be + 过去分词；第三步，区分过去时被动：was built in 1990 是‘1990 年那一下’，has been used since 1990 是‘从 1990 年到现在一直在用’。严格地说：现在完成时被动 = 完成时（到现在为止）+ 被动（主语是承受者），两个条件缺一不可。一句话总结：since/for 是信号，主语被动加 been done。",
+          "example": {
+            "stem": "The bridge _____ since 2020. A．is built B．was built C．has been built D．will be built",
+            "solution": "思路：since 2020 是完成时的标志，主语 bridge 是被建造的，用现在完成时被动语态 has been built。答案：C。易错步骤：选 B was built——was built 是一般过去时，不能与 since 2020 连用（since 要求完成时）。"
+          },
+          "pitfall": "最容易错的是 since/for 后面用过去时：since/for 是完成时的标志，必须用 have/has been done。另一个易错点是被动语态漏 been：has built 是主动，has been built 才是被动。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "The telephone _____ for over 100 years.（ ）",
+              "options": [
+                "A．has been invented",
+                "B．was invented",
+                "C．is invented",
+                "D．will be invented"
+              ],
+              "answer": "A",
+              "explanation": "‘电话发明至今已 100 多年’，for + 一段时间，用现在完成时被动语态。"
+            },
+            {
+              "stem": "The work _____ already.（ ）",
+              "options": [
+                "A．has been finished",
+                "B．was finished",
+                "C．is finished",
+                "D．will be finished"
+              ],
+              "answer": "A",
+              "explanation": "already 是完成时的标志，主语 work 是被完成的，用 has been finished。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u3-04",
+          "title": "写作：科普短文",
+          "basic": "本单元写作任务：写一篇科普短文（Writing an experiment report / 科普短文）。结构：① 开头：介绍要讲的科学现象或发明（What is…?）；② 主体：讲原理或过程（先…再…，因为…所以…），用例子说明；③ 结尾：总结意义（科学让生活更美好）。语言要点：一般现在时讲科学道理；用 First/Then/Finally 写步骤；用 because/so 讲因果。",
+          "formulas": [
+            "开头：介绍现象或发明（What is…?）",
+            "主体：讲原理或过程（First… Then… / because…）",
+            "结尾：总结意义"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一篇科普短文手稿，配实验图；关键句用不同颜色标出：开头（介绍现象）、主体（原理步骤）、结尾（意义）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写科普短文像给朋友‘讲明白一个科学道理’，先说这是什么，再说为什么会这样，最后说它有什么用。第一步，开头介绍现象或发明；第二步，主体讲原理或过程，用 First、Then 写步骤，用 because 讲原因；第三步，结尾总结意义。严格地说：科普文 = 现象 + 原理 + 意义，原理部分必须有因果（because/so）。一句话总结：先说是什么，再说为什么，最后说有什么用。",
+          "example": {
+            "stem": "下面哪句最适合放在科普短文的主体部分？A．Lightning is a natural phenomenon. B．Lightning is electricity because clouds carry electric charges. C．Science makes our life better. D．I like science very much.",
+            "solution": "思路：主体要讲原理（因果）。B 用 because 讲了闪电是电的原因，正确；A 是开头介绍，C 是结尾意义，D 是个人感受。答案：B。易错步骤：把介绍句当成原理——原理要回答‘为什么会这样’，必须有 because/so。"
+          },
+          "pitfall": "最容易错的是科普文没有因果：只介绍现象，不讲为什么，就不是科普。记住：主体部分必须有 because/so，讲清因果。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写科普短文时，讲科学道理最适合用的时态是（ ）",
+              "options": [
+                "A．一般现在时",
+                "B．一般过去时",
+                "C．一般将来时",
+                "D．现在进行时"
+              ],
+              "answer": "A",
+              "explanation": "讲科学道理、普遍真理用一般现在时。"
+            },
+            {
+              "stem": "下列哪句适合写进科普短文的结尾？（ ）",
+              "options": [
+                "A．Lightning is electricity.",
+                "B．Science makes our life better and better.",
+                "C．Franklin did an experiment.",
+                "D．Clouds carry electric charges."
+              ],
+              "answer": "B",
+              "explanation": "结尾总结科学的意义。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用现在完成时被动语态填空（2题）",
+        "阅读理解：科学发现与科学家 细节题（2题）",
+        "写作：写一篇科普短文（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "The new library _____ since last year.（ ）",
+            "options": [
+              "A．has been built",
+              "B．was built",
+              "C．is built",
+              "D．will be built"
+            ],
+            "answer": "A",
+            "explanation": "since last year 是完成时标志，主语 library 是被建造的，用 has been built。"
+          },
+          {
+            "stem": "The book _____ into many languages since it came out.（ ）",
+            "options": [
+              "A．has been translated",
+              "B．was translated",
+              "C．is translated",
+              "D．will be translated"
+            ],
+            "answer": "A",
+            "explanation": "since it came out 是完成时标志，主语 book 是被翻译的，用现在完成时被动语态。"
+          },
+          {
+            "stem": "Many new inventions _____ in the last ten years.（ ）",
+            "options": [
+              "A．have been made",
+              "B．were made",
+              "C．are made",
+              "D．will be made"
+            ],
+            "answer": "A",
+            "explanation": "in the last ten years 是完成时标志，用 have been made。"
+          },
+          {
+            "stem": "The work _____ by the students yet.（ ）",
+            "options": [
+              "A．hasn't been finished",
+              "B．wasn't finished",
+              "C．isn't finished",
+              "D．won't be finished"
+            ],
+            "answer": "A",
+            "explanation": "yet 是完成时标志，否定用 hasn't been finished。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：科学改变生活（10 空，考查本单元词汇与被动语态）",
+          "阅读理解：科学发现（4 小题，主旨+细节+推理）",
+          "语法填空：用被动语态填空（5 空，现在完成时+一般过去时）",
+          "书面表达：写一篇科普短文，介绍一项发明（80 词左右）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b3-u4",
+      "section_name": "Unit 4 Amazing art",
+      "points": [
+        {
+          "point_id": "english-b3-u4-01",
+          "title": "核心词汇：艺术类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① art /ɑːt/ n. 艺术。例句：Art makes our life beautiful. 派生：artist n. 艺术家；artistic adj. 艺术的。② painting /ˈpeɪntɪŋ/ n. 画；绘画。例句：This painting is famous all over the world. 派生：paint v. 画画；painter n. 画家。③ sculpture /ˈskʌlptʃə(r)/ n. 雕塑。例句：The sculpture stands in the square. 派生：sculpt v. 雕刻；sculptor n. 雕塑家。④ exhibition /ˌeksɪˈbɪʃn/ n. 展览。例句：We visited an art exhibition yesterday. 派生：exhibit v. 展览；n. 展品。⑤ creative /kriˈeɪtɪv/ adj. 有创造力的。例句：He is a creative artist. 派生：create v. 创造；creation n. 创造；creativity n. 创造力。⑥ masterpiece /ˈmɑːstəpiːs/ n. 杰作。例句：The Mona Lisa is a masterpiece. 派生：无派生，master（大师）+ piece（作品）合成词。⑦ appreciate /əˈpriːʃieɪt/ v. 欣赏；感激。例句：We should learn to appreciate art. 派生：appreciation n. 欣赏；感激。⑧ express /ɪkˈspres/ v. 表达。例句：Art expresses people's feelings. 派生：expression n. 表达。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：艺术场景拼图——画廊（art）、名画（painting）、雕塑（sculpture）、展览（exhibition）、有创意的画家（creative）、蒙娜丽莎（masterpiece）、欣赏画作的人（appreciate）、表达情感的画（express）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘看画、做艺术’转，记的时候按‘东西—人—行动’串起来。第一步，记东西词：painting（画）、sculpture（雕塑）、masterpiece（杰作）、exhibition（展览）；第二步，记人词：artist（艺术家）、painter（画家）、sculptor（雕塑家）；第三步，记行动词：create（创造）、appreciate（欣赏）、express（表达）。严格地说：每个词过四关——读音、意思、例句、派生，create—creative—creation—creativity 一家要成串记。一句话总结：东西、人、行动三组记，词族成串记。",
+          "example": {
+            "stem": "The Mona Lisa is a famous _____. A．masterpiece B．exhibition C．sculpture D．artist",
+            "solution": "思路：‘蒙娜丽莎是一幅著名的杰作’，用 masterpiece。答案：A。易错步骤：选 D artist——artist 是‘艺术家’（人），蒙娜丽莎是画，是作品。"
+          },
+          "pitfall": "最容易错的是 painting 和 painter：painting 是‘画’（东西），painter 是‘画家’（人）。另一个易错点是 appreciate 的两个意思：‘欣赏’（艺术）和‘感激’（帮助），要看宾语。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "We visited an art _____ yesterday.（ ）",
+              "options": [
+                "A．exhibition",
+                "B．masterpiece",
+                "C．sculpture",
+                "D．artist"
+              ],
+              "answer": "A",
+              "explanation": "‘参观了一个艺术展览’，用 exhibition。"
+            },
+            {
+              "stem": "Art _____ people's feelings and ideas.（ ）",
+              "options": [
+                "A．appreciates",
+                "B．expresses",
+                "C．creates",
+                "D．exhibits"
+              ],
+              "answer": "B",
+              "explanation": "‘艺术表达人们的情感和思想’，用 express。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u4-02",
+          "title": "阅读：艺术作品赏析[待宁确认]",
+          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘艺术作品赏析’编写，标题与细节请宁核对。课文（据 Scope 推断标题为 Cities for art fans）讲艺术之美：不同城市有不同的艺术（巴黎的卢浮宫、北京的故宫），艺术作品反映了一个时代和一种文化；欣赏艺术要慢慢看、用心感受。主旨：艺术是文化的镜子，值得慢慢欣赏。阅读方法：赏析类文章抓‘作品—特点—感受’；细节题定位到作品或城市。",
+          "formulas": [
+            "赏析类文章：作品 — 特点 — 感受",
+            "细节题：定位到作品或城市"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：左右对照——左边卢浮宫与蒙娜丽莎，右边故宫与中国画，中间写‘艺术是文化的镜子’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一场‘艺术之旅’，每到一个城市，看那里的艺术。第一步，分城市：巴黎有什么？北京有什么？第二步，抓特点：每件作品美在哪？第三步，抓感受：作者觉得欣赏艺术应该怎么样（慢慢看、用心感受）？严格地说：赏析文 = 作品 + 特点 + 感受，细节题定位作品或城市，主旨题看结尾。一句话总结：跟着城市走，特点是细节，感受是主旨。",
+          "example": {
+            "stem": "What does the writer think we should do when we enjoy art? A．Look at it quickly. B．Take our time and feel it with our hearts. C．Only look at famous works. D．Take photos of everything.",
+            "solution": "思路：欣赏艺术要慢慢看、用心感受。答案：B。易错步骤：选 A‘快速看’——与作者观点相反，艺术要慢慢欣赏。"
+          },
+          "pitfall": "最容易错的是把‘看得多’当成‘看得好’：欣赏艺术不在数量，在用心。做题要定位到作者的建议句。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "According to the passage, art reflects（ ）",
+              "options": [
+                "A．only the artist's life",
+                "B．a time and a culture",
+                "C．nothing at all",
+                "D．only beautiful things"
+              ],
+              "answer": "B",
+              "explanation": "艺术作品反映了一个时代和一种文化。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how to paint",
+                "B．art in different cities and how to enjoy it",
+                "C．the history of Paris",
+                "D．how to buy paintings"
+              ],
+              "answer": "B",
+              "explanation": "全文讲不同城市的艺术以及如何欣赏艺术。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u4-03",
+          "title": "语法：现在进行时被动语态",
+          "basic": "现在进行时被动语态（Present continuous passive）：am/is/are being + 过去分词。用法：表示现在正在进行的被动动作，如 The painting is being restored.（这幅画正在被修复。）/ The new museum is being built.（新博物馆正在建设中。）与一般现在时被动语态的区别：现在进行时被动强调‘正在进行’，一般现在时被动强调‘常态’，如 The museum is open every day.（常态）/ The museum is being cleaned now.（正在进行）。判断方法：先看时间状语（now/at the moment → 进行时），再看主语与动词的关系（被动 → be being + 过去分词）。",
+          "formulas": [
+            "am/is/are being + 过去分词",
+            "常与 now/at the moment/look!/listen! 连用",
+            "与一般现在时被动语态的区别：进行时强调‘正在进行’，一般现在时强调‘常态’"
+          ],
+          "derived_formulas": [
+            "be being done（现在进行时被动）≠ be done（一般现在时被动）",
+            "否定：am/is/are not being done；疑问：Am/Is/Are + 主语 + being done?",
+            "being 不可省略：is being built 不能写成 is built（意思变了）"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：左右对照——左边现在进行时被动（正在进行，例 The painting is being restored now），右边一般现在时被动（常态，例 The museum is open every day）；下方写结构 am/is/are being + 过去分词，并用红框标‘being 不可省略’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：现在进行时被动语态像‘正在直播’，直播的是‘被……’的事。第一步，看时间：now/at the moment 是进行时的信号；第二步，看主语：主语是被修复、被建造的，用 be being + 过去分词；第三步，别漏 being：is built 是‘被建（常态）’，is being built 是‘正在被建’，漏了 being 意思就变了。严格地说：现在进行时被动 = 进行时（正在进行）+ 被动（主语是承受者），being 是标志。一句话总结：now 是信号，being 是标志，漏了 being 意思变。",
+          "example": {
+            "stem": "The new museum _____ now. A．is built B．is being built C．was built D．will be built",
+            "solution": "思路：now 是进行时的标志，主语 museum 是被建造的，用现在进行时被动语态 is being built。答案：B。易错步骤：选 A is built——is built 是一般现在时被动，表常态，不能与 now 连用。"
+          },
+          "pitfall": "最容易错的是漏掉 being：is being built 写成 is built，意思就从‘正在被建’变成了‘被建（常态）’。另一个易错点是 now/at the moment 后面用一般现在时——看到 now 就要用进行时。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "Look! The painting _____ by the artist right now.（ ）",
+              "options": [
+                "A．is painted",
+                "B．is being painted",
+                "C．was painted",
+                "D．will be painted"
+              ],
+              "answer": "B",
+              "explanation": "Look! 和 right now 是进行时的信号，画正在被画，用 is being painted。"
+            },
+            {
+              "stem": "The road _____ at the moment. Please take another way.（ ）",
+              "options": [
+                "A．is repaired",
+                "B．is being repaired",
+                "C．was repaired",
+                "D．will be repaired"
+              ],
+              "answer": "B",
+              "explanation": "at the moment 是进行时标志，路正在被修，用 is being repaired。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u4-04",
+          "title": "写作：艺术作品介绍",
+          "basic": "本单元写作任务：写一篇艺术作品介绍（Writing about an artwork）。结构：① 开头：作品名、作者、创作时间（This is… by…）；② 主体：描述作品（画了什么、用了什么颜色、有什么特点）+ 谈感受（I think… / It makes me feel…）；③ 结尾：总体评价（It is a great work because…）。语言要点：一般现在时描述作品；用形容词写颜色和感受；评价用 I think… / In my opinion…",
+          "formulas": [
+            "开头：作品名 + 作者 + 创作时间",
+            "主体：描述作品 + 谈感受",
+            "结尾：总体评价"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一篇艺术作品介绍手稿，配蒙娜丽莎图片；关键句用不同颜色标出：开头（作品信息）、主体（描述+感受）、结尾（评价）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：介绍艺术作品像给朋友‘讲一幅画’，先说这是什么画、谁画的，再说画里有什么、你看了什么感觉，最后说它为什么好。第一步，开头写作品名、作者、时间；第二步，主体描述画面（颜色、人物、构图），再谈自己的感受；第三步，结尾总体评价。严格地说：作品介绍 = 信息 + 描述 + 感受 + 评价，缺了感受就是说明书。一句话总结：先说是什么，再说画了什么和感受，最后评价。",
+          "example": {
+            "stem": "下面哪句最适合放在艺术作品介绍的主体部分？A．The Mona Lisa was painted by Leonardo da Vinci. B．The woman in the painting has a mysterious smile. C．It is a great work because it shows the beauty of art. D．I like art very much.",
+            "solution": "思路：主体要描述画面。B 描述了画中女子的神秘微笑，正确；A 是开头信息，C 是结尾评价，D 是个人感受（可放主体谈感受部分，但 B 更直接是描述）。答案：B。易错步骤：把信息句当成描述——描述要写画面内容，不是作者信息。"
+          },
+          "pitfall": "最容易错的是作品介绍只有信息没有描述：只写‘谁画的、哪年画的’，不写‘画里有什么’，就不是介绍。记住：主体要写画面（颜色、人物、构图）和感受。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "介绍艺术作品时，描述画面最适合用（ ）",
+              "options": [
+                "A．形容词",
+                "B．副词",
+                "C．动词",
+                "D．介词"
+              ],
+              "answer": "A",
+              "explanation": "描述颜色、形状、感受用形容词。"
+            },
+            {
+              "stem": "下列哪句适合写进作品介绍的结尾？（ ）",
+              "options": [
+                "A．The painting shows a woman.",
+                "B．It is a great work because it touches people's hearts.",
+                "C．The artist was born in Italy.",
+                "D．The painting is in the Louvre."
+              ],
+              "answer": "B",
+              "explanation": "结尾总体评价，用 because 讲原因。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用现在进行时被动语态填空（2题）",
+        "阅读理解：艺术作品赏析 细节题（2题）",
+        "写作：写一篇艺术作品介绍（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "The house _____ at the moment.（ ）",
+            "options": [
+              "A．is painted",
+              "B．is being painted",
+              "C．was painted",
+              "D．will be painted"
+            ],
+            "answer": "B",
+            "explanation": "at the moment 是进行时标志，房子正在被粉刷，用 is being painted。"
+          },
+          {
+            "stem": "A new bridge _____ over the river now.（ ）",
+            "options": [
+              "A．is built",
+              "B．is being built",
+              "C．was built",
+              "D．will be built"
+            ],
+            "answer": "B",
+            "explanation": "now 是进行时标志，桥正在被建，用 is being built。"
+          },
+          {
+            "stem": "The Mona Lisa _____ by millions of people every year.（ ）",
+            "options": [
+              "A．is visited",
+              "B．is being visited",
+              "C．was visited",
+              "D．will be visited"
+            ],
+            "answer": "A",
+            "explanation": "every year 表常态，用一般现在时被动语态 is visited；is being visited 表‘正在被参观’，与 every year 不搭配。"
+          },
+          {
+            "stem": "The painting _____ in the museum is very famous.（ ）",
+            "options": [
+              "A．exhibiting",
+              "B．exhibited",
+              "C．exhibit",
+              "D．to exhibit"
+            ],
+            "answer": "B",
+            "explanation": "‘在博物馆展出的画’，画与展出是被动关系，用 exhibited 作定语。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：参观艺术展（10 空，考查本单元词汇与被动语态）",
+          "阅读理解：艺术作品（4 小题，主旨+细节+推理）",
+          "语法填空：用被动语态填空（5 空，现在进行时+一般现在时）",
+          "书面表达：介绍一幅你喜欢的艺术作品（80 词左右）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b3-u5",
+      "section_name": "Unit 5 What an adventure!",
+      "points": [
+        {
+          "point_id": "english-b3-u5-01",
+          "title": "核心词汇：冒险、探险类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① adventure /ədˈventʃə(r)/ n. 冒险（本单元复现）。例句：Climbing Qomolangma is a great adventure. 派生：adventurous adj. 爱冒险的；adventurer n. 冒险家。② explore /ɪkˈsplɔː(r)/ v. 探索；探险。例句：Xu Xiake explored many places in China. 派生：exploration n. 探索；explorer n. 探险家。③ risk /rɪsk/ n. 风险；v. 冒险。例句：Climbing is full of risks. / He risked his life to save others. 派生：risky adj. 危险的。搭配：take a risk 冒险；at risk 处境危险。④ brave /breɪv/ adj. 勇敢的。例句：The brave climbers reached the top. 派生：bravery n. 勇敢。⑤ challenge /ˈtʃælɪndʒ/ n./v. 挑战（本单元复现）。例句：Climbing Qomolangma is a big challenge. 派生：challenging adj. 富有挑战性的。⑥ survive /səˈvaɪv/ v. 幸存；生存（本单元复现）。例句：Few climbers survived the storm. 派生：survival n. 生存；survivor n. 幸存者。⑦ journey /ˈdʒɜːni/ n. 旅程（本单元复现）。例句：The journey to the top took weeks. 派生：无派生。⑧ courage /ˈkʌrɪdʒ/ n. 勇气。例句：It takes courage to climb Qomolangma. 派生：courageous adj. 勇敢的；encourage v. 鼓励。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：登山探险场景拼图——珠峰（adventure）、探险家（explore）、悬崖风险（risk）、勇敢的登山者（brave）、挑战（challenge）、暴风雪中幸存（survive）、登顶路线（journey）、勇气（courage）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘登山探险’转，记的时候按‘人—行动—品质’串起来。第一步，记人词：adventurer（冒险家）、explorer（探险家）；第二步，记行动词：explore（探索）、risk（冒险）、survive（幸存）；第三步，记品质词：brave（勇敢的）、courage（勇气）、challenge（挑战）。严格地说：每个词过四关——读音、意思、例句、派生，courage—courageous—encourage 一家要成串记。一句话总结：人、行动、品质三组记，词族成串记。",
+          "example": {
+            "stem": "It takes _____ to climb Qomolangma. A．courage B．risk C．journey D．challenge",
+            "solution": "思路：‘登珠峰需要勇气’，用 courage。答案：A。易错步骤：选 B risk——risk 是‘风险’，‘需要风险’说不通；It takes courage to do sth. 是固定句型。"
+          },
+          "pitfall": "最容易错的是 courage 和 brave：courage 是名词‘勇气’，brave 是形容词‘勇敢的’，It takes courage to… 是固定句型。另一个易错点是 risk 的搭配：take a risk（冒险）、at risk（处境危险）。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Xu Xiake _____ many places in China in the Ming Dynasty.（ ）",
+              "options": [
+                "A．explored",
+                "B．adventured",
+                "C．risked",
+                "D．survived"
+              ],
+              "answer": "A",
+              "explanation": "‘徐霞客探索了中国很多地方’，用 explore。"
+            },
+            {
+              "stem": "Climbing Qomolangma is full of _____.（ ）",
+              "options": [
+                "A．courage",
+                "B．risks",
+                "C．journeys",
+                "D．bravery"
+              ],
+              "answer": "B",
+              "explanation": "‘登珠峰充满风险’，be full of risks。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u5-02",
+          "title": "阅读：冒险故事[待宁确认]",
+          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘冒险故事’编写，标题与细节请宁核对。课文（据 Scope 推断标题为 Climbing Qomolangma: worth the risks?）讲登珠峰的冒险：登山者面临严寒、缺氧、暴风雪，有人成功登顶，有人永远留在了山上；人们争论登珠峰值不值得冒险。主旨：冒险需要勇气和准备，值得与否因人而异；但人类探索的精神值得尊敬。阅读方法：议论性文章先找观点（值得/不值得），再找论据（成功与牺牲）；细节题定位到具体数字或事实。",
+          "formulas": [
+            "议论文：观点（值得/不值得）+ 论据（成功与牺牲）",
+            "细节题：定位到具体数字或事实"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：珠峰登山场景——登山者向顶峰攀登，旁边标出严寒、缺氧、暴风雪三个困难，下方是问题：Worth the risks?（值得冒险吗？）",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一场‘辩论’，正方说‘值得，登顶是人类精神的胜利’，反方说‘不值得，太多人牺牲了’。第一步，找观点：作者的态度是什么？第二步，找论据：成功登顶的例子和牺牲的例子；第三步，主旨看结尾：冒险需要勇气和准备，探索精神值得尊敬。严格地说：议论文 = 观点 + 论据，细节题定位事实，主旨题看结尾。一句话总结：先找观点，再看论据，结尾见态度。",
+          "example": {
+            "stem": "What is the writer's opinion on climbing Qomolangma? A．It is not worth the risks at all. B．It is worth the risks for everyone. C．It needs courage and preparation, and the spirit of exploration is to be respected. D．Only young people should try it.",
+            "solution": "思路：作者认为登珠峰需要勇气和准备，探索精神值得尊敬，没有简单地说值得或不值得。答案：C。易错步骤：选 A‘完全不值得’——作者没有全盘否定；选 B‘对每个人都值得’——作者强调需要准备，不是人人都适合。"
+          },
+          "pitfall": "最容易错的是把‘中立/辩证’的观点读成‘一边倒’：议论文的观点常常是‘既……又……’，做题要看作者的完整态度。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "What difficulties do climbers face on Qomolangma?（ ）",
+              "options": [
+                "A．Cold, lack of oxygen and storms.",
+                "B．Too many tourists.",
+                "C．No food at all.",
+                "D．Wild animals."
+              ],
+              "answer": "A",
+              "explanation": "登珠峰面临严寒、缺氧、暴风雪。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how to climb mountains",
+                "B．climbing Qomolangma and whether it is worth the risks",
+                "C．the height of Qomolangma",
+                "D．how to prepare food for climbing"
+              ],
+              "answer": "B",
+              "explanation": "全文讲登珠峰以及是否值得冒险。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u5-03",
+          "title": "语法：过去将来时",
+          "basic": "过去将来时（Past future）：表示从过去某时看将来的动作或状态。① would do：用于宾语从句（间接引语），主句是过去时，从句用 would + 动词原形，如 He said he would climb Qomolangma one day.（他说他总有一天要登珠峰。）② was/were going to do：表示过去的计划或打算，如 I was going to visit him, but I was too busy.（我本打算去看他，但太忙了。）③ was/were about to do：表示过去‘正要做’，如 We were about to leave when it began to rain. ④ was/were to do：表示过去按计划将要做，如 The meeting was to start at 9:00. 判断方法：先看主句时态（过去时 → 从句用过去将来时），再看意思（计划用 was going to，‘正要’用 was about to）。",
+          "formulas": [
+            "would do（间接引语：主句过去时 → 从句 would do）",
+            "was/were going to do（过去的计划）",
+            "was/were about to do（过去‘正要做’）",
+            "was/were to do（过去按计划将要做）"
+          ],
+          "derived_formulas": [
+            "主句过去时 + 从句 would do：时态呼应（He said he would…）",
+            "was going to do ≠ would do：前者表计划，后者表意愿/间接引语",
+            "was about to do 常与 when 连用：We were about to leave when…"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：时间轴——过去某时（主句 said）→ 将来（从句 would climb）；下方四栏对照表：would do / was going to do / was about to do / was to do，每栏配例句和意思。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：过去将来时像‘站在过去，望向未来’。第一步，看主句：主句是过去时（said），从句的将来就要退后一步，用 would do；第二步，看意思：是‘计划’用 was going to do，是‘正要做’用 was about to do，是‘按计划’用 was to do；第三步，记时态呼应：主句过去时，从句的 will 要变成 would。严格地说：过去将来时 = 过去时态 + 将来意义，will → would 是核心。一句话总结：主句过去时，从句 will 变 would，计划用 was going to。",
+          "example": {
+            "stem": "He said he _____ climb Qomolangma one day. A．will B．would C．is going to D．shall",
+            "solution": "思路：主句 said 是过去时，从句的将来时要退后，will 变成 would。答案：B。易错步骤：选 A will——间接引语中主句是过去时，从句要时态呼应，will 必须变成 would。"
+          },
+          "pitfall": "最容易错的是时态不呼应：主句是过去时，从句的 will/shall/can/may 要相应变成 would/should/could/might。另一个易错点是 was going to 和 would：was going to 表过去的计划，would 在宾语从句中表将来的意愿。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "I _____ visit him yesterday, but I was too busy.（ ）",
+              "options": [
+                "A．am going to",
+                "B．was going to",
+                "C．will",
+                "D．would"
+              ],
+              "answer": "B",
+              "explanation": "‘我昨天本打算去看他，但太忙了’，过去的计划用 was going to do。"
+            },
+            {
+              "stem": "We _____ leave when it began to rain.（ ）",
+              "options": [
+                "A．are about to",
+                "B．were about to",
+                "C．will",
+                "D．would"
+              ],
+              "answer": "B",
+              "explanation": "‘我们正要离开，突然下起雨来’，过去‘正要做’用 were about to do。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u5-04",
+          "title": "写作：冒险经历记叙",
+          "basic": "本单元写作任务：写一篇冒险经历记叙（Writing about a diving experience / 冒险经历记叙）。结构：① 开头：时间、地点、人物（Last summer, I…）；② 主体：按时间顺序写经过（First… Then… Suddenly…），写遇到的困难和怎么克服；③ 结尾：感受与收获（I learned… / It was…）。语言要点：一般过去时写经历；用 Suddenly/Finally 写转折和高潮；用形容词写感受（exciting/dangerous）。",
+          "formulas": [
+            "开头：时间 + 地点 + 人物",
+            "主体：按时间顺序写经过（困难 + 克服）",
+            "结尾：感受与收获"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一篇冒险经历手稿，配登山照片；关键句用不同颜色标出：开头（时间地点人物）、主体（经过：困难+克服）、结尾（感受收获）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写冒险经历像讲一个‘历险故事’，先说去哪了，再说遇到了什么困难、怎么克服的，最后说学到了什么。第一步，开头写时间、地点、人物；第二步，主体按时间顺序写，困难处用 Suddenly 写转折，高潮处写怎么克服；第三步，结尾写感受和收获。严格地说：冒险记叙 = 经过 + 困难 + 克服 + 收获，缺了困难就不是冒险。一句话总结：先说去哪，再说遇到什么困难怎么克服，最后说学到了什么。",
+          "example": {
+            "stem": "下面哪句最适合放在冒险经历的主体部分？A．Last summer, I went climbing with my friends. B．Suddenly, it began to rain heavily and we had to find shelter. C．I learned that we should never give up. D．Climbing is a good sport.",
+            "solution": "思路：主体要写经过中的困难和转折。B 用 Suddenly 写突发困难，正确；A 是开头，C 是结尾，D 是议论。答案：B。易错步骤：把感受句放到主体——主体要写经过，不是感受。"
+          },
+          "pitfall": "最容易错的是冒险经历没有困难：只写‘去了哪、看到了什么’，没有遇到困难、没有克服，就不是冒险。记住：主体必须有困难（Suddenly…）和克服（Finally…）。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写冒险经历时，写转折最适合用的词是（ ）",
+              "options": [
+                "A．Suddenly",
+                "B．First",
+                "C．Finally",
+                "D．In my opinion"
+              ],
+              "answer": "A",
+              "explanation": "写突发困难用 Suddenly。"
+            },
+            {
+              "stem": "下列哪句适合写进冒险经历的结尾？（ ）",
+              "options": [
+                "A．Suddenly, it began to rain.",
+                "B．We climbed for three hours.",
+                "C．I learned that we should never give up in face of difficulties.",
+                "D．We went climbing last summer."
+              ],
+              "answer": "C",
+              "explanation": "结尾写收获：我明白了面对困难决不放弃。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用过去将来时填空（2题）",
+        "阅读理解：冒险故事 细节与推理（2题）",
+        "写作：写一篇冒险经历记叙（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "He told me he _____ come the next day.（ ）",
+            "options": [
+              "A．will",
+              "B．would",
+              "C．is going to",
+              "D．shall"
+            ],
+            "answer": "B",
+            "explanation": "主句 told 是过去时，从句用 would。"
+          },
+          {
+            "stem": "She said she _____ be a doctor when she grew up.（ ）",
+            "options": [
+              "A．will",
+              "B．would",
+              "C．is going to",
+              "D．shall"
+            ],
+            "answer": "B",
+            "explanation": "主句 said 是过去时，从句用 would。"
+          },
+          {
+            "stem": "I _____ to help him, but I didn't have time.（ ）",
+            "options": [
+              "A．am going",
+              "B．was going",
+              "C．will go",
+              "D．go"
+            ],
+            "answer": "B",
+            "explanation": "‘我本打算帮他，但没时间’，过去的计划用 was going to。"
+          },
+          {
+            "stem": "It takes _____ to face difficulties.（ ）",
+            "options": [
+              "A．courage",
+              "B．risk",
+              "C．journey",
+              "D．adventure"
+            ],
+            "answer": "A",
+            "explanation": "‘面对困难需要勇气’，It takes courage to…。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：登珠峰（10 空，考查本单元词汇与过去将来时）",
+          "阅读理解：冒险故事（4 小题，主旨+细节+推理）",
+          "语法填空：用过去将来时填空（5 空）",
+          "书面表达：写一篇冒险经历记叙（80 词左右，困难+克服+收获）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b3-u6",
+      "section_name": "Unit 6 Disaster and hope",
+      "points": [
+        {
+          "point_id": "english-b3-u6-01",
+          "title": "核心词汇：灾难、救援类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① disaster /dɪˈzɑːstə(r)/ n. 灾难。例句：The earthquake was a terrible disaster. 派生：disastrous adj. 灾难性的。② earthquake /ˈɜːθkweɪk/ n. 地震。例句：The earthquake happened in 1976. 派生：无派生，earth（大地）+ quake（震动）合成词。③ flood /flʌd/ n. 洪水；v. 淹没。例句：The flood destroyed many houses. 派生：无派生，注意 flood 作动词是‘淹没’。④ rescue /ˈreskjuː/ v./n. 救援；营救。例句：Soldiers rescued many people. 派生：rescuer n. 救援者。搭配：rescue sb. from…（把某人从……救出来）。⑤ hope /həʊp/ n./v. 希望。例句：Never lose hope. / We hope to rebuild our home. 派生：hopeful adj. 有希望的；hopeless adj. 绝望的。⑥ rebuild /ˌriːˈbɪld/ v. 重建。例句：People rebuilt their homes after the earthquake. 派生：无派生，re-（再）+ build（建造）。⑦ volunteer /ˌvɒlənˈtɪə(r)/ n. 志愿者（本单元复现）。例句：Many volunteers came to help. 派生：voluntary adj. 自愿的。⑧ survive /səˈvaɪv/ v. 幸存；生存（本单元复现）。例句：Few people survived the disaster. 派生：survival n. 生存；survivor n. 幸存者。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：灾难与救援场景拼图——地震废墟（disaster/earthquake）、洪水（flood）、救援队（rescue）、希望的烛光（hope）、重建的家园（rebuild）、志愿者（volunteer）、幸存者（survive）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘灾难来了怎么办’转，记的时候按‘灾难—救援—重建’串起来。第一步，记灾难词：disaster（灾难）、earthquake（地震）、flood（洪水）；第二步，记救援词：rescue（救援）、volunteer（志愿者）、survive（幸存）；第三步，记重建词：rebuild（重建）、hope（希望）。严格地说：每个词过四关——读音、意思、例句、派生，rebuild 是 re- + build，‘重新建造’。一句话总结：灾难、救援、重建三组记，派生顺词根走。",
+          "example": {
+            "stem": "Soldiers _____ many people from the earthquake. A．rescued B．survived C．rebuilt D．hoped",
+            "solution": "思路：‘士兵们从地震中救出了很多人’，用 rescue sb. from…。答案：A。易错步骤：选 B survived——survive 是‘幸存’（主语是受灾的人），不是‘救人’。"
+          },
+          "pitfall": "最容易错的是 rescue 和 survive：rescue 是‘救别人’（主语是救援者），survive 是‘自己活下来’（主语是受灾者）。另一个易错点是 hope：hope to do sth.（希望做某事），hopeful 是‘有希望的’，hopeless 是‘绝望的’。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Never lose _____ even in the darkest time.（ ）",
+              "options": [
+                "A．hope",
+                "B．disaster",
+                "C．flood",
+                "D．earthquake"
+              ],
+              "answer": "A",
+              "explanation": "‘即使在最黑暗的时候也不要失去希望’，lose hope 是固定搭配。"
+            },
+            {
+              "stem": "People _____ their homes after the earthquake.（ ）",
+              "options": [
+                "A．rescued",
+                "B．survived",
+                "C．rebuilt",
+                "D．hoped"
+              ],
+              "answer": "C",
+              "explanation": "‘地震后人们重建了家园’，用 rebuild。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u6-02",
+          "title": "阅读：灾难中的希望[待宁确认]",
+          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘灾难中的希望’编写，标题与细节请宁核对。课文（据 Scope 推断标题为 A city frozen in time）讲灾难中的希望：地震/洪水摧毁了家园，但人们没有放弃，救援队、志愿者、幸存者互相帮助，重建家园；灾难之后，星星依然升起（Stars after the storm）。主旨：灾难无情人有情，希望在人间。阅读方法：记叙文抓‘灾难—救援—重建’；细节题定位到具体行动。",
+          "formulas": [
+            "记叙文：灾难 — 救援 — 重建",
+            "细节题：定位到具体行动"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：灾难与希望对照——左边废墟与洪水，右边救援队、志愿者、重建的家园和升起的星星，配文字‘灾难无情人有情，希望在人间’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一部‘灾难片’，开头是灾难，中间是救援，结尾是重建和希望。第一步，分三段：灾难（发生了什么）、救援（谁来帮忙）、重建（怎么重建）；第二步，抓感人细节：救援队、志愿者、幸存者互相帮助的具体事；第三步，主旨看结尾：希望在人间。严格地说：记叙文 = 灾难 + 救援 + 重建，细节题定位行动，主旨题看结尾。一句话总结：分三段找行动，结尾见希望。",
+          "example": {
+            "stem": "What gives people hope after the disaster? A．Money only. B．Help from rescuers, volunteers and each other. C．Leaving the city forever. D．Waiting for others to help.",
+            "solution": "思路：灾难后是救援队、志愿者和人们互相帮助给了希望。答案：B。易错步骤：选 D‘等别人来帮’——文章强调的是互相帮助、共同重建，不是被动等待。"
+          },
+          "pitfall": "最容易错的是把‘希望’的来源想窄：希望不只来自钱，更来自人与人之间的帮助。做题要定位到救援和重建的具体行动。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "After the disaster, people（ ）",
+              "options": [
+                "A．gave up hope",
+                "B．helped each other and rebuilt their homes",
+                "C．left and never came back",
+                "D．did nothing"
+              ],
+              "answer": "B",
+              "explanation": "灾后人们互相帮助、重建家园。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how terrible disasters are",
+                "B．hope and love after a disaster",
+                "C．how to predict earthquakes",
+                "D．how to build houses"
+              ],
+              "answer": "B",
+              "explanation": "全文讲灾难之后的希望与爱。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u6-03",
+          "title": "语法：省略句",
+          "basic": "省略句（Ellipsis）：为了避免重复，在不影响理解的情况下省略句子的某些成分。① 状语从句中省略主语 + be：If possible, come tomorrow.（= If it is possible… 如果可能的话，明天来。）/ When necessary, ask for help.（= When it is necessary… 必要时求助。）/ Though tired, he kept working.（= Though he was tired… 虽然累了，他继续工作。）② 对话中的省略：—Are you ready? —Yes, I am.（省略 ready）/ —Who broke the window? —Tom.（省略 It was Tom who…）③ 并列句中的省略：He likes music and she (likes) dancing.（后半句省略 likes）/ I can swim and so can he. ④ 固定省略：If any（如果有的话）、If so（如果是这样）、If not（如果不是这样）。判断方法：先补全省略的部分，再看句子是否完整；省略后意思不变、不会产生歧义才能省。",
+          "formulas": [
+            "状语从句：If possible（= If it is possible）",
+            "状语从句：When necessary（= When it is necessary）",
+            "对话省略：—Are you ready? —Yes, I am.（省略 ready）",
+            "固定省略：If any / If so / If not"
+          ],
+          "derived_formulas": [
+            "省略条件：主语 + be 可省（从句主语与主句主语一致时）",
+            "省略后意思不变、无歧义才能省",
+            "Though + 形容词/分词：Though tired, he kept working."
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：左右对照表——左边完整句（If it is possible, come tomorrow.），右边省略句（If possible, come tomorrow.），中间箭头标‘省略 it is’；下方另列对话省略和固定省略 If any / If so / If not。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：省略句像‘说话图省事’，大家都明白的部分就不说了。第一步，看状语从句：if/when/though 后面如果主语和主句一样，be 动词可以省（If it is possible → If possible）；第二步，看对话：回答时重复的部分可以省（Yes, I am. 省了 ready）；第三步，记固定省略：If any（如果有的话）、If so（如果是这样）、If not（如果不是这样）。严格地说：省略 = 避免重复，省略后意思不变、无歧义；状语从句省略要求从句主语与主句主语一致。一句话总结：能省的是重复的部分，状语从句省主语 + be。",
+          "example": {
+            "stem": "If _____, please come tomorrow. A．possible B．you possible C．it possible D．possibleness",
+            "solution": "思路：If possible = If it is possible（如果可能的话），省略了 it is。答案：A。易错步骤：选 C it possible——it possible 不是完整结构，要么说 If it is possible，要么说 If possible。"
+          },
+          "pitfall": "最容易错的是省略后乱补：If possible 不能补成 If it possible，要补成 If it is possible。另一个易错点是省略条件：状语从句省略主语 + be，要求从句主语与主句主语一致，不一致不能省。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "_____ necessary, please ask for help.（ ）",
+              "options": [
+                "A．When",
+                "B．When it is",
+                "C．When is",
+                "D．When was"
+              ],
+              "answer": "A",
+              "explanation": "When necessary = When it is necessary（必要时），省略了 it is。"
+            },
+            {
+              "stem": "—Are you ready? —Yes, _____.（ ）",
+              "options": [
+                "A．I am ready",
+                "B．I am",
+                "C．I ready",
+                "D．I do"
+              ],
+              "answer": "B",
+              "explanation": "对话中省略重复部分：Yes, I am.（省略 ready）。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b3-u6-04",
+          "title": "写作：灾后重建报道",
+          "basic": "本单元写作任务：写一篇灾后重建报道（按框架：灾后重建报道；教材 Developing ideas 写作任务为 Writing safety guidelines 安全指南）。结构：① 开头：灾难的时间、地点、影响（On…, a terrible earthquake hit…）；② 主体：救援行动（谁来帮忙、做了什么）+ 重建进展（重建了什么、生活恢复得怎么样）；③ 结尾：希望与展望（People believe… / With hope, …）。语言要点：一般过去时写灾难和救援；用数字写损失和重建成果；结尾用希望句。",
+          "formulas": [
+            "开头：灾难的时间 + 地点 + 影响",
+            "主体：救援行动 + 重建进展",
+            "结尾：希望与展望"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一篇灾后重建报道手稿，配重建家园照片；关键句用不同颜色标出：开头（灾难）、主体（救援+重建）、结尾（希望）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写灾后报道像当‘新闻记者’，先说灾难是哪天、在哪、造成了什么影响，再说谁来救援、重建得怎么样，最后说人们对未来有信心。第一步，开头写灾难的时间、地点、影响；第二步，主体写救援行动和重建进展，用数字（救了多少人、重建了多少房子）；第三步，结尾写希望。严格地说：报道 = 灾难 + 救援 + 重建 + 希望，缺了希望就只是灾难记录。一句话总结：先说灾难，再说救援重建，最后写希望。",
+          "example": {
+            "stem": "下面哪句最适合放在灾后重建报道的结尾？A．A terrible earthquake hit the city on Monday. B．Rescuers saved many people. C．With hope in their hearts, people are rebuilding a better home. D．Many houses were destroyed.",
+            "solution": "思路：结尾要写希望与展望。C 写了希望和重建，正确；A、D 是灾难，应放开头；B 是救援，应放主体。答案：C。易错步骤：把灾难句放到结尾——结尾要写希望，不是重复灾难。"
+          },
+          "pitfall": "最容易错的是报道只有灾难没有希望：灾难、救援、重建写完了，结尾要写希望。另一个易错点是数字：损失和重建成果都要用数字（救了多少人、重建了多少房子），别只写‘很多’。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写灾后报道时，写灾难和救援最适合用的时态是（ ）",
+              "options": [
+                "A．一般过去时",
+                "B．一般现在时",
+                "C．一般将来时",
+                "D．现在进行时"
+              ],
+              "answer": "A",
+              "explanation": "写过去的灾难和救援用一般过去时。"
+            },
+            {
+              "stem": "下列哪句适合写进报道的主体部分？（ ）",
+              "options": [
+                "A．With hope, people will build a better home.",
+                "B．Volunteers came from all over the country to help.",
+                "C．A terrible earthquake hit the city.",
+                "D．People believe tomorrow will be better."
+              ],
+              "answer": "B",
+              "explanation": "主体写救援行动，用过去时。A、D 是结尾，C 是开头。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：补全省略句（2题）",
+        "阅读理解：灾难中的希望 细节与推理（2题）",
+        "写作：写一篇灾后重建报道（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "If _____, I'll help you.（ ）",
+            "options": [
+              "A．possible",
+              "B．you possible",
+              "C．it possible",
+              "D．possibleness"
+            ],
+            "answer": "A",
+            "explanation": "If possible = If it is possible（如果可能的话）。"
+          },
+          {
+            "stem": "Though _____, he kept working.（ ）",
+            "options": [
+              "A．tire",
+              "B．tiring",
+              "C．tired",
+              "D．to tire"
+            ],
+            "answer": "C",
+            "explanation": "Though tired = Though he was tired（虽然累了），省略 he was。"
+          },
+          {
+            "stem": "—Will you come? —If _____, I will.（ ）",
+            "options": [
+              "A．possible",
+              "B．you possible",
+              "C．it possible",
+              "D．possibleness"
+            ],
+            "answer": "A",
+            "explanation": "If possible = If it is possible。"
+          },
+          {
+            "stem": "When _____, please call me.（ ）",
+            "options": [
+              "A．in need",
+              "B．need",
+              "C．needing",
+              "D．needed"
+            ],
+            "answer": "A",
+            "explanation": "When in need = When you are in need（需要帮助时），固定省略。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：灾难中的希望（10 空，考查本单元词汇与省略句）",
+          "阅读理解：灾难与重建（4 小题，主旨+细节+推理）",
+          "语法填空：补全省略句（5 空）",
+          "书面表达：写一篇灾后重建报道（80 词左右，救援+重建+希望）"
+        ]
+      },
+      "section_note": ""
+    }
+  ]
+}

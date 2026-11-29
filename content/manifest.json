@@ -1,0 +1,176 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-11-29",
+  "total_points": 985,
+  "total_mc_questions": 1970,
+  "books": [
+    {
+      "file": "content/math-bixiu-1.json",
+      "book_id": "math-bixiu-1",
+      "book_name": "数学必修第一册",
+      "subject": "数学",
+      "points": 57,
+      "mc_questions": 114
+    },
+    {
+      "file": "content/math-bixiu-2.json",
+      "book_id": "math-bixiu-2",
+      "book_name": "数学必修第二册",
+      "subject": "数学",
+      "points": 57,
+      "mc_questions": 114
+    },
+    {
+      "file": "content/math-xuanxiu-2.json",
+      "book_id": "math-xuanxiu-2",
+      "book_name": "数学选择性必修第二册",
+      "subject": "数学",
+      "points": 21,
+      "mc_questions": 42
+    },
+    {
+      "file": "content/chinese-bixiu-shang.json",
+      "book_id": "chinese-bixiu-shang",
+      "book_name": "语文必修上册",
+      "subject": "语文",
+      "points": 69,
+      "mc_questions": 138
+    },
+    {
+      "file": "content/chinese-bixiu-xia.json",
+      "book_id": "chinese-bixiu-xia",
+      "book_name": "语文必修下册",
+      "subject": "语文",
+      "points": 60,
+      "mc_questions": 120
+    },
+    {
+      "file": "content/chinese-xuanxiu-zhong.json",
+      "book_id": "chinese-xuanxiu-zhong",
+      "book_name": "语文选择性必修中册",
+      "subject": "语文",
+      "points": 43,
+      "mc_questions": 86
+    },
+    {
+      "file": "content/chinese-zhuanxiang.json",
+      "book_id": "chinese-zhuanxiang",
+      "book_name": "语文专项能力",
+      "subject": "语文",
+      "points": 81,
+      "mc_questions": 162
+    },
+    {
+      "file": "content/english-bixiu-1.json",
+      "book_id": "english-bixiu-1",
+      "book_name": "英语必修第一册",
+      "subject": "英语",
+      "points": 24,
+      "mc_questions": 48
+    },
+    {
+      "file": "content/english-bixiu-2.json",
+      "book_id": "english-bixiu-2",
+      "book_name": "英语必修第二册",
+      "subject": "英语",
+      "points": 24,
+      "mc_questions": 48
+    },
+    {
+      "file": "content/english-bixiu-3.json",
+      "book_id": "english-bixiu-3",
+      "book_name": "英语必修第三册",
+      "subject": "英语",
+      "points": 24,
+      "mc_questions": 48
+    },
+    {
+      "file": "content/english-xuanxiu-2.json",
+      "book_id": "english-xuanxiu-2",
+      "book_name": "英语选择性必修第二册",
+      "subject": "英语",
+      "points": 24,
+      "mc_questions": 48
+    },
+    {
+      "file": "content/physics-bixiu-1.json",
+      "book_id": "physics-bixiu-1",
+      "book_name": "物理必修第一册",
+      "subject": "物理",
+      "points": 57,
+      "mc_questions": 114
+    },
+    {
+      "file": "content/physics-bixiu-2.json",
+      "book_id": "physics-bixiu-2",
+      "book_name": "物理必修第二册",
+      "subject": "物理",
+      "points": 54,
+      "mc_questions": 108
+    },
+    {
+      "file": "content/physics-bixiu-3.json",
+      "book_id": "physics-bixiu-3",
+      "book_name": "物理必修第三册",
+      "subject": "物理",
+      "points": 69,
+      "mc_questions": 138
+    },
+    {
+      "file": "content/physics-xuanxiu-1.json",
+      "book_id": "physics-xuanxiu-1",
+      "book_name": "物理选择性必修第一册",
+      "subject": "物理",
+      "points": 69,
+      "mc_questions": 138
+    },
+    {
+      "file": "content/chemistry-bixiu-1.json",
+      "book_id": "chemistry-bixiu-1",
+      "book_name": "化学必修第一册",
+      "subject": "化学",
+      "points": 33,
+      "mc_questions": 66
+    },
+    {
+      "file": "content/chemistry-bixiu-2.json",
+      "book_id": "chemistry-bixiu-2",
+      "book_name": "化学必修第二册",
+      "subject": "化学",
+      "points": 36,
+      "mc_questions": 72
+    },
+    {
+      "file": "content/chemistry-xuanxiu-2.json",
+      "book_id": "chemistry-xuanxiu-2",
+      "book_name": "化学选择性必修第二册 物质结构与性质",
+      "subject": "化学",
+      "points": 27,
+      "mc_questions": 54
+    },
+    {
+      "file": "content/biology-bixiu-1.json",
+      "book_id": "biology-bixiu-1",
+      "book_name": "生物必修一 分子与细胞",
+      "subject": "生物",
+      "points": 60,
+      "mc_questions": 120
+    },
+    {
+      "file": "content/biology-bixiu-2.json",
+      "book_id": "biology-bixiu-2",
+      "book_name": "生物必修二 遗传与进化",
+      "subject": "生物",
+      "points": 54,
+      "mc_questions": 108
+    },
+    {
+      "file": "content/biology-xuanxiu-2.json",
+      "book_id": "biology-xuanxiu-2",
+      "book_name": "生物选择性必修第二册 生物与环境",
+      "subject": "生物",
+      "points": 42,
+      "mc_questions": 84
+    }
+  ]
+}

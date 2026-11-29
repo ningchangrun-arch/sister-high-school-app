@@ -1,0 +1,1611 @@
+{
+  "book_id": "english-xuanxiu-2",
+  "book_name": "英语选择性必修第二册",
+  "edition": "2019",
+  "publisher": "外研社（《英语》新标准）",
+  "notes": "U1 语法（将来进行时）已核实；U2–U6 语法点按框架编写，未逐项核对教材原书，见各点标注 [待宁确认]，请宁核对。U5 课文以核实的 ‘Why Shennongjia’ 演讲为准，麦夸里岛为本单元另一篇阅读，见 U5 阅读要点标注。",
+  "sections": [
+    {
+      "section_id": "english-x2-u1",
+      "section_name": "Unit 1 Growing up",
+      "points": [
+        {
+          "point_id": "english-x2-u1-01",
+          "title": "核心词汇：成长、成年礼类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① adult /ˈædʌlt/ n. 成年人；adj. 成年的。例句：At 18, you become an adult. 派生：adulthood n. 成年。② ceremony /ˈserəməni/ n. 仪式；典礼。例句：The coming-of-age ceremony is important in many cultures. 派生：ceremonial adj. 仪式的。③ responsible /rɪˈspɒnsəbl/ adj. 负责的；有责任感的。例句：Adults should be responsible for their actions. 派生：responsibility n. 责任。搭配：be responsible for…（对……负责）。④ independent /ˌɪndɪˈpendənt/ adj. 独立的。例句：Growing up means becoming independent. 派生：independence n. 独立；depend v. 依靠。⑤ mature /məˈtʃʊə(r)/ adj. 成熟的；v. 成熟。例句：He is mature for his age. 派生：maturity n. 成熟。⑥ challenge /ˈtʃælɪndʒ/ n./v. 挑战（本单元复现）。例句：Growing up brings many challenges. 派生：challenging adj. 富有挑战性的。⑦ goal /ɡəʊl/ n. 目标（本单元复现）。例句：Set a goal for your future. 派生：无派生。⑧ decide /dɪˈsaɪd/ v. 决定。例句：It's time to decide your future. 派生：decision n. 决定。搭配：decide to do sth. / decide on sth.。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：成长场景拼图——成人礼仪式（ceremony/adult）、承担责任（responsible）、独自生活（independent）、成熟的青年（mature）、面对挑战（challenge）、目标（goal）、做决定（decide）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘长大意味着什么’转，记的时候按‘仪式—责任—独立’串起来。第一步，记仪式词：ceremony（仪式）、adult（成年人）；第二步，记品质词：responsible（负责的）、independent（独立的）、mature（成熟的）；第三步，记行动词：decide（决定）、challenge（挑战）。严格地说：每个词过四关——读音、意思、例句、派生，responsible—responsibility、independent—independence 是一对一的派生。一句话总结：仪式、品质、行动三组记，派生一对一记。",
+          "example": {
+            "stem": "At 18, you become an _____. A．adult B．ceremony C．challenge D．goal",
+            "solution": "思路：‘18 岁，你就成了成年人’，用 adult。答案：A。易错步骤：选 B ceremony——ceremony 是‘仪式’，不是人。"
+          },
+          "pitfall": "最容易错的是 adult 和 adulthood：adult 是‘成年人’（人），adulthood 是‘成年（时期）’。另一个易错点是 responsible 的搭配：be responsible for…（对……负责），for 后面是事或人。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Growing up means becoming _____.（ ）",
+              "options": [
+                "A．independent",
+                "B．ceremony",
+                "C．adult",
+                "D．challenge"
+              ],
+              "answer": "A",
+              "explanation": "‘长大意味着变得独立’，用 independent。注意：B ceremony 是名词‘仪式’，C adult 是名词‘成年人’，D challenge 是名词/动词‘挑战’，都不能填在 becoming 后面。"
+            },
+            {
+              "stem": "You should be _____ for your own actions.（ ）",
+              "options": [
+                "A．responsible",
+                "B．independent",
+                "C．mature",
+                "D．adult"
+              ],
+              "answer": "A",
+              "explanation": "‘你要为自己的行为负责’，be responsible for…。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u1-02",
+          "title": "阅读：Coming-of-age ceremonies / 纪伯伦《假如》",
+          "basic": "本单元阅读讲成年礼：不同文化有不同的成年礼（中国的成人礼、西方的 18 岁生日、日本的成人式等），成年意味着承担责任、独立生活。Developing ideas 阅读为纪伯伦《假如》（On Children 的选段 /《假如》）：父母是弓，孩子是箭，父母要给孩子自由，让他们飞向未来。主旨：长大意味着责任与独立，父母的爱是放手。阅读方法：文化对比类文章抓‘不同文化—相同意义’；诗歌/散文抓意象（弓与箭）和主旨句。",
+          "formulas": [
+            "文化对比：不同文化 — 相同意义（责任与独立）",
+            "诗歌散文：抓意象（弓与箭）+ 主旨句"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：左右对照——左边不同国家的成年礼（中国成人礼、西方 18 岁生日、日本成人式），右边纪伯伦的弓与箭意象图（父母是弓，孩子是箭），配文字‘长大意味着责任与独立’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的阅读像两幅画，一幅是各国的成年礼，一幅是纪伯伦的弓与箭。第一步，分文化：每个国家的成年礼有什么不同？第二步，找相同：不管哪个国家，成年都意味着责任和独立；第三步，读诗歌抓意象：父母是弓，孩子是箭，弓要把箭射向远方——意思是父母要给孩子自由。严格地说：文化对比文 = 不同 + 相同，诗歌 = 意象 + 主旨。一句话总结：先找不同，再找相同，意象是钥匙。",
+          "example": {
+            "stem": "According to Gibran, parents are like _____. A．arrows B．bows C．targets D．strings",
+            "solution": "思路：纪伯伦说父母是弓（bows），孩子是箭（arrows）。答案：B。易错步骤：选 A arrows——箭是孩子，不是父母。"
+          },
+          "pitfall": "最容易错的是弓和箭弄反：父母是弓（给予力量和方向），孩子是箭（飞向未来）。另一个易错点是主旨：纪伯伦讲的不是‘父母要管孩子’，而是‘父母要给孩子自由’。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Coming-of-age ceremonies in different cultures（ ）",
+              "options": [
+                "A．are exactly the same",
+                "B．are different in form but share the same meaning: responsibility and independence",
+                "C．are only for boys",
+                "D．are not important at all"
+              ],
+              "answer": "B",
+              "explanation": "不同文化的成年礼形式不同，但意义相同：责任与独立。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how to celebrate birthdays",
+                "B．growing up and what it means to become an adult",
+                "C．the history of China",
+                "D．how to be a good parent"
+              ],
+              "answer": "B",
+              "explanation": "全文讲成长以及成为成年人意味着什么。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u1-03",
+          "title": "语法：将来进行时",
+          "basic": "将来进行时（Future continuous）：will/shall be + 现在分词。用法：① 将来某一时刻正在进行的动作，如 This time tomorrow, I'll be flying to Beijing.（明天这个时候，我正在飞往北京。）/ At 8 tonight, she will be having dinner. ② 表示预定的将来动作或预测，如 The train will be arriving soon. ③ 表示礼貌的询问或请求，如 Will you be using your computer tonight?（今晚你用电脑吗？——委婉地问能不能借用。）④ 与一般将来时的区别：will do 表意愿/决定，will be doing 表客观的将来进程（不带感情色彩）。常用时间状语：this time tomorrow、by this time tomorrow、at this time next week、soon。判断方法：先看时间状语（将来某一时刻），再看动作是否正在进行。",
+          "formulas": [
+            "will/shall be + 现在分词",
+            "将来某一时刻正在进行：This time tomorrow, I'll be flying.",
+            "礼貌询问：Will you be using…?（委婉）",
+            "与一般将来时的区别：will do 表意愿，will be doing 表客观进程"
+          ],
+          "derived_formulas": [
+            "will be doing（将来进行）≠ will do（一般将来）",
+            "will be doing ≠ be doing（现在进行表将来安排）",
+            "否定：will not/won't be doing；疑问：Will + 主语 + be doing?"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：时间轴——现在（now）→ 将来某一时刻（this time tomorrow）→ 正在进行的动作（be flying）；下方三栏对照：will do（意愿）、will be doing（客观进程）、be doing（安排）；每栏配例句。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：将来进行时像‘给未来的某个时刻拍一张正在进行的照片’。第一步，看时间：this time tomorrow（明天这个时候）是将来进行时的信号；第二步，看动作：那个时刻动作正在进行，用 will be doing；第三步，分清三个‘将来’：will do 是‘我决定做’（带意愿），will be doing 是‘到时候正在做’（客观陈述），be doing 是‘已安排好要做’。严格地说：将来进行时 = 将来时间 + 进行状态，will be doing 是结构。一句话总结：this time tomorrow 是信号，will be doing 是结构，意愿与客观要分清。",
+          "example": {
+            "stem": "This time tomorrow, I _____ to Beijing. A．fly B．will fly C．will be flying D．am flying",
+            "solution": "思路：‘明天这个时候，我正在飞往北京’，将来某一时刻正在进行的动作，用将来进行时 will be flying。答案：C。易错步骤：选 B will fly——will fly 是一般将来时，表意愿或决定，不强调‘那个时刻正在进行’。"
+          },
+          "pitfall": "最容易错的是将来进行时和一般将来时混用：看到 this time tomorrow 就要用 will be doing，不是 will do。另一个易错点是 will be doing 和 be doing：be doing 表将来是‘已安排好的计划’，will be doing 是‘客观的将来进程’。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "At 8 tonight, she _____ dinner with her family.（ ）",
+              "options": [
+                "A．will be having",
+                "B．has",
+                "C．had",
+                "D．is having"
+              ],
+              "answer": "A",
+              "explanation": "‘今晚 8 点，她正在和家人吃晚饭’，将来某一时刻正在进行，用 will be having。"
+            },
+            {
+              "stem": "—Will you be using your computer tonight? —_____.（ ）",
+              "options": [
+                "A．Yes, I will be use it.",
+                "B．No, I won't be using it. Feel free to use it.",
+                "C．Yes, I used it.",
+                "D．No, I don't use it."
+              ],
+              "answer": "B",
+              "explanation": "礼貌询问‘今晚你用电脑吗’，回答用将来进行时：No, I won't be using it.（不用，你用吧。）A 项 will be use 是错的（be 后面要用 doing）。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u1-04",
+          "title": "写作：个人成长档案（portfolio）",
+          "basic": "本单元写作任务：写一份个人成长档案（portfolio）。结构：① 开头：自我介绍（姓名、年龄、年级）；② 主体：成长经历（按时间顺序：小时候—现在—未来），每段写一件事和收获；③ 结尾：对未来的展望（I hope… / In the future, I want to…）。语言要点：一般过去时写过去经历，一般现在时写现在，将来进行时/一般将来时写未来计划；用 First/Then/Now 写时间顺序。",
+          "formulas": [
+            "开头：自我介绍",
+            "主体：按时间顺序写成长经历（过去—现在—未来）",
+            "结尾：对未来的展望"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一份成长档案手稿，配时间轴（小时候—现在—未来），每段配一张小图（童年照片、现在的学校、未来的梦想）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写成长档案像给自己画一条‘时间轴’，从小时候画到现在，再画到未来。第一步，开头自我介绍；第二步，主体按时间顺序写三段：小时候的一件事、现在的一件事、未来想做的事，每段写收获；第三步，结尾展望未来。严格地说：成长档案 = 时间轴 + 每段的收获，缺了收获就是流水账。一句话总结：先画时间轴，每段写收获，最后展望未来。",
+          "example": {
+            "stem": "下面哪句最适合放在成长档案的结尾？A．I was born in 2009. B．I am a student in Grade 11. C．In the future, I want to be a doctor and help more people. D．When I was young, I liked drawing.",
+            "solution": "思路：结尾要展望未来。C 用 In the future 写未来计划，正确；A、D 是过去，B 是现在。答案：C。易错步骤：把过去句放到结尾——结尾要写未来，不是重复过去。"
+          },
+          "pitfall": "最容易错的是成长档案没有时间顺序：三段混在一起，读者不知道哪是过去、哪是现在。记住：按时间顺序写，每段开头用时间词（When I was young / Now / In the future）。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写成长档案时，写过去经历最适合用的时态是（ ）",
+              "options": [
+                "A．一般过去时",
+                "B．一般现在时",
+                "C．一般将来时",
+                "D．现在进行时"
+              ],
+              "answer": "A",
+              "explanation": "写过去的经历用一般过去时。"
+            },
+            {
+              "stem": "下列哪句适合写进成长档案的主体部分？（ ）",
+              "options": [
+                "A．In the future, I want to be a teacher.",
+                "B．When I was young, I was afraid of the dark, but now I am brave.",
+                "C．My name is Li Hua.",
+                "D．I hope to be a good person."
+              ],
+              "answer": "B",
+              "explanation": "主体按时间顺序写成长经历和变化。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用将来进行时填空（2题）",
+        "阅读理解：成年礼 细节与推理（2题）",
+        "写作：写一份个人成长档案（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "This time next week, we _____ our final exams.（ ）",
+            "options": [
+              "A．will take",
+              "B．will be taking",
+              "C．take",
+              "D．took"
+            ],
+            "answer": "B",
+            "explanation": "‘下周这个时候，我们正在考期末考试’，将来某一时刻正在进行，用 will be taking。"
+          },
+          {
+            "stem": "At this time tomorrow, he _____ in the library.（ ）",
+            "options": [
+              "A．will study",
+              "B．will be studying",
+              "C．studies",
+              "D．studied"
+            ],
+            "answer": "B",
+            "explanation": "‘明天这个时候，他正在图书馆学习’，用 will be studying。"
+          },
+          {
+            "stem": "—Will you be coming to the party? —Yes, _____.（ ）",
+            "options": [
+              "A．I will be",
+              "B．I will",
+              "C．I am",
+              "D．I do"
+            ],
+            "answer": "B",
+            "explanation": "回答将来进行时的问句，用 Yes, I will.（简略回答，不重复 be coming）。"
+          },
+          {
+            "stem": "Growing up means _____ responsible for our actions.（ ）",
+            "options": [
+              "A．be",
+              "B．being",
+              "C．to be",
+              "D．been"
+            ],
+            "answer": "B",
+            "explanation": "means doing sth.（意味着做某事），用动名词 being。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：长大成人（10 空，考查本单元词汇与将来进行时）",
+          "阅读理解：成年礼（4 小题，主旨+细节+推理）",
+          "语法填空：用将来进行时填空（5 空）",
+          "书面表达：写一份个人成长档案（80 词左右，过去—现在—未来）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-x2-u2",
+      "section_name": "Unit 2 Improving yourself",
+      "points": [
+        {
+          "point_id": "english-x2-u2-01",
+          "title": "核心词汇：自我提升类词汇",
+          "basic": "本单元核心词（已核对配套教辅词表；录音音频后续添加）：① occupy /ˈɒkjupaɪ/ v. 占用；占据；担任。例句：He occupies an important position in a company. 派生：occupation n. 职业。② access /ˈækses/ n. 接触的机会；v. 使用；进入。例句：Students need access to the Internet. 派生：accessible adj. 可进入的；可得到的。③ rely /rɪˈlaɪ/ v. 依靠；依赖。例句：You may rely on me to help you. 派生：reliable adj. 可靠的；reliance n. 依赖。搭配：rely on sb. to do sth. / rely on it that…。④ physical /ˈfɪzɪkl/ adj. 身体的；物理的。例句：Physical health is important. 派生：physically adv. 身体上。⑤ concentrate /ˈkɒnsntreɪt/ v. 集中（本单元复现）。例句：Concentrate on your study. 派生：concentration n. 专心。⑥ control /kənˈtrəʊl/ v./n. 控制。例句：Learn to control your time. 派生：controlled adj. 受控制的。搭配：in control of…（控制……）。⑦ development /dɪˈveləpmənt/ n. 发展。例句：Personal development needs hard work. 派生：develop v. 发展。⑧ schedule /ˈʃedjuːl/ n. 时间表；v. 安排。例句：Make a schedule for your study. 派生：无派生，注意 schedule 作动词是‘安排’。另记短语：switch on（打开）；on reflection（回想起来）；check out（查看）；throw in the towel（认输；放弃）；max out（达到极限）；in contrast to（与……相比）；in control of（控制……）。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：自我提升场景拼图——占据时间（occupy）、使用网络（access）、依靠朋友（rely）、身体健康（physical）、集中注意力（concentrate）、控制时间（control）、个人发展（development）、时间表（schedule）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘怎么让自己更好’转，记的时候按‘时间—方法—结果’串起来。第一步，记时间词：schedule（时间表）、occupy（占用时间）；第二步，记方法词：concentrate on（集中注意力）、in control of（控制……）、rely on（依靠）；第三步，记结果词：development（发展）、physical（身体的）。严格地说：每个词过四关——读音、意思、例句、派生，动词重点记搭配（rely on sb. to do sth.，in control of…）。一句话总结：时间、方法、结果三组记，动词记搭配。",
+          "example": {
+            "stem": "You may _____ on me to help you when you are in trouble. A．rely B．occupy C．access D．control",
+            "solution": "思路：‘困难时你可以依靠我帮你’，rely on sb. to do sth. 是固定搭配。答案：A。易错步骤：选 D control——control 是‘控制’，不是‘依靠’。"
+          },
+          "pitfall": "最容易错的是 rely 的搭配：rely on sb. to do sth.（依靠某人做某事），rely on it that…（相信……）。另一个易错点是 occupy：occupy oneself in doing sth.（忙于做某事），occupy an important position（担任要职）。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Learn to _____ your time, or you will waste it.（ ）",
+              "options": [
+                "A．occupy",
+                "B．access",
+                "C．control",
+                "D．rely"
+              ],
+              "answer": "C",
+              "explanation": "‘学会控制你的时间’，用 control。"
+            },
+            {
+              "stem": "Make a _____ for your study and follow it.（ ）",
+              "options": [
+                "A．schedule",
+                "B．development",
+                "C．physical",
+                "D．access"
+              ],
+              "answer": "A",
+              "explanation": "‘为学习制定一个时间表’，用 schedule。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u2-02",
+          "title": "阅读：时间管理与自我管理",
+          "basic": "本单元阅读讲时间管理与自我管理：很多人拖延（put off work until the last minute），时间被手机、游戏占据；好的方法是制定时间表（make a schedule）、分清轻重缓急、先做重要的事、一次只做一件事。主旨：时间管理就是自我管理，管住时间才能提升自己。阅读方法：问题解决类文章抓‘问题—原因—办法’；细节题定位到具体方法。",
+          "formulas": [
+            "问题解决类文章：问题 — 原因 — 办法",
+            "细节题：定位到具体方法"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：时间管理对照——左边拖延的人（手机、游戏、最后时刻赶作业），右边自律的人（时间表、专注学习、按时完成），中间箭头写‘时间管理就是自我管理’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一份‘时间体检报告’，先说时间都去哪了，再说怎么管住时间。第一步，抓问题：拖延、时间被手机占据；第二步，抓原因：没有计划、分不清轻重；第三步，抓办法：制定时间表、先做重要的事、一次只做一件事。严格地说：问题解决文 = 问题 + 原因 + 办法，细节题定位方法，主旨题看结尾。一句话总结：先找问题，再找原因，最后看办法。",
+          "example": {
+            "stem": "What is the best way to manage time according to the passage? A．Do many things at the same time. B．Make a schedule and do the most important things first. C．Work until the last minute. D．Spend all your time on your phone.",
+            "solution": "思路：时间管理的方法是制定时间表、先做最重要的事。答案：B。易错步骤：选 A‘同时做很多事’——文章说一次只做一件事，同时做多件事效率低。"
+          },
+          "pitfall": "最容易错的是把‘忙’当成‘效率高’：同时做很多事不等于时间管理得好。做题要定位到作者的具体建议。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Many students put off their work because（ ）",
+              "options": [
+                "A．they have no work to do",
+                "B．they spend too much time on phones and games",
+                "C．they are too busy",
+                "D．they like working late"
+              ],
+              "answer": "B",
+              "explanation": "很多学生拖延是因为时间被手机和游戏占据。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how to use phones",
+                "B．time management and self-improvement",
+                "C．how to play games",
+                "D．how to make friends"
+              ],
+              "answer": "B",
+              "explanation": "全文讲时间管理与自我提升。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u2-03",
+          "title": "语法：过去完成时[待宁确认]",
+          "basic": "[待宁确认]：本单元语法点按框架编写，未逐项核对教材原书，请宁核对。过去完成时（Past perfect）：had + 过去分词。用法：表示在过去某一时间或动作之前已经完成的动作，即‘过去的过去’，如 When I arrived, he had left.（我到时，他已经走了。）/ By the end of last year, we had learned 2,000 words.（到去年年底，我们已经学了 2000 个单词。）常与 by the time/when/before/after 连用。判断方法：先看主句时态（过去时），再看两个动作的先后——先发生的用过去完成时，后发生的用一般过去时。与现在完成时的区别：现在完成时是‘过去到现在’，过去完成时是‘过去到过去’。",
+          "formulas": [
+            "had + 过去分词",
+            "常与 by the time/when/before/after 连用",
+            "与现在完成时的区别：现在完成时是‘过去到现在’，过去完成时是‘过去到过去’"
+          ],
+          "derived_formulas": [
+            "by the time + 过去时，主句用 had done",
+            "before + 过去时，主句用 had done；after + had done，主句用过去时",
+            "否定：had not done；疑问：Had + 主语 + done?"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：时间轴——过去的过去（had left）→ 过去某时（arrived）→ 现在；下方写结构 had + 过去分词，并列出 by the time/when/before/after 四个标志词。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：过去完成时像‘过去的过去’，是时间轴上的‘倒数第二站’。第一步，看两个动作：哪个先发生？先发生的用 had done，后发生的用一般过去时；第二步，看标志词：by the time/when/before/after 是过去完成时的信号；第三步，区分现在完成时：现在完成时是‘过去到现在’（have done），过去完成时是‘过去到过去’（had done）。严格地说：过去完成时 = 过去时间 + 完成状态，先发生的动作先用 had done。一句话总结：两个过去动作，先发生的用 had done，by the time 是信号。",
+          "example": {
+            "stem": "By the time I got home, my mother _____ dinner. A．has cooked B．had cooked C．cooks D．is cooking",
+            "solution": "思路：主句 got 是过去时，‘到我回家时’妈妈已经做好饭了，是‘过去的过去’，用过去完成时 had cooked。答案：B。易错步骤：选 A has cooked——主句是过去时，从句要退到过去完成时，不能用现在完成时。"
+          },
+          "pitfall": "最容易错的是现在完成时和过去完成时混用：主句是现在时用 have done，主句是过去时用 had done。另一个易错点是 before/after：before + 过去时，主句用 had done；after + had done，主句用过去时。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "When I arrived at the station, the train _____.（ ）",
+              "options": [
+                "A．has left",
+                "B．had left",
+                "C．leaves",
+                "D．is leaving"
+              ],
+              "answer": "B",
+              "explanation": "‘我到车站时，火车已经开走了’，先发生的动作用过去完成时。"
+            },
+            {
+              "stem": "By the end of last year, we _____ 2,000 English words.（ ）",
+              "options": [
+                "A．have learned",
+                "B．had learned",
+                "C．learn",
+                "D．will learn"
+              ],
+              "answer": "B",
+              "explanation": "By the end of last year 是过去的时间点，‘到去年年底已经学了’，用过去完成时。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u2-04",
+          "title": "写作：30 天挑战计划",
+          "basic": "本单元写作任务：写一份 30 天挑战计划（30-day challenge plan）。结构：① 开头：说明挑战目标（I want to… in 30 days）；② 主体：分周写计划（Week 1… Week 2… Week 3… Week 4…），每周写具体任务和检查方法；③ 结尾：说明坚持的办法和期待（If I keep doing it, …）。语言要点：一般将来时写计划（will/be going to）；用 First/Then/Finally 写步骤；用情态动词 should 写要求。",
+          "formulas": [
+            "开头：挑战目标（I want to… in 30 days）",
+            "主体：分周写计划（Week 1… Week 2…）",
+            "结尾：坚持的办法 + 期待"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一份 30 天挑战计划表——四周的任务（每天背 20 个单词、每天运动 30 分钟），每周打勾检查，下方写‘坚持就是胜利’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写 30 天挑战计划像给自己定一个‘打卡表’，目标、每周任务、检查方法都要写清。第一步，开头写挑战目标；第二步，主体分四周写，每周写具体任务和检查方法；第三步，结尾写坚持的办法和期待。严格地说：挑战计划 = 目标 + 分周任务 + 检查方法，缺了检查方法就不是计划。一句话总结：先说目标，再分周写任务，最后说怎么检查和坚持。",
+          "example": {
+            "stem": "下面哪句最适合放在 30 天挑战计划的主体部分？A．I want to read 30 English books in 30 days. B．In Week 1, I'll read for 30 minutes every day and check my progress on Sunday. C．If I keep doing it, I'll make great progress. D．Reading is important.",
+            "solution": "思路：主体要写分周的具体任务和检查方法。B 写了第一周的任务和周日检查，正确；A 是开头目标，C 是结尾，D 是议论。答案：B。易错步骤：把目标句当成主体——主体要写分周任务，不是重复目标。"
+          },
+          "pitfall": "最容易错的是挑战计划没有检查方法：只写‘每天读 30 分钟’，不写‘周日检查’，就不是完整的计划。另一个易错点是目标太大：‘30 天读 30 本书’不现实，目标要具体、可实现。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写 30 天挑战计划时，写计划最适合用的时态是（ ）",
+              "options": [
+                "A．一般将来时",
+                "B．一般过去时",
+                "C．一般现在时",
+                "D．现在完成时"
+              ],
+              "answer": "A",
+              "explanation": "写未来的计划用一般将来时（will/be going to）。"
+            },
+            {
+              "stem": "下列哪句适合写进挑战计划的结尾？（ ）",
+              "options": [
+                "A．In Week 1, I'll read every day.",
+                "B．If I keep doing it, I'll make great progress.",
+                "C．I want to improve my English.",
+                "D．Reading is good for us."
+              ],
+              "answer": "B",
+              "explanation": "结尾写坚持的办法和期待，用 If…I'll…。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用过去完成时填空（2题）",
+        "阅读理解：时间管理 细节与推理（2题）",
+        "写作：写一份 30 天挑战计划（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "He _____ his homework before his mother came back.（ ）",
+            "options": [
+              "A．finishes",
+              "B．has finished",
+              "C．had finished",
+              "D．is finishing"
+            ],
+            "answer": "C",
+            "explanation": "‘妈妈回来之前’他已经做完了，是过去的过去，用 had finished。"
+          },
+          {
+            "stem": "By the time the meeting started, everyone _____.（ ）",
+            "options": [
+              "A．has arrived",
+              "B．had arrived",
+              "C．arrives",
+              "D．is arriving"
+            ],
+            "answer": "B",
+            "explanation": "By the time + 过去时，主句用过去完成时 had arrived。"
+          },
+          {
+            "stem": "After he _____ his work, he went out to play.（ ）",
+            "options": [
+              "A．finishes",
+              "B．has finished",
+              "C．had finished",
+              "D．is finishing"
+            ],
+            "answer": "C",
+            "explanation": "after + 过去完成时，主句用一般过去时：‘做完作业后，他出去玩了’。"
+          },
+          {
+            "stem": "You may _____ on it that I will help you.（ ）",
+            "options": [
+              "A．rely",
+              "B．occupy",
+              "C．access",
+              "D．control"
+            ],
+            "answer": "A",
+            "explanation": "rely on it that…（相信……），固定搭配。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：时间管理（10 空，考查本单元词汇与过去完成时）",
+          "阅读理解：自我管理（4 小题，主旨+细节+推理）",
+          "语法填空：用过去完成时填空（5 空）",
+          "书面表达：写一份 30 天挑战计划（80 词左右，目标+分周任务+检查）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-x2-u3",
+      "section_name": "Unit 3 Times change!",
+      "points": [
+        {
+          "point_id": "english-x2-u3-01",
+          "title": "核心词汇：变化、时代类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① change /tʃeɪndʒ/ n./v. 变化；改变。例句：Times have changed a lot. 派生：无派生，常见搭配 change one's mind 改变主意。② traditional /trəˈdɪʃənl/ adj. 传统的。例句：Traditional ways of life are changing. 派生：tradition n. 传统；traditionally adv. 传统上。③ modern /ˈmɒdn/ adj. 现代的。例句：Modern life is fast. 派生：modernize v. 使现代化。④ lifestyle /ˈlaɪfstaɪl/ n. 生活方式。例句：Our lifestyle has changed a lot. 派生：无派生，life（生活）+ style（方式）合成词。⑤ compare /kəmˈpeə(r)/ v. 比较。例句：Compare the past with the present. 派生：comparison n. 比较。搭配：compare…with…（把……和……比较）。⑥ generation /ˌdʒenəˈreɪʃn/ n. 一代（人）（本单元复现）。例句：The old generation lived a different life. 派生：generate v. 产生。⑦ develop /dɪˈveləp/ v. 发展（本单元复现）。例句：The city has developed fast. 派生：development n. 发展。⑧ convenient /kənˈviːniənt/ adj. 方便的（本单元复现）。例句：Life is more convenient now. 派生：convenience n. 方便。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：新旧生活对比拼图——过去（传统、慢生活）与现在（现代、快生活），配文字‘Times change!’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘过去和现在不一样了’转，记的时候按‘过去—现在’对比着记。第一步，记对比词：traditional（传统的）— modern（现代的）；第二步，记变化词：change（变化）、develop（发展）、lifestyle（生活方式）；第三步，记方法词：compare…with…（把……和……比较）。严格地说：每个词过四关——读音、意思、例句、派生，对比词要成对记。一句话总结：过去现在对比记，变化词成组记。",
+          "example": {
+            "stem": "Compare the past _____ the present, and you'll see how times have changed. A．to B．with C．for D．on",
+            "solution": "思路：compare…with…（把……和……比较）是固定搭配。答案：B。易错步骤：选 A to——compare…to… 是‘把……比作……’（比喻），compare…with… 才是‘比较’。"
+          },
+          "pitfall": "最容易错的是 compare…with… 和 compare…to…：with 是‘比较异同’，to 是‘比作’（比喻）。另一个易错点是 generation：the old generation（老一代），the young generation（年轻一代）。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Times have _____ a lot in the past 20 years.（ ）",
+              "options": [
+                "A．change",
+                "B．changed",
+                "C．changing",
+                "D．to change"
+              ],
+              "answer": "B",
+              "explanation": "‘过去 20 年时代变化很大’，现在完成时 have changed。"
+            },
+            {
+              "stem": "Our _____ has changed a lot with modern technology.（ ）",
+              "options": [
+                "A．lifestyle",
+                "B．generation",
+                "C．tradition",
+                "D．comparison"
+              ],
+              "answer": "A",
+              "explanation": "‘我们的生活方式随着现代科技改变了很多’，用 lifestyle。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u3-02",
+          "title": "阅读：新旧生活方式对比",
+          "basic": "本单元阅读对比新旧生活方式：过去人们写信、走路、面对面聊天；现在人们发微信、开车、视频通话；过去的东西慢但有人情味，现在的东西快但让人忙碌。主旨：时代在变，生活方式在变，但有些东西不变（亲情、友情、诚实）。阅读方法：对比类文章抓‘过去—现在—不变’；细节题定位到具体事物。",
+          "formulas": [
+            "对比类文章：过去 — 现在 — 不变",
+            "细节题：定位到具体事物"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：新旧生活对照表——过去（写信、走路、面对面）与现在（微信、开车、视频），中间一栏写‘不变的东西：亲情、友情、诚实’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一张‘新旧对照表’，左边是过去，右边是现在，中间是‘不变的东西’。第一步，分过去和现在：过去用什么？现在用什么？第二步，找不同：速度、方式变了；第三步，找不变：亲情、友情、诚实没变。严格地说：对比文 = 过去 + 现在 + 不变，细节题定位事物，主旨题看‘不变’。一句话总结：先分过去现在，再找不同，最后看什么没变。",
+          "example": {
+            "stem": "What has NOT changed according to the passage? A．Ways of travelling. B．Ways of communicating. C．Family love and friendship. D．Ways of shopping.",
+            "solution": "思路：时代变了，但亲情、友情没变。答案：C。易错步骤：选 A/B/D——交通、通讯、购物方式都变了，只有亲情友情没变。"
+          },
+          "pitfall": "最容易错的是把‘变了’当成‘没变’：交通、通讯、购物都变了，亲情、友情、诚实没变。做题先画表，再判断。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "In the past, people usually communicated by（ ）",
+              "options": [
+                "A．writing letters",
+                "B．sending WeChat messages",
+                "C．making video calls",
+                "D．sending emails"
+              ],
+              "answer": "A",
+              "explanation": "过去人们通常写信交流。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how times have changed and what remains the same",
+                "B．how to use WeChat",
+                "C．how to write letters",
+                "D．how to travel"
+              ],
+              "answer": "A",
+              "explanation": "全文讲时代如何变化以及什么没有变。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u3-03",
+          "title": "语法：过去进行时态的被动语态[待宁确认]",
+          "basic": "[待宁确认]：本单元语法点按框架编写，未逐项核对教材原书，请宁核对。过去进行时被动语态（Past continuous passive）：was/were being + 过去分词。用法：表示在过去某一时刻正在进行的被动动作，如 The house was being built when I visited the town.（我参观那个小镇时，房子正在被建。）/ At 8 last night, the meeting was being held.（昨晚 8 点，会议正在进行。）常与 when/while/at that time 连用。判断方法：先看时间（过去某一时刻正在进行），再看主语与动词的关系（被动 → was/were being + 过去分词）。与过去进行时主动的区别：主动是 was/were doing（某人正在做），被动是 was/were being done（某物正在被做）。",
+          "formulas": [
+            "was/were being + 过去分词",
+            "常与 when/while/at that time 连用",
+            "与过去进行时主动的区别：主动 was doing，被动 was being done"
+          ],
+          "derived_formulas": [
+            "was/were being done（过去进行时被动）≠ was/were done（一般过去时被动）",
+            "否定：was/were not being done；疑问：Was/Were + 主语 + being done?",
+            "being 不可省略"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：时间轴——过去某一时刻（at 8 last night）→ 正在进行的被动动作（was being held）；下方写结构 was/were being + 过去分词，并与 was/were doing（主动）对照。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：过去进行时被动语态像‘给过去的某个时刻拍一张正在被做的照片’。第一步，看时间：at 8 last night、when I visited 是过去某一时刻的信号；第二步，看主语：主语是被建、被开会的，用 was/were being + 过去分词；第三步，别漏 being：was built 是‘过去被建（一下）’，was being built 是‘过去正在被建’。严格地说：过去进行时被动 = 过去进行时（过去某时正在进行）+ 被动（主语是承受者），being 是标志。一句话总结：过去某时是信号，being 是标志，漏了 being 意思变。",
+          "example": {
+            "stem": "At 8 last night, the meeting _____. A．was held B．was being held C．is held D．is being held",
+            "solution": "思路：‘昨晚 8 点，会议正在进行’，过去某一时刻正在进行的被动动作，用过去进行时被动语态 was being held。答案：B。易错步骤：选 A was held——was held 是一般过去时被动，表‘过去被开（一下）’，不能表示‘正在进行’。"
+          },
+          "pitfall": "最容易错的是漏掉 being：was being held 写成 was held，意思就从‘正在被开’变成了‘被开了’。另一个易错点是时间：at 8 last night 是过去某一时刻，要用过去进行时，不用现在进行时。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "The house _____ when I visited the town.（ ）",
+              "options": [
+                "A．was built",
+                "B．was being built",
+                "C．is built",
+                "D．is being built"
+              ],
+              "answer": "B",
+              "explanation": "‘我参观小镇时，房子正在被建’，用 was being built。"
+            },
+            {
+              "stem": "When I arrived, the road _____.（ ）",
+              "options": [
+                "A．was repaired",
+                "B．was being repaired",
+                "C．is repaired",
+                "D．is being repaired"
+              ],
+              "answer": "B",
+              "explanation": "‘我到时，路正在被修’，用 was being repaired。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u3-04",
+          "title": "写作：采访长辈谈生活变迁",
+          "basic": "本单元写作任务：写一篇采访报道（采访长辈谈生活变迁）。结构：① 开头：采访对象、时间、主题（I interviewed my grandma about…）；② 主体：按问答写长辈的回忆（过去的生活怎么样）+ 现在的变化（对比）；③ 结尾：感想（I learned… / Times have changed, but…）。语言要点：一般过去时写长辈的回忆；用直接引语或间接引语（She said…）；对比用 In the past… / Now…",
+          "formulas": [
+            "开头：采访对象 + 时间 + 主题",
+            "主体：问答 + 过去与现在对比",
+            "结尾：感想"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一篇采访报道手稿，配祖孙对话图；关键句用不同颜色标出：开头（采访对象主题）、主体（问答+对比）、结尾（感想）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写采访报道像当‘小记者’，先说采访了谁、问了什么，再写长辈怎么说的，最后说自己的感想。第一步，开头写采访对象、时间、主题；第二步，主体按问答写，长辈的回忆用过去时，现在的变化用现在时，对比用 In the past… / Now…；第三步，结尾写感想。严格地说：采访报道 = 对象 + 问答 + 对比 + 感想，缺了对比就不是‘变迁’报道。一句话总结：先说采访谁，再写问答对比，最后说感想。",
+          "example": {
+            "stem": "下面哪句最适合放在采访报道的主体部分？A．I interviewed my grandma last Sunday. B．My grandma said, ‘In the past, we had no TV, but now we watch TV every day.’ C．I learned a lot from the interview. D．Times have changed a lot.",
+            "solution": "思路：主体要写问答和对比。B 是长辈的原话，有过去与现在对比，正确；A 是开头，C 是结尾，D 是总起。答案：B。易错步骤：把感想句放到主体——主体要写采访内容，不是感想。"
+          },
+          "pitfall": "最容易错的是采访报道没有引语：只写‘奶奶说过去很苦’，不写原话或间接引语，就不像采访。记住：主体要有 She said… 或直接引语。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写采访报道时，转述长辈的话最适合用（ ）",
+              "options": [
+                "A．直接引语或间接引语",
+                "B．祈使句",
+                "C．感叹句",
+                "D．疑问句"
+              ],
+              "answer": "A",
+              "explanation": "转述用直接引语（‘…’）或间接引语（She said…）。"
+            },
+            {
+              "stem": "下列哪句适合写进采访报道的结尾？（ ）",
+              "options": [
+                "A．I interviewed my grandma.",
+                "B．My grandma said life was hard in the past.",
+                "C．Times have changed, but love in the family never changes.",
+                "D．In the past, we had no TV."
+              ],
+              "answer": "C",
+              "explanation": "结尾写感想：时代变了，但亲情不变。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用过去进行时被动语态填空（2题）",
+        "阅读理解：新旧生活方式对比 细节与推理（2题）",
+        "写作：写一篇采访报道（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "When I got home, dinner _____.（ ）",
+            "options": [
+              "A．was cooked",
+              "B．was being cooked",
+              "C．is cooked",
+              "D．is being cooked"
+            ],
+            "answer": "B",
+            "explanation": "‘我到家时，晚饭正在被做’，过去某一时刻正在进行的被动动作，用 was being cooked。"
+          },
+          {
+            "stem": "At that time, a new school _____ in our town.（ ）",
+            "options": [
+              "A．was built",
+              "B．was being built",
+              "C．is built",
+              "D．is being built"
+            ],
+            "answer": "B",
+            "explanation": "‘那时，新学校正在我们镇上被建’，用 was being built。"
+          },
+          {
+            "stem": "The old man _____ a different life in the past.（ ）",
+            "options": [
+              "A．lived",
+              "B．lives",
+              "C．is living",
+              "D．will live"
+            ],
+            "answer": "A",
+            "explanation": "‘过去’用一般过去时 lived。"
+          },
+          {
+            "stem": "In the past, people wrote letters; now they _____ messages on WeChat.（ ）",
+            "options": [
+              "A．send",
+              "B．sent",
+              "C．are sending",
+              "D．will send"
+            ],
+            "answer": "A",
+            "explanation": "‘现在人们在微信上发消息’，表常态用一般现在时 send。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：时代变迁（10 空，考查本单元词汇与被动语态）",
+          "阅读理解：新旧生活（4 小题，主旨+细节+推理）",
+          "语法填空：用被动语态填空（5 空，过去进行时+一般过去时）",
+          "书面表达：写一篇采访报道，采访长辈谈生活变迁（80 词左右）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-x2-u4",
+      "section_name": "Unit 4 Breaking boundaries",
+      "points": [
+        {
+          "point_id": "english-x2-u4-01",
+          "title": "核心词汇：边界、突破类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① boundary /ˈbaʊndri/ n. 边界；界限。例句：Doctors Without Borders works across boundaries. 派生：无派生，注意 boundary 的复数是 boundaries。② global /ˈɡləʊbl/ adj. 全球的（本单元复现）。例句：We face global problems. 派生：globe n. 地球。③ cooperation /kəʊˌɒpəˈreɪʃn/ n. 合作。例句：International cooperation is important. 派生：cooperate v. 合作。④ organization /ˌɔːɡənaɪˈzeɪʃn/ n. 组织；机构。例句：Doctors Without Borders is an international organization. 派生：organize v. 组织。⑤ volunteer /ˌvɒlənˈtɪə(r)/ n. 志愿者（本单元复现）。例句：Many volunteers work for MSF. 派生：voluntary adj. 自愿的。⑥ border /ˈbɔːdə(r)/ n. 边境；国界。例句：They crossed the border to help. 派生：无派生，注意 border（国界）与 boundary（界限）的区别：border 指国与国之间的界线，boundary 泛指界限。⑦ help /help/ v./n. 帮助。例句：MSF helps people in need all over the world. 派生：helpful adj. 有帮助的；helpless adj. 无助的。⑧ break /breɪk/ v. 打破；突破。例句：We should break boundaries between countries. 派生：breakthrough n. 突破（break + through 合成词）。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：无国界医生场景拼图——跨越边界（boundary/border）、全球合作（global/cooperation）、国际组织（organization）、志愿者医生（volunteer）、帮助（help）、打破边界（break/breakthrough）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘打破边界、互相帮助’转，记的时候按‘边界—合作—帮助’串起来。第一步，记边界词：boundary（界限）、border（国界）；第二步，记合作词：global（全球的）、cooperation（合作）、organization（组织）；第三步，记行动词：volunteer（志愿者）、help（帮助）、break（打破）。严格地说：每个词过四关——读音、意思、例句、派生，border 和 boundary 要放在一起辨析。一句话总结：边界、合作、帮助三组记，近义词放一起辨析。",
+          "example": {
+            "stem": "Doctors Without Borders works across _____. A．boundaries B．borders C．organizations D．cooperations",
+            "solution": "思路：‘无国界医生跨越边界工作’，across boundaries 是固定说法（组织名就是 Doctors Without Borders）。答案：A。易错步骤：选 B borders——border 指国与国之间的界线，boundary 泛指各种界限，‘跨越边界’用 boundaries。"
+          },
+          "pitfall": "最容易错的是 border 和 boundary：border 是‘国界’（两国之间），boundary 是‘界限’（泛指，包括国界、学科界限等）。另一个易错点是 breakthrough：break + through 合成词，意思是‘突破’。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "International _____ is important to solve global problems.（ ）",
+              "options": [
+                "A．cooperation",
+                "B．boundary",
+                "C．border",
+                "D．volunteer"
+              ],
+              "answer": "A",
+              "explanation": "‘国际合作对解决全球问题很重要’，用 cooperation。"
+            },
+            {
+              "stem": "They crossed the _____ to help people in another country.（ ）",
+              "options": [
+                "A．boundary",
+                "B．border",
+                "C．organization",
+                "D．global"
+              ],
+              "answer": "B",
+              "explanation": "‘他们越过国界去帮助另一个国家的人’，国界用 border。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u4-02",
+          "title": "阅读：无国界医生（MSF）等全球议题",
+          "basic": "本单元阅读讲无国界医生（Doctors Without Borders / MSF）：医生们跨越国界，到战乱、灾区、贫困地区救人；他们不分国籍、种族、宗教，只看谁需要帮助。主旨：爱与帮助没有国界，全球问题需要全球合作。阅读方法：说明文抓‘组织—行动—意义’；细节题定位到具体行动。",
+          "formulas": [
+            "说明文：组织 — 行动 — 意义",
+            "细节题：定位到具体行动"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：无国界医生工作场景——医生在灾区救治病人，旁边是世界地图，配文字‘爱与帮助没有国界’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一份‘组织介绍’，先说无国界医生是谁，再说他们干什么，最后说为什么重要。第一步，抓组织：MSF 是什么组织？第二步，抓行动：他们去哪、干什么？第三步，抓意义：为什么说‘没有国界’？严格地说：说明文 = 组织 + 行动 + 意义，细节题定位行动，主旨题看结尾。一句话总结：先找组织，再看行动，最后看意义。",
+          "example": {
+            "stem": "What do Doctors Without Borders do? A．They only help people in their own country. B．They help people in need all over the world, no matter who they are. C．They only work in hospitals. D．They only help rich people.",
+            "solution": "思路：无国界医生不分国籍、种族、宗教，帮助全世界需要帮助的人。答案：B。易错步骤：选 A‘只帮本国人’——与‘无国界’的名字正好相反。"
+          },
+          "pitfall": "最容易错的是把‘无国界’理解成‘没有组织’：无国界是指帮助不分国界，不是指没有组织。做题要定位到‘no matter who they are’这样的关键句。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Doctors Without Borders help people（ ）",
+              "options": [
+                "A．only when they are paid",
+                "B．no matter their nationality, race or religion",
+                "C．only in rich countries",
+                "D．only in hospitals"
+              ],
+              "answer": "B",
+              "explanation": "不分国籍、种族、宗教，只看谁需要帮助。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how to be a doctor",
+                "B．Doctors Without Borders and helping across boundaries",
+                "C．how to cross borders",
+                "D．the history of medicine"
+              ],
+              "answer": "B",
+              "explanation": "全文讲无国界医生以及跨越边界的帮助。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u4-03",
+          "title": "语法：it 作空主语[待宁确认]",
+          "basic": "[待宁确认]：本单元语法点按框架编写，未逐项核对教材原书，请宁核对。it 作空主语（It as dummy subject / 形式主语）：it 本身没有实际意义，只是形式上的主语，真正的主语是后面的不定式、动名词或从句。① It is + adj. + to do sth.：It is important to learn English.（学英语很重要。）② It is + adj./n. + that…：It is clear that he is right. / It is a pity that… ③ It seems/appears/happens that…：It seems that it will rain.（看来要下雨了。）④ It is said/reported/believed that…：It is said that…（据说……）⑤ It takes sb. … to do sth.：It took me two hours to finish the work.（我花了两小时完成工作。）⑥ It is time to do sth. / It is time that…：It is time to go home. 判断方法：看 it 后面跟什么——跟形容词/名词 + to do/that 从句，it 就是形式主语；真正的主语在后面。",
+          "formulas": [
+            "It is + adj. + to do sth.（学……很重要）",
+            "It is + adj./n. + that…（……是清楚的/遗憾的）",
+            "It seems/appears/happens that…（看来/碰巧……）",
+            "It is said/reported that…（据说/据报道……）",
+            "It takes sb. … to do sth.（做……花了某人……）"
+          ],
+          "derived_formulas": [
+            "It is + adj. + for sb. to do（对某人来说……）/ of sb. to do（某人做……是……的）",
+            "It is time to do sth.（该做……了）/ It is time that…（该……了，从句用过去时）",
+            "形式主语 it 不能换成 that/this；真正的主语在后面"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：五栏对照表——句型（It is + adj. + to do / It is + adj. + that… / It seems that… / It is said that… / It takes sb.… to do）→ 例句；下方写判断口诀‘it 后面跟形容词/名词 + to do/that，it 就是形式主语’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：it 作形式主语像‘占位符’，先占着主语的位置，真正的主语（不定式或从句）太长，放到后面去。第一步，看 it 后面跟什么：跟形容词 + to do（It is important to learn…），跟形容词 + that 从句（It is clear that…），跟 said/reported（It is said that…）；第二步，记五个句型：It is + adj. + to do、It is + adj. + that…、It seems that…、It is said that…、It takes sb.… to do；第三步，记 for/of 的区别：It is important for sb. to do（对某人来说重要），It is kind of sb. to do（某人做……是好心的）。严格地说：形式主语 it 本身没有意义，真正的主语是后面的不定式或从句。一句话总结：it 占位，真主语在后，五个句型要记牢。",
+          "example": {
+            "stem": "_____ is important to learn English well. A．This B．That C．It D．He",
+            "solution": "思路：It is important to do sth.（做某事很重要），it 是形式主语。答案：C。易错步骤：选 A This——This is important to learn… 不符合这个句型，形式主语只能用 it。"
+          },
+          "pitfall": "最容易错的是把 it 换成 this/that：形式主语只能是 it，不能换。另一个易错点是 for 和 of：It is important for sb. to do（for 表对象），It is kind of sb. to do（of 表主语的品质）。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "_____ is said that he will come tomorrow.（ ）",
+              "options": [
+                "A．This",
+                "B．That",
+                "C．It",
+                "D．He"
+              ],
+              "answer": "C",
+              "explanation": "It is said that…（据说……），it 是形式主语。"
+            },
+            {
+              "stem": "_____ took me two hours to finish the work.（ ）",
+              "options": [
+                "A．This",
+                "B．That",
+                "C．It",
+                "D．He"
+              ],
+              "answer": "C",
+              "explanation": "It takes sb. … to do sth.（做……花了某人……），it 是形式主语。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u4-04",
+          "title": "写作：模拟联合国会议发言",
+          "basic": "本单元写作任务：写一篇模拟联合国会议发言（模拟联合国会议发言稿）。结构：① 开头：问候 + 自我介绍（代表哪个国家）+ 发言主题；② 主体：陈述问题（全球面临什么问题）+ 提出建议（各国应该怎么做），分条写；③ 结尾：呼吁合作（Let's work together… / Only by working together can we…）。语言要点：正式用语（Honorable chairs, distinguished delegates…）；情态动词 should（We should…）；呼吁用 Let's… / Only…can…",
+          "formulas": [
+            "开头：问候 + 自我介绍 + 发言主题",
+            "主体：陈述问题 + 分条建议",
+            "结尾：呼吁合作"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：模拟联合国会场——各国代表举牌发言，讲台上写着‘Let's work together’，发言稿关键句用不同颜色标出。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写模联发言像‘代表一个国家说话’，先说我是谁、要谈什么问题，再说这个问题有多严重、各国应该怎么做，最后呼吁大家合作。第一步，开头问候、自我介绍、点明主题；第二步，主体先陈述问题，再分条提建议；第三步，结尾呼吁合作。严格地说：模联发言 = 身份 + 问题 + 建议 + 呼吁，语气要正式，缺了呼吁就不是发言。一句话总结：先说我是谁谈什么，再说问题和建议，最后呼吁合作。",
+          "example": {
+            "stem": "下面哪句最适合放在模联发言的结尾？A．Honorable chairs, I'm from China. B．Global warming is a serious problem. C．Only by working together can we solve global problems. D．We should reduce pollution.",
+            "solution": "思路：结尾要呼吁合作。C 用 Only…can… 呼吁合作，正确；A 是开头，B 是问题，D 是建议。答案：C。易错步骤：把建议句放到结尾——结尾要写呼吁，不是重复建议。"
+          },
+          "pitfall": "最容易错的是模联发言语气不正式：用口语（Hey, guys）写发言稿，语气不对。记住：开头用 Honorable chairs, distinguished delegates…，建议用 We should…，呼吁用 Let's… / Only…can…。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "模联发言的开头最适合写（ ）",
+              "options": [
+                "A．问候和自我介绍",
+                "B．具体建议",
+                "C．呼吁合作",
+                "D．个人爱好"
+              ],
+              "answer": "A",
+              "explanation": "开头问候、自我介绍、点明主题。"
+            },
+            {
+              "stem": "下列哪句适合写进模联发言的主体部分？（ ）",
+              "options": [
+                "A．Only by working together can we solve the problem.",
+                "B．We should take action to protect the environment.",
+                "C．Honorable chairs, good morning.",
+                "D．Thank you for listening."
+              ],
+              "answer": "B",
+              "explanation": "主体提建议，用 We should…。A 是结尾，C 是开头，D 是结束语。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用 it 作形式主语填空（2题）",
+        "阅读理解：无国界医生 细节与推理（2题）",
+        "写作：写一篇模拟联合国会议发言稿（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "_____ is important for us to learn English well.（ ）",
+            "options": [
+              "A．This",
+              "B．That",
+              "C．It",
+              "D．He"
+            ],
+            "answer": "C",
+            "explanation": "It is important for sb. to do sth.（对某人来说做某事很重要），it 是形式主语。"
+          },
+          {
+            "stem": "_____ is clear that he told the truth.（ ）",
+            "options": [
+              "A．This",
+              "B．That",
+              "C．It",
+              "D．He"
+            ],
+            "answer": "C",
+            "explanation": "It is clear that…（……是清楚的），it 是形式主语。"
+          },
+          {
+            "stem": "_____ seems that it will rain tomorrow.（ ）",
+            "options": [
+              "A．This",
+              "B．That",
+              "C．It",
+              "D．He"
+            ],
+            "answer": "C",
+            "explanation": "It seems that…（看来……），it 是形式主语。"
+          },
+          {
+            "stem": "Doctors Without Borders helps people _____.（ ）",
+            "options": [
+              "A．only in their own country",
+              "B．all over the world",
+              "C．only in hospitals",
+              "D．only for money"
+            ],
+            "answer": "B",
+            "explanation": "无国界医生帮助全世界需要帮助的人。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：无国界医生（10 空，考查本单元词汇与 it 句型）",
+          "阅读理解：全球合作（4 小题，主旨+细节+推理）",
+          "语法填空：用 it 作形式主语填空（5 空）",
+          "书面表达：写一篇模拟联合国会议发言稿（80 词左右，问题+建议+呼吁）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-x2-u5",
+      "section_name": "Unit 5 A delicate world",
+      "points": [
+        {
+          "point_id": "english-x2-u5-01",
+          "title": "核心词汇：生态、环境类词汇",
+          "basic": "本单元核心词（已核对配套教辅词表；录音音频后续添加）：① session /ˈseʃn/ n. 一段时间；会议。例句：The lecture lasted for a whole session. 派生：无派生。② status /ˈsteɪtəs/ n. 地位；身份；状况。例句：Shennongjia's status as a World Heritage Site is important. 派生：无派生。③ criterion /kraɪˈtɪəriən/ n. 标准；准则（复数 criteria）。例句：Shennongjia meets many criteria for the World Heritage List. 派生：注意复数是 criteria。④ vast /vɑːst/ adj. 巨大的；广大的。例句：The forests stretch like vast green seas. 派生：vastly adv. 极大地。⑤ thrive /θraɪv/ v. 茁壮成长；兴旺。例句：Plants and animals thrive in Shennongjia. 派生：无派生，注意 thrive 的过去式是 thrived。⑥ coexist /ˌkəʊɪɡˈzɪst/ v. 共存；共处。例句：Humans and nature can coexist in harmony. 派生：coexistence n. 共存。搭配：coexist with…（与……共存）。⑦ secure /sɪˈkjʊə(r)/ adj. 稳固的；安全的；v. 获得。例句：We should secure a safe future for nature. 派生：security n. 安全。⑧ endanger /ɪnˈdeɪndʒə(r)/ v. 危及。例句：Pollution endangers wildlife. 派生：endangered adj. 濒危的；danger n. 危险。另记短语：on behalf of（代表）；make it（成功；到达）；name…after…（以……命名）；result in（导致）；a wide variety of（各种各样的）；be regarded as（被看作）；due to（由于）；in harmony with（与……和谐相处）。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：神农架生态场景拼图——广袤森林（vast）、茁壮生长的动植物（thrive）、共存的人与自然（coexist）、世界遗产地位（status/criterion）、濒危物种（endanger）、‘野人’传说剪影。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘神农架为什么能进世界遗产名录’转，记的时候按‘地方—标准—共存’串起来。第一步，记地方词：vast（广大的）、thrive（茁壮成长）；第二步，记标准词：status（地位）、criterion/criteria（标准）；第三步，记关系词：coexist with（共存）、in harmony with（和谐相处）、endanger（危及）。严格地说：每个词过四关——读音、意思、例句、派生，criterion 的复数是 criteria，要单独记。一句话总结：地方、标准、关系三组记，复数不规则单独记。",
+          "example": {
+            "stem": "Shennongjia meets many _____ for the World Heritage List. A．criterion B．criteria C．status D．session",
+            "solution": "思路：‘神农架符合世界遗产名录的很多标准’，many 后面用复数 criteria。答案：B。易错步骤：选 A criterion——criterion 是单数，many 后面要用复数 criteria。"
+          },
+          "pitfall": "最容易错的是 criterion 的复数：单数 criterion，复数 criteria，别写成 criterions。另一个易错点是 coexist 的搭配：coexist with…（与……共存），in harmony with…（与……和谐相处）。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Plants and animals _____ in Shennongjia because the environment is good.（ ）",
+              "options": [
+                "A．thrive",
+                "B．endanger",
+                "C．secure",
+                "D．coexist"
+              ],
+              "answer": "A",
+              "explanation": "‘动植物在神农架茁壮成长’，用 thrive。"
+            },
+            {
+              "stem": "Humans and nature can _____ in harmony.（ ）",
+              "options": [
+                "A．thrive",
+                "B．endanger",
+                "C．coexist",
+                "D．secure"
+              ],
+              "answer": "C",
+              "explanation": "‘人与自然能和谐共存’，用 coexist。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u5-02",
+          "title": "阅读：Why Shennongjia（生态保护演讲）[待宁确认]",
+          "basic": "[待宁确认]：本课文标题已核对（Why Shennongjia，演讲稿）；框架所写的‘麦夸里岛生态保护’为本单元另一篇阅读（Developing ideas），标题与细节请宁核对。课文是一篇演讲：2016 年神农架入选联合国教科文组织《世界遗产名录》，演讲者问‘为什么是神农架’，回答：广袤的森林（像绿色海洋）、中国草药之父神农（公园以他命名）、神秘的‘野人’传说；更重要的是，人类发展与生态保护可以共存，理解、意识和努力保护了这片独特而美好的自然。主旨：人类发展与生态保护不是对立的，可以和谐共存。阅读方法：演讲稿抓‘提问—回答—结论’；细节题定位到具体原因。",
+          "formulas": [
+            "演讲稿：提问（为什么是神农架？）— 回答（三个原因）— 结论（共存）",
+            "细节题：定位到具体原因"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：神农架演讲场景——演讲者、听众、神农架森林、神农像、‘野人’剪影，下方写‘人类发展与生态保护可以共存’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇演讲像‘三个为什么’，演讲者连问三个问题：是森林吗？是神农吗？是野人吗？答案都是‘是’，但最重要的是第四点：人与自然可以共存。第一步，抓三个原因：森林、神农、野人；第二步，抓结论：理解、意识和努力让保护成为可能；第三步，主旨看结尾：发展与保护不是对立的。严格地说：演讲稿 = 提问 + 回答 + 结论，细节题定位原因，主旨题看结论。一句话总结：先找三个原因，再看结论，共存是主旨。",
+          "example": {
+            "stem": "Why did Shennongjia make it onto the UNESCO World Heritage List? A．Only because of its forests. B．Because of its forests, Shennong, the ‘Yeren’ legend, and people's efforts to protect it. C．Only because of the ‘Yeren’. D．Because it is the biggest park in China.",
+            "solution": "思路：神农架入选的原因有森林、神农、野人传说，更重要的是人们的保护努力。答案：B。易错步骤：选 A‘只因为森林’——森林只是原因之一，不是全部。"
+          },
+          "pitfall": "最容易错的是只选一个原因：演讲列了三个原因 + 保护努力，主旨题要选最全面的。做题先列出所有原因，再判断。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Shennongjia was named after（ ）",
+              "options": [
+                "A．a kind of tree",
+                "B．Shennong, the father of Chinese herbal medicine",
+                "C．a wild man",
+                "D．a river"
+              ],
+              "answer": "B",
+              "explanation": "神农架以中国草药之父神农命名（name…after…）。"
+            },
+            {
+              "stem": "The passage tells us that（ ）",
+              "options": [
+                "A．development and nature protection are against each other",
+                "B．humans and nature can coexist in harmony",
+                "C．nature protection is impossible",
+                "D．we should stop developing"
+              ],
+              "answer": "B",
+              "explanation": "主旨：人类发展与生态保护可以和谐共存。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u5-03",
+          "title": "语法：it 作空宾语[待宁确认]",
+          "basic": "[待宁确认]：本单元语法点按框架编写，未逐项核对教材原书，请宁核对。it 作空宾语（It as dummy object / 形式宾语）：it 本身没有实际意义，只是形式上的宾语，真正的宾语是后面的不定式、动名词或从句。① find/think/consider + it + adj. + to do：I find it easy to learn English.（我觉得学英语很容易。）② find/think + it + adj. + that…：I think it important that we should protect nature. ③ make + it + adj./n. + to do：He made it clear that…（他明确指出……）④ make it：成功；到达，如 We made it onto the World Heritage List.（我们成功入选世界遗产名录。）/ You'll make it.（你会成功的。）判断方法：看动词后面——find/think/consider/make + it + 形容词/名词 + 不定式/从句，it 就是形式宾语；真正的宾语在后面。",
+          "formulas": [
+            "find/think/consider + it + adj. + to do",
+            "find/think + it + adj. + that…",
+            "make + it + adj./n. + to do（make it clear that…）",
+            "make it（成功；到达；赶上）"
+          ],
+          "derived_formulas": [
+            "it 作形式宾语时，真正宾语是不定式/动名词/从句，放在宾补之后",
+            "make it 的意思：成功；到达；赶上（时间）",
+            "形式宾语 it 不能换成 that/this"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：四栏对照表——动词（find/think/consider/make）→ 结构（+ it + adj. + to do/that…）→ 例句；下方另列 make it（成功/到达）的例句，并写判断口诀‘动词 + it + 形容词 + to do/that，it 就是形式宾语’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：it 作形式宾语像‘占位符’，先占着宾语的位置，真正的宾语（不定式或从句）太长，放到宾补后面去。第一步，看动词：find、think、consider、make 后面跟 it + 形容词 + to do/that 从句；第二步，记四个句型：find it + adj. + to do、think it + adj. + that…、make it + adj. + to do、make it（成功）；第三步，记 make it 的意思：‘成功、做到、赶上’，如 We made it onto the list.（我们成功入选了。）严格地说：形式宾语 it 本身没有意义，真正的宾语是后面的不定式或从句。一句话总结：动词 + it + 形容词 + to do/that，it 就是形式宾语。",
+          "example": {
+            "stem": "I find _____ easy to learn English. A．this B．that C．it D．he",
+            "solution": "思路：find it + adj. + to do（觉得做某事很容易），it 是形式宾语。答案：C。易错步骤：选 A this——形式宾语只能用 it，不能换成 this/that。"
+          },
+          "pitfall": "最容易错的是把 it 换成 this/that：形式宾语只能是 it。另一个易错点是 make it：make it 是‘成功、做到’，不是‘制造它’。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "I think _____ important that we should protect nature.（ ）",
+              "options": [
+                "A．this",
+                "B．that",
+                "C．it",
+                "D．he"
+              ],
+              "answer": "C",
+              "explanation": "think it + adj. + that…（认为……很重要），it 是形式宾语。"
+            },
+            {
+              "stem": "He made _____ clear that he would help us.（ ）",
+              "options": [
+                "A．this",
+                "B．that",
+                "C．it",
+                "D．he"
+              ],
+              "answer": "C",
+              "explanation": "make it clear that…（明确指出……），it 是形式宾语。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u5-04",
+          "title": "写作：身边生态系统调查",
+          "basic": "本单元写作任务：写一份身边生态系统调查（身边生态系统调查报告）。结构：① 开头：调查对象、时间、方法（We did a survey of…）；② 主体：调查结果（有什么动植物、环境怎么样）+ 发现的问题（污染、破坏）+ 建议（怎么保护）；③ 结尾：结论与呼吁（We should… / Let's…）。语言要点：一般过去时写调查过程；用数字写结果（发现多少种植物、有多少只鸟）；建议用 We should…",
+          "formulas": [
+            "开头：调查对象 + 时间 + 方法",
+            "主体：调查结果 + 发现的问题 + 建议",
+            "结尾：结论 + 呼吁"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一份生态调查报告手稿，配校园生态图（树木、鸟类、小河），关键句用不同颜色标出：开头（对象方法）、主体（结果问题建议）、结尾（结论呼吁）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写调查报告像当‘小小生态学家’，先说调查了哪、怎么调查的，再说发现了什么、有什么问题，最后说怎么保护。第一步，开头写调查对象、时间、方法；第二步，主体写调查结果（用数字）、发现的问题、建议；第三步，结尾写结论和呼吁。严格地说：调查报告 = 对象方法 + 结果 + 问题 + 建议，缺了数字就不是调查报告。一句话总结：先说调查什么，再说发现什么，最后说怎么办。",
+          "example": {
+            "stem": "下面哪句最适合放在生态调查报告的主体部分？A．We did a survey of the plants in our school. B．We found 20 kinds of trees and 15 kinds of birds, but the river is polluted. C．We should protect our school environment. D．Our school is beautiful.",
+            "solution": "思路：主体要写调查结果（带数字）和发现的问题。B 有数字（20 种树、15 种鸟）和问题（河水被污染），正确；A 是开头，C 是结尾，D 是议论。答案：B。易错步骤：把结论句放到主体——主体要写结果和问题，不是结论。"
+          },
+          "pitfall": "最容易错的是调查报告没有数字：‘发现了很多植物’太笼统，要写‘发现了 20 种树’这样具体的数字。另一个易错点是时态：调查过程用过去时，建议用现在时，别混用。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写调查报告时，写调查结果最适合用（ ）",
+              "options": [
+                "A．数字",
+                "B．形容词",
+                "C．感叹句",
+                "D．疑问句"
+              ],
+              "answer": "A",
+              "explanation": "调查结果要用数字（发现了多少种、多少只）。"
+            },
+            {
+              "stem": "下列哪句适合写进调查报告的结尾？（ ）",
+              "options": [
+                "A．We found 20 kinds of trees.",
+                "B．We should protect our school environment.",
+                "C．We did a survey last week.",
+                "D．The river is polluted."
+              ],
+              "answer": "B",
+              "explanation": "结尾写结论和呼吁，用 We should…。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用 it 作形式宾语填空（2题）",
+        "阅读理解：Why Shennongjia 细节与推理（2题）",
+        "写作：写一份生态系统调查报告（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "I find _____ difficult to learn maths well.（ ）",
+            "options": [
+              "A．this",
+              "B．that",
+              "C．it",
+              "D．he"
+            ],
+            "answer": "C",
+            "explanation": "find it + adj. + to do（觉得做某事难），it 是形式宾语。"
+          },
+          {
+            "stem": "We made _____ onto the World Heritage List in 2016.（ ）",
+            "options": [
+              "A．this",
+              "B．that",
+              "C．it",
+              "D．he"
+            ],
+            "answer": "C",
+            "explanation": "make it onto…（成功入选……），it 是固定搭配的一部分。"
+          },
+          {
+            "stem": "Shennongjia _____ many criteria for the World Heritage List.（ ）",
+            "options": [
+              "A．meets",
+              "B．meet",
+              "C．meeting",
+              "D．to meet"
+            ],
+            "answer": "A",
+            "explanation": "主语 Shennongjia 是单数，用 meets。"
+          },
+          {
+            "stem": "The forests in Shennongjia stretch like _____.（ ）",
+            "options": [
+              "A．vast green seas",
+              "B．small rivers",
+              "C．high mountains",
+              "D．white clouds"
+            ],
+            "answer": "A",
+            "explanation": "课文原句：forests stretch like great green seas（像绿色海洋般广袤）。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：神农架（10 空，考查本单元词汇与 it 句型）",
+          "阅读理解：生态保护（4 小题，主旨+细节+推理）",
+          "语法填空：用 it 作形式宾语填空（5 空）",
+          "书面表达：写一份身边生态系统调查报告（80 词左右，结果+问题+建议）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-x2-u6",
+      "section_name": "Unit 6 Survival",
+      "points": [
+        {
+          "point_id": "english-x2-u6-01",
+          "title": "核心词汇：生存、求生类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① survive /səˈvaɪv/ v. 幸存；生存（本单元复现）。例句：Few people survived the cold in Antarctica. 派生：survival n. 生存；survivor n. 幸存者。② danger /ˈdeɪndʒə(r)/ n. 危险。例句：The climbers were in danger. 派生：dangerous adj. 危险的；endanger v. 危及。搭配：in danger（处境危险）；out of danger（脱离危险）。③ rescue /ˈreskjuː/ v./n. 救援（本单元复现）。例句：Rescuers saved the climbers. 派生：rescuer n. 救援者。搭配：rescue sb. from…。④ emergency /ɪˈmɜːdʒənsi/ n. 紧急情况。例句：In an emergency, stay calm. 派生：无派生，常见搭配 in an emergency（在紧急情况下）。⑤ prepare /prɪˈpeə(r)/ v. 准备（本单元复现）。例句：Prepare well before you go. 派生：preparation n. 准备。搭配：prepare for…（为……做准备）。⑥ supplies /səˈplaɪz/ n. 补给；供给品。例句：Bring enough food and water supplies. 派生：supply v. 供给；supplier n. 供应商。⑦ shelter /ˈʃeltə(r)/ n. 庇护所；v. 庇护。例句：Find shelter from the storm. 派生：无派生，常见搭配 take shelter（躲避）。⑧ courage /ˈkʌrɪdʒ/ n. 勇气（本单元复现）。例句：It takes courage to survive. 派生：courageous adj. 勇敢的；encourage v. 鼓励。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：南极求生场景拼图——暴风雪中的幸存者（survive）、危险（danger）、救援队（rescue）、紧急情况（emergency）、准备物资（prepare/supplies）、庇护所（shelter）、勇气（courage）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘遇到危险怎么活下来’转，记的时候按‘危险—准备—求生’串起来。第一步，记危险词：danger（危险）、emergency（紧急情况）；第二步，记准备词：prepare for（为……准备）、supplies（补给）、shelter（庇护所）；第三步，记求生词：survive（幸存）、rescue（救援）、courage（勇气）。严格地说：每个词过四关——读音、意思、例句、派生，in danger（处境危险）和 out of danger（脱离危险）要成对记。一句话总结：危险、准备、求生三组记，短语成对记。",
+          "example": {
+            "stem": "In an _____, stay calm and call for help. A．emergency B．danger C．shelter D．courage",
+            "solution": "思路：‘在紧急情况下，保持冷静并呼救’，in an emergency 是固定搭配。答案：A。易错步骤：选 B danger——in danger 是‘处境危险’，in an emergency 是‘在紧急情况下’，题干说的是‘情况’，不是‘处境’。"
+          },
+          "pitfall": "最容易错的是 in danger 和 in an emergency：in danger 是‘处境危险’（人），in an emergency 是‘在紧急情况下’（情况）。另一个易错点是 shelter：take shelter（躲避），find shelter（找到庇护所）。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Bring enough food and water _____.（ ）",
+              "options": [
+                "A．supplies",
+                "B．dangers",
+                "C．shelters",
+                "D．emergencies"
+              ],
+              "answer": "A",
+              "explanation": "‘带足够的食物和水等补给’，supplies 是‘补给品’。"
+            },
+            {
+              "stem": "The climbers were _____ after the storm.（ ）",
+              "options": [
+                "A．in danger",
+                "B．out of danger",
+                "C．in emergency",
+                "D．out of emergency"
+              ],
+              "answer": "A",
+              "explanation": "‘暴风雪后登山者处境危险’，in danger 是固定搭配。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u6-02",
+          "title": "阅读：南极生存 / 面对危机",
+          "basic": "本单元阅读讲南极生存：探险者在南极遇到暴风雪，气温极低，物资不足；他们靠准备、勇气、互相帮助活了下来。主旨：面对危机，保持冷静、做好准备、互相帮助，就能生存。阅读方法：记叙文抓‘危机—行动—结果’；细节题定位到具体行动。",
+          "formulas": [
+            "记叙文：危机 — 行动 — 结果",
+            "细节题：定位到具体行动"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：南极求生场景——暴风雪、帐篷、探险者互相帮助，配文字‘保持冷静、做好准备、互相帮助’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一部‘求生电影’，开头是危机，中间是行动，结尾是活下来。第一步，抓危机：暴风雪、极低气温、物资不足；第二步，抓行动：保持冷静、做好准备、互相帮助；第三步，抓结果：活下来了。严格地说：记叙文 = 危机 + 行动 + 结果，细节题定位行动，主旨题看结尾。一句话总结：先找危机，再看行动，最后看结果。",
+          "example": {
+            "stem": "What helped the explorers survive in Antarctica? A．Good luck only. B．Staying calm, being prepared and helping each other. C．A lot of money. D．Giving up.",
+            "solution": "思路：探险者靠保持冷静、做好准备、互相帮助活了下来。答案：B。易错步骤：选 A‘只靠运气’——运气可能有帮助，但主因是准备和互助。"
+          },
+          "pitfall": "最容易错的是把‘运气’当成‘主因’：求生靠的是准备、冷静、互助，不是运气。做题要定位到作者的具体行动。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "In Antarctica, the explorers faced（ ）",
+              "options": [
+                "A．heavy rain",
+                "B．snowstorms and very low temperatures",
+                "C．wild animals",
+                "D．no water at all"
+              ],
+              "answer": "B",
+              "explanation": "南极面临暴风雪和极低气温。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how to travel to Antarctica",
+                "B．surviving in Antarctica and facing crises",
+                "C．the animals in Antarctica",
+                "D．how to build a tent"
+              ],
+              "answer": "B",
+              "explanation": "全文讲在南极求生以及如何面对危机。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u6-03",
+          "title": "语法：带 -ever 的状语从句、no matter[待宁确认]",
+          "basic": "[待宁确认]：本单元语法点按框架编写，未逐项核对教材原书，请宁核对。带 -ever 的状语从句与 no matter：whatever/whenever/wherever/whoever/however 引导让步状语从句，意思是‘无论……’，等于 no matter what/when/where/who/how + 从句。① Whatever happens, don't give up.（无论发生什么，都不要放弃。）= No matter what happens, don't give up. ② Whenever you need help, call me.（无论何时你需要帮助，给我打电话。）③ Wherever you go, I'll go with you.（无论你去哪，我都和你一起去。）④ Whoever breaks the rule will be punished.（无论谁违反规则，都会受到惩罚。）⑤ However hard you try, you can't do it alone.（无论你多么努力，一个人也做不成。）注意：-ever 词在从句中要作成分（whatever 作宾语/主语，whenever/wherever 作状语）；no matter 后面跟疑问词 + 从句，no matter 不能引导名词性从句（不能说 No matter what happens is…）。",
+          "formulas": [
+            "Whatever… = No matter what…（无论什么）",
+            "Whenever… = No matter when…（无论何时）",
+            "Wherever… = No matter where…（无论何地）",
+            "Whoever… = No matter who…（无论谁）",
+            "However… = No matter how…（无论多么）"
+          ],
+          "derived_formulas": [
+            "-ever 词在从句中要作成分（whatever 作主语/宾语，whenever/wherever 作状语）",
+            "no matter + 疑问词 + 从句；no matter 不能引导名词性从句",
+            "however + adj./adv. + 主语 + 谓语（However hard you try…）"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：五栏对照表——-ever 词（whatever/whenever/wherever/whoever/however）→ 等于 no matter… → 例句；下方用红框标‘-ever 词在从句中要作成分’和‘no matter 不能引导名词性从句’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：-ever 从句和 no matter 从句像‘双胞胎’，意思一样，写法不同。第一步，记对应关系：whatever = no matter what，whenever = no matter when，wherever = no matter where，whoever = no matter who，however = no matter how；第二步，记 -ever 词要作成分：whatever 在从句里作主语或宾语，whenever/wherever 作状语；第三步，记 no matter 的限制：no matter 后面跟疑问词 + 从句，不能引导名词性从句（不能说 No matter what happens is important.）。严格地说：-ever 从句 = 让步状语从句，意思是‘无论……’，no matter 是它的另一种写法。一句话总结：-ever 等于 no matter + 疑问词，-ever 词要作成分。",
+          "example": {
+            "stem": "_____ happens, don't give up. A．Whatever B．Whenever C．Wherever D．Whoever",
+            "solution": "思路：‘无论发生什么，都不要放弃’，happens 缺主语，要填作主语的 whatever。答案：A。易错步骤：选 B Whenever——whenever 作时间状语，happens 缺的是主语，不是时间状语。"
+          },
+          "pitfall": "最容易错的是 -ever 词选错：先看从句缺什么成分——缺主语/宾语用 whatever/whoever，缺时间状语用 whenever，缺地点状语用 wherever。另一个易错点是 no matter：no matter what happens 是对的，No matter what happens is important. 是错的（no matter 不能引导名词性从句）。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "_____ you go, I'll go with you.（ ）",
+              "options": [
+                "A．Whatever",
+                "B．Whenever",
+                "C．Wherever",
+                "D．Whoever"
+              ],
+              "answer": "C",
+              "explanation": "‘无论你去哪，我都和你一起去’，go 缺地点状语，用 wherever。"
+            },
+            {
+              "stem": "_____ breaks the rule will be punished.（ ）",
+              "options": [
+                "A．Whatever",
+                "B．Whenever",
+                "C．Wherever",
+                "D．Whoever"
+              ],
+              "answer": "D",
+              "explanation": "‘无论谁违反规则，都会受到惩罚’，breaks 缺主语（人），用 whoever。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-x2-u6-04",
+          "title": "写作：荒岛求生指南",
+          "basic": "本单元写作任务：写一份荒岛求生指南（荒岛求生指南）。结构：① 开头：说明背景（如果你流落荒岛……）；② 主体：分条写求生要点（找水、找食物、搭庇护所、求救），每条写具体做法；③ 结尾：提醒（保持冷静、不要放弃）。语言要点：祈使句写步骤（Find water first.）；情态动词 should/must（You should… / You must…）；用 First/Then/Finally 写顺序。",
+          "formulas": [
+            "开头：说明背景（如果你流落荒岛……）",
+            "主体：分条写求生要点（找水、找食物、搭庇护所、求救）",
+            "结尾：提醒（保持冷静、不要放弃）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一份荒岛求生指南——荒岛、淡水、食物、庇护所、求救信号，每条配小图和一句话做法。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写求生指南像给‘流落荒岛的人’写一张‘救命清单’，先写最要紧的（水），再写食物、庇护所、求救。第一步，开头说明背景；第二步，主体分条写，每条写具体做法（怎么找水、怎么搭庇护所）；第三步，结尾提醒保持冷静、不要放弃。严格地说：求生指南 = 背景 + 分条要点（带做法）+ 提醒，缺了做法就不是指南。一句话总结：先说背景，再分条写做法，最后提醒别放弃。",
+          "example": {
+            "stem": "下面哪句最适合放在荒岛求生指南的主体部分？A．If you are on a desert island, stay calm. B．First, find fresh water. You can collect rainwater. C．Never give up hope. D．Survival is important.",
+            "solution": "思路：主体要写分条的具体做法。B 有 First 和具体做法（收集雨水），正确；A、C 是开头/结尾的提醒，D 是议论。答案：B。易错步骤：把提醒句当成主体——主体要写具体做法，不是提醒。"
+          },
+          "pitfall": "最容易错的是求生指南没有做法：只写‘要找水’，不写‘怎么找水’，就不是指南。记住：每条要点后面都要跟具体做法。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写求生指南时，写步骤最适合用（ ）",
+              "options": [
+                "A．祈使句",
+                "B．疑问句",
+                "C．感叹句",
+                "D．过去时"
+              ],
+              "answer": "A",
+              "explanation": "写步骤用祈使句（Find water first.）。"
+            },
+            {
+              "stem": "下列哪句适合写进求生指南的结尾？（ ）",
+              "options": [
+                "A．First, find fresh water.",
+                "B．You can collect rainwater.",
+                "C．Stay calm and never give up hope.",
+                "D．Build a shelter with branches."
+              ],
+              "answer": "C",
+              "explanation": "结尾提醒保持冷静、不要放弃。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用 -ever 从句填空（2题）",
+        "阅读理解：南极生存 细节与推理（2题）",
+        "写作：写一份荒岛求生指南（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "_____ hard you try, you can't do it alone.（ ）",
+            "options": [
+              "A．Whatever",
+              "B．Whenever",
+              "C．Wherever",
+              "D．However"
+            ],
+            "answer": "D",
+            "explanation": "However hard you try（无论你多么努力），however + 形容词 + 主语 + 谓语。"
+          },
+          {
+            "stem": "No matter _____ happens, don't give up.（ ）",
+            "options": [
+              "A．whatever",
+              "B．whenever",
+              "C．what",
+              "D．that"
+            ],
+            "answer": "C",
+            "explanation": "No matter what happens（无论发生什么），no matter 后面跟疑问词 what。"
+          },
+          {
+            "stem": "_____ you need help, call me.（ ）",
+            "options": [
+              "A．Whatever",
+              "B．Whenever",
+              "C．Wherever",
+              "D．Whoever"
+            ],
+            "answer": "B",
+            "explanation": "‘无论何时你需要帮助，给我打电话’，用 whenever。"
+          },
+          {
+            "stem": "In an emergency, the first thing to do is to _____.（ ）",
+            "options": [
+              "A．panic",
+              "B．give up",
+              "C．stay calm",
+              "D．run away"
+            ],
+            "answer": "C",
+            "explanation": "紧急情况下首先要保持冷静。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：荒岛求生（10 空，考查本单元词汇与 -ever 从句）",
+          "阅读理解：面对危机（4 小题，主旨+细节+推理）",
+          "语法填空：用 -ever 从句填空（5 空）",
+          "书面表达：写一份荒岛求生指南（80 词左右，分条+做法）"
+        ]
+      },
+      "section_note": ""
+    }
+  ]
+}

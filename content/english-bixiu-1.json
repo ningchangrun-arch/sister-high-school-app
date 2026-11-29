@@ -1,0 +1,1610 @@
+{
+  "book_id": "english-bixiu-1",
+  "book_name": "英语必修第一册",
+  "edition": "2019",
+  "publisher": "外研社（《英语》新标准）",
+  "notes": "语法点已按教材 Scope and sequence 核实（U1 基本句型、U2 构词法、U3 时态复习、U4–U6 定语从句 1–3），与框架一致。U1 词表已核对课文；其余单元词表未逐词核对教材附录，见各点标注 [待宁确认]。",
+  "sections": [
+    {
+      "section_id": "english-b1-u1",
+      "section_name": "Unit 1 A new start",
+      "points": [
+        {
+          "point_id": "english-b1-u1-01",
+          "title": "核心词汇：开学与新生活",
+          "basic": "本单元核心词（课文重点词，已核对课文；录音音频后续添加，真人录音）：① senior high /ˌsiːniə ˈhaɪ/ n. 高中。课文例句：my first day at senior high（我上高中的第一天）。派生：senior adj. 年长的；高级的。② register /ˈredʒɪstə(r)/ v. 注册；登记。例句：Please register at the school office first. 派生：registration n. 注册。③ adjust /əˈdʒʌst/ v. 适应；调整。例句：It takes time to adjust to senior high life. 派生：adjustment n. 适应；调整。④ challenge /ˈtʃælɪndʒ/ n. 挑战；v. 向……挑战。例句：Challenges like this might sometimes put you under pressure. 派生：challenging adj. 富有挑战性的。⑤ goal /ɡəʊl/ n. 目标。例句：Set a goal for the new term. 派生：无派生，常见搭配 achieve/reach a goal。⑥ eagerness /ˈiːɡənəs/ n. 渴望；热切。课文例句：I rushed out of the door in my eagerness to get to know my new school. 派生：eager adj. 渴望的；eagerly adv.。⑦ impressive /ɪmˈpresɪv/ adj. 令人印象深刻的。例句：He made an impressive speech. 派生：impress v. 使印象深刻；impression n. 印象。⑧ make the most of 充分利用。课文例句：That way, you'll make the most of your time at senior high. 派生：无，固定短语，= make full use of。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：校园场景拼图，八个小格分别配图——校门（senior high）、登记表（register）、新旧环境对比（adjust）、登山者（challenge）、靶心（goal）、奔跑的学生（eagerness）、演讲者（impressive）、沙漏与书本（make the most of），每格下标英文词与中文意思。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：背单词别死记字母，要把词放进课文的画面里记。第一步，先看词性：adjust 是动词‘适应’，它的名词是 adjustment，记住‘动词 + -ment 变名词’这条路；第二步，记搭配：make the most of 后面跟时间或机会，意思就是‘把……用到极致’；第三步，记例句：课文里 Meng Hao ‘in my eagerness’冲出家门，eagerness 就是 eager 的名词，‘渴望’的样子一下就记住了。严格地说：每个词要过四关——会读（音标）、会译（中文意思）、会用（课文例句）、会变（词性/派生）。一句话总结：词不离句，句不离文，派生顺着词根走。",
+          "example": {
+            "stem": "下列哪组词的词性变化是正确的？A．adjust—adjustment（n.） B．challenge—challengement（n.） C．eager—eagerness（v.） D．impress—impressment（n.）",
+            "solution": "思路：逐个核对派生。A 项 adjust + -ment = adjustment，名词，正确；B 项 challenge 本身就是名词，没有 challengement 这种词；C 项 eager 是形容词，eagerness 是名词，不是动词；D 项 impress 的名词是 impression，不是 impressment。答案：A。易错步骤：看到 -ment 就以为所有动词都能加，challenge、impress 各有自己的名词形式，要按课文记。"
+          },
+          "pitfall": "最容易错的是乱加后缀：不是所有动词 + -ment 都是名词（challenge 的名词就是它自己），也不是所有形容词 + -ness 都是名词对应的动词。记派生要记‘一对一’：adjust—adjustment，eager—eagerness，impress—impression，别自己发明单词。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "下列说法正确的是（ ）",
+              "options": [
+                "A．senior high 意为“初中”",
+                "B．register 的意思是“注册；登记”",
+                "C．goal 的意思是“进球；得分”",
+                "D．challenge 只能作动词"
+              ],
+              "answer": "B",
+              "explanation": "register 是‘注册；登记’。A 项 senior high 是‘高中’；C 项 goal 在课文里是‘目标’；D 项 challenge 名词、动词都可以。"
+            },
+            {
+              "stem": "根据句意选词：It takes time to _____ to a new school life.（ ）",
+              "options": [
+                "A．adjust",
+                "B．challenge",
+                "C．register",
+                "D．impress"
+              ],
+              "answer": "A",
+              "explanation": "‘适应新学校生活’用 adjust to，adjust to sth. 是固定搭配。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u1-02",
+          "title": "阅读：My first day at senior high（主旨与细节）",
+          "basic": "课文是一篇日记（Monday 4 September），作者 Meng Hao 写他上高中的第一天，共 8 段：① 盼望已久的大日子到了；② 到校后在公告栏前遇到白发老人；③–⑥ 英语课上自我介绍，紧张得出丑，原来老师就是那位老人（两人同名 Meng Hao），老师的话让他放松；⑦ 老师总结：保持冷静、做好准备，就能 make the most of 时间；⑧ 引用谚语 ‘Well begun, half done.’（好的开端是成功的一半）。主旨：作者第一天从紧张不安到放松自信。细节题做法：先读题干找关键词（人名、时间、地点），再回原文定位；主旨题做法：看首尾段 + 每段首句。",
+          "formulas": [
+            "主旨题：看首尾段 + 各段首句，选概括全文的选项",
+            "细节题：题干关键词 → 回原文定位 → 同义改写即答案"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：分四格连环画——①清晨学生冲出家门；②校园公告栏前白发老人微笑；③课堂上学生紧张地自我介绍，全班大笑；④老师拍拍学生肩膀说 ‘Keep calm and be prepared.’；下方配时间线：before school → at school → in class → after class。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：读文章像看电影，先看‘讲了什么事’，再看‘人物心情怎么变’。第一步，抓主线：Meng Hao 第一天经历了三件事——盼望、偶遇、课堂出丑；第二步，抓心情变化：excited → nervous/embarrassed → relaxed/confident，心情词都在段首和段尾；第三步，做主旨题时别选只讲一件事的选项（比如只讲‘自我介绍’），要选覆盖‘从紧张到自信’全过程的。严格地说：主旨 = 全文中心 + 作者态度；细节 = 原文原句的同义改写，选项与原文意思一致才是对的。一句话总结：主旨看首尾，细节回原文，心情变化是线索。",
+          "example": {
+            "stem": "Which of the following best describes Meng Hao's first day at senior high? A．He found the English class difficult and was not sure about it. B．With the teacher's support, he thought senior high was easy. C．He was not sure about life at senior high, but after the English class, he felt more confident. D．He was confident from the very beginning.",
+            "solution": "思路：这是课文第 3 题原题（主旨题）。A 只讲‘难’，不全面；B 说‘觉得高中容易’，原文没说容易，只说放松了；C 覆盖全过程：开头不确定（wondering what life is going to be like）→ 课后更自信（made me a lot more relaxed），正确；D 与‘紧张、出丑’矛盾。答案：C。易错步骤：看到‘support’就选 B，主旨题要看是否覆盖全文，不能只看一个词。"
+          },
+          "pitfall": "最容易错的有两处：①主旨题选了只覆盖一段的选项——主旨必须覆盖全文；②细节题选了原文原词的选项——正确选项常常是同义改写，原词照搬的反而可能是干扰项（偷换了主语或时间）。做题先定位，再逐词比对。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "What happened when Meng Hao met the white-haired man at school?（ ）",
+              "options": [
+                "A．The man asked him to introduce himself at once.",
+                "B．The man smiled and told him not to worry.",
+                "C．The man took him to the classroom.",
+                "D．The man asked about his insect collection."
+              ],
+              "answer": "B",
+              "explanation": "原文：‘Don't worry,’ he gave me a smile. ‘You'll soon find out.’昆虫收藏是 Meng Hao 准备在自我介绍时说的，不是在这里。"
+            },
+            {
+              "stem": "The saying ‘Well begun, half done’ in the last paragraph means（ ）",
+              "options": [
+                "A．好的开端是成功的一半",
+                "B．做事要从头做起",
+                "C．一半的努力就够了",
+                "D．开始得越早越好"
+              ],
+              "answer": "A",
+              "explanation": "这是谚语的固定译法：好的开端是成功的一半。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u1-03",
+          "title": "语法：基本句型结构复习",
+          "basic": "英语五个基本句型（S=主语，V=谓语动词，O=宾语，P=表语，C=宾补）：① S+V：主谓，如 Birds fly. ② S+V+O：主谓宾，如 I love English. ③ S+V+O+O：主谓双宾，如 He gave me a book. ④ S+V+P：主系表，如 She is a teacher. / He looks happy. ⑤ S+V+O+C：主谓宾宾补，如 We call him Xiao Ming. / The news made us happy. 判断方法：先找谓语动词，再数它后面跟了几个成分；系动词（be/look/seem/become 等）后面跟表语，不及物动词后面什么都不跟。",
+          "formulas": [
+            "S+V（主谓）",
+            "S+V+O（主谓宾）",
+            "S+V+O+O（主谓双宾）",
+            "S+V+P（主系表）",
+            "S+V+O+C（主谓宾宾补）"
+          ],
+          "derived_formulas": [
+            "系动词 be/look/seem/become/get + P（表语）",
+            "使役/感官动词 make/let/have + O + do（宾补用动词原形）",
+            "give/show/teach + 间接宾语（人）+ 直接宾语（物）"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：五个横框并排，每个框画出句型结构，如 S+V+O 框下标例句 I love English，并用不同颜色标出 S、V、O；下方一个判断流程：找谓语 → 是系动词吗？→ 后面几个成分？→ 对号入座。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：句子像搭积木，五个句型就是五种搭法。第一步，先找动词：动词是句子的‘发动机’，没有它句子转不起来；第二步，看动词后面跟了什么：什么都不跟，是 S+V；跟一个名词，是 S+V+O；跟两个人/物，是 S+V+O+O；动词是 be、look 这类‘系动词’，后面是表语，是 S+V+P；动词后面先跟宾语、再跟一个补充说明宾语的成分，是 S+V+O+C。严格地说：五个句型由谓语动词的性质决定，及物动词带宾语，不及物动词不带，系动词带表语，双宾动词带两个宾语。一句话总结：先找动词，再数成分，对号入座。",
+          "example": {
+            "stem": "The sentence ‘The teacher made us happy.’ belongs to which pattern? A．S+V B．S+V+O C．S+V+P D．S+V+O+C",
+            "solution": "思路：先找谓语 made；made 后面跟 us（宾语）和 happy（补充说明 us 的状态，是宾补），所以是主谓宾宾补。答案：D。易错步骤：看到 happy 是形容词就以为是表语——表语是跟在系动词后面的，made 不是系动词，happy 在这里是宾补。"
+          },
+          "pitfall": "最容易错的是把 S+V+O+C 当成 S+V+P：关键看动词——be/look/seem 后面是表语（S+V+P），make/call/find 后面先有宾语再有宾补（S+V+O+C）。另一个易错点是 S+V+O+O：两个宾语的顺序是‘人 + 物’（give me a book），别写反。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "Which sentence is S+V+O+O?（ ）",
+              "options": [
+                "A．Birds fly in the sky.",
+                "B．She gave her friend a gift.",
+                "C．He is a good student.",
+                "D．We found the book interesting."
+              ],
+              "answer": "B",
+              "explanation": "gave 后面跟 her friend（人）和 a gift（物），是双宾语。A 是 S+V，C 是 S+V+P，D 是 S+V+O+C。"
+            },
+            {
+              "stem": "The sentence ‘He looks tired.’ is（ ）",
+              "options": [
+                "A．S+V",
+                "B．S+V+O",
+                "C．S+V+P",
+                "D．S+V+O+C"
+              ],
+              "answer": "C",
+              "explanation": "look 是系动词，tired 是表语，所以是主系表。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u1-04",
+          "title": "写作：学生简介（student profile）",
+          "basic": "学生简介（student profile）是向新同学/新老师介绍自己的短文，写在 Developing ideas 的 Writing 部分。结构（三段式）：① 开头：姓名、年龄、来自哪里（My name is… / I'm from…）；② 主体：兴趣爱好、特长、以前的学校生活（I like… / I'm good at… / My favourite subject is…）；③ 结尾：对新生活的期待（I hope… / I'm looking forward to…）。语言要点：一般现在时介绍常态；用 and/but 连接；避免只罗列单词，要写完整句。",
+          "formulas": [
+            "开头：My name is … I'm … years old. I'm from …",
+            "主体：I like/love … I'm good at … My favourite … is …",
+            "结尾：I hope to … I'm looking forward to …"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一个学生在全班面前做自我介绍，黑板上写着 My name is… I like… I'm good at… I'm looking forward to…；下方三格分别标 Introduction / Hobbies & strengths / Hopes，配箭头表示三段顺序。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写简介就像第一次见面打招呼，先说‘我是谁’，再说‘我喜欢什么、擅长什么’，最后说‘我想和你们一起怎么样’。第一步，开头只写基本信息，两三句就够；第二步，主体挑两三个真实的爱好写，每样一句话，别写流水账；第三步，结尾写一句期待，用 I'm looking forward to… 显得真诚。严格地说：简介 = 基本信息 + 兴趣特长 + 期待，三段各有任务，段与段之间用连接词过渡。一句话总结：先是谁，再是喜欢什么，最后是想怎么样。",
+          "example": {
+            "stem": "下面哪一句最适合放在学生简介的结尾？A．I like apples and bananas. B．I'm looking forward to making new friends at senior high. C．My name is Li Hua. D．I was born in 2010.",
+            "solution": "思路：结尾要写期待。A 是爱好，应放主体；B 用 looking forward to 写期待，正确；C、D 是基本信息，应放开头。答案：B。易错步骤：把基本信息句放到结尾，或把结尾写成爱好罗列。"
+          },
+          "pitfall": "最容易错的是三段任务混起来：开头写爱好、结尾写姓名，文章就乱了。另一个易错点是只写单词不写句子（I like swimming. 是句子，swimming 不是）。记住：每段先想‘这段要干什么’，再动笔。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写学生简介时，主体部分最适合写（ ）",
+              "options": [
+                "A．姓名和年龄",
+                "B．兴趣爱好和特长",
+                "C．对新生活的期待",
+                "D．家庭住址"
+              ],
+              "answer": "B",
+              "explanation": "主体写兴趣爱好和特长；姓名年龄在开头，期待在结尾。"
+            },
+            {
+              "stem": "下列哪句适合写进学生简介的主体部分？（ ）",
+              "options": [
+                "A．I'm good at playing basketball.",
+                "B．I'm looking forward to the new term.",
+                "C．My name is Wang Lin.",
+                "D．I come from Shenyang."
+              ],
+              "answer": "A",
+              "explanation": "I'm good at… 写特长，属于主体。B 是结尾，C、D 是开头。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用所给词的适当形式填空（词汇派生，2题）",
+        "阅读理解：My first day at senior high 细节与主旨（2题）",
+        "写作：写一篇 80 词左右的学生简介（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "—How did Meng Hao feel before the English class? —He felt _____.（ ）",
+            "options": [
+              "A．relaxed and confident",
+              "B．nervous and embarrassed",
+              "C．happy and excited",
+              "D．angry and sad"
+            ],
+            "answer": "B",
+            "explanation": "课文说他 with butterflies in his stomach（紧张），自我介绍时大家大笑，他感到 embarrassed。"
+          },
+          {
+            "stem": "Which is the correct S+V+O+C sentence?（ ）",
+            "options": [
+              "A．The news made us happy.",
+              "B．She is a kind teacher.",
+              "C．They gave us some advice.",
+              "D．Birds sing in the morning."
+            ],
+            "answer": "A",
+            "explanation": "made 后面 us 是宾语，happy 是宾补，是 S+V+O+C。B 是 S+V+P，C 是 S+V+O+O，D 是 S+V。"
+          },
+          {
+            "stem": "The word ‘adjust’ in ‘adjust to senior high life’ means（ ）",
+            "options": [
+              "A．适应",
+              "B．挑战",
+              "C．注册",
+              "D．印象"
+            ],
+            "answer": "A",
+            "explanation": "adjust to 是‘适应’；challenge 是挑战，register 是注册。"
+          },
+          {
+            "stem": "‘Well begun, half done’ tells us that（ ）",
+            "options": [
+              "A．a good beginning is very important",
+              "B．we should begin everything early",
+              "C．half of the work is easy",
+              "D．beginning is more difficult than finishing"
+            ],
+            "answer": "A",
+            "explanation": "谚语意思是‘好的开端是成功的一半’，强调良好开端的重要性。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：开学第一天（10 空，考查本单元词汇与句型）",
+          "阅读理解：一篇新生适应校园生活的短文（4 小题，主旨+细节+推理）",
+          "语法填空：用所给动词的适当形式填空（5 空，考查基本句型与时态）",
+          "书面表达：写一篇学生简介，介绍自己和新学期目标（80 词左右）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b1-u2",
+      "section_name": "Unit 2 Exploring English",
+      "points": [
+        {
+          "point_id": "english-b1-u2-01",
+          "title": "核心词汇：语言学习类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① borrow /ˈbɒrəʊ/ v. 借入；lend /lend/ v. 借出。例句：Can I borrow your dictionary? 派生：borrower n. 借者；lender n. 贷方。注意：borrow…from…（向……借入），lend…to…（借给……）。② translate /trænsˈleɪt/ v. 翻译。例句：Can you translate this sentence into English? 派生：translation n. 翻译；translator n. 译者。③ expression /ɪkˈspreʃn/ n. 表达；表情。例句：It's hard to learn English expressions. 派生：express v. 表达；expressive adj. 善于表达的。④ misunderstanding /ˌmɪsʌndəˈstændɪŋ/ n. 误解。例句：The misunderstanding was soon cleared up. 派生：misunderstand v. 误解（mis- = 错误地）。⑤ official /əˈfɪʃl/ adj. 官方的；正式的。例句：English is an official language in many countries. 派生：officially adv. 正式地。⑥ similar /ˈsɪmələ(r)/ adj. 相似的。例句：American English is similar to British English in many ways. 派生：similarly adv. 相似地；similarity n. 相似点。⑦ develop /dɪˈveləp/ v. 发展；开发。例句：English has developed a lot over the centuries. 派生：development n. 发展。⑧ spelling /ˈspelɪŋ/ n. 拼写。例句：Check your spelling before you hand in your homework. 派生：spell v. 拼写。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：语言学习场景——两个人互借词典（borrow/lend）、翻译软件界面（translate）、对话气泡（expression）、两个人摆手解释（misunderstanding）、国旗与官方文件（official）、英美两国国旗对比（similar）、时间轴上的语言演变（develop）、黑板上的单词拼写（spelling）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘学英语、用英语’转，记的时候成对记、成串记。第一步，成对记：borrow（借入）和 lend（借出）是一对反义词，方向别弄反——borrow…from…，lend…to…；第二步，顺着词根记：translate—translation—translator，动词、名词、‘人’三步走；第三步，记前缀：misunderstanding 里的 mis- 是‘错’，misunderstand 就是‘理解错了’。严格地说：每个词过四关——读音、意思、例句、派生，成对的词要放在一起辨析。一句话总结：成对记、顺词根记、前缀记意思。",
+          "example": {
+            "stem": "Can I _____ your dictionary? —Sure. I'll _____ it to you. A．borrow; lend B．lend; borrow C．borrow; borrow D．lend; lend",
+            "solution": "思路：第一空是‘我能借你的词典吗’，借入用 borrow；第二空是‘我借给你’，借出用 lend。答案：A。易错步骤：borrow 和 lend 方向弄反——记住 borrow 是‘拿进来’，lend 是‘送出去’。"
+          },
+          "pitfall": "最容易错的是 borrow/lend 方向反了：borrow…from…（从别人那借来），lend…to…（借给别人）。另一个易错点是 translate 的派生：translation 是名词‘翻译’，translator 是‘译者’，别写成 translatement。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "The English word ‘pineapple’ has neither ‘pine’ nor ‘apple’ in it. This shows English words can be（ ）",
+              "options": [
+                "A．easy to spell",
+                "B．interesting in origin",
+                "C．borrowed from Chinese",
+                "D．official in many countries"
+              ],
+              "answer": "B",
+              "explanation": "课文 Neither pine nor apple in pineapple 讲词源趣谈，说明英语单词的来源很有趣。"
+            },
+            {
+              "stem": "—Could you _____ this Chinese poem into English? —Sorry, it's too difficult.（ ）",
+              "options": [
+                "A．borrow",
+                "B．translate",
+                "C．develop",
+                "D．express"
+              ],
+              "answer": "B",
+              "explanation": "‘把……译成英文’用 translate…into…。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u2-02",
+          "title": "阅读：Neither pine nor apple in pineapple（词源趣谈）",
+          "basic": "课文讲英语单词的来源很有趣：pineapple 里既没有 pine（松树）也没有 apple（苹果），因为它长得像松果（pine cone）、味道像苹果。文章还讲了其他词的来源：英语从很多语言借词，如从法语、拉丁语等；有些词的意思随时间变化。主旨：英语词汇丰富有趣，了解词源有助于学英语。阅读方法：遇到生词先猜意思（看上下文、看构词），再核对；读科普趣文要抓‘例子 → 结论’的结构。",
+          "formulas": [
+            "读科普趣文：例子 → 结论，先看例子再找作者的观点",
+            "猜词义：上下文 + 构词法（前缀/后缀/词根）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：左边画菠萝，旁边标 pine cone（松果）和 apple（苹果），箭头指向 pineapple，配文字‘长得像松果，味道像苹果’；右边画一棵词源树，树根标 Latin、French 等语言，树枝上挂着英语单词。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：pineapple 这个词就像个‘拼图’——样子像松果，味道像苹果，古人就把它拼起来叫 pineapple。第一步，读这类趣文先找例子：文章举了哪些词？每个词的来源是什么？第二步，找结论：作者想说什么？这里是‘英语词汇来源多样、很有趣’；第三步，猜词义：遇到生词别查词典，先看前后文，再看它由哪几部分拼成。严格地说：科普趣文的结构是‘现象 → 解释 → 结论’，细节题定位到例子，主旨题看结论句。一句话总结：先看例子，再找结论，生词靠上下文猜。",
+          "example": {
+            "stem": "Why is the fruit called ‘pineapple’? A．Because it grows on pine trees. B．Because it looks like a pine cone and tastes like an apple. C．Because it is a kind of apple. D．Because it comes from France.",
+            "solution": "思路：课文解释：pineapple 长得像松果（pine cone），味道像苹果，所以叫 pineapple。答案：B。易错步骤：只看词面以为它长在松树上——词源要看文章的解释，不是看字面。"
+          },
+          "pitfall": "最容易错的是望文生义：pineapple 不是‘松树上的苹果’，词源要以课文解释为准。另一个易错点是主旨题：别选只讲一个例子的选项，要选概括‘词源有趣、来源多样’的。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "What is the main idea of the passage?（ ）",
+              "options": [
+                "A．English words have interesting origins.",
+                "B．Pineapples are delicious fruit.",
+                "C．English borrowed words from French only.",
+                "D．It is hard to learn English spelling."
+              ],
+              "answer": "A",
+              "explanation": "全文讲英语单词来源有趣，pineapple 只是其中一个例子。C 说‘只从法语借词’与原文‘从多种语言借词’矛盾。"
+            },
+            {
+              "stem": "According to the passage, English has borrowed words from（ ）",
+              "options": [
+                "A．French and Latin only",
+                "B．Chinese only",
+                "C．many other languages",
+                "D．no other languages"
+              ],
+              "answer": "C",
+              "explanation": "课文讲英语从多种语言中借词，法语、拉丁语只是例子。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u2-03",
+          "title": "语法：构词法（word formation）",
+          "basic": "构词法：英语单词的三种主要构成方式。① 合成（compounding）：两个词合成一个新词，如 classroom（class + room）、blackboard、football、pineapple。② 派生（derivation）：词根加前缀/后缀，如 unhappy（un- + happy）、teacher（teach + -er）、careful（care + -ful）、misunderstanding（mis- + understanding）。常见前缀：un-/dis-/mis-（否定/错误），re-（再），pre-（前）；常见后缀：-er/-or（人），-tion/-ment/-ness（名词），-ful/-less（形容词），-ly（副词）。③ 转化（conversion）：词性转化不改变拼写，如 water（n. 水 → v. 浇水）、book（n. 书 → v. 预订）、clean（adj. 干净的 → v. 打扫）。",
+          "formulas": [
+            "合成：词 + 词 = 新词（classroom, football）",
+            "派生：前缀/后缀 + 词根（unhappy, teacher）",
+            "转化：拼写不变，词性变（water n. → v.）"
+          ],
+          "derived_formulas": [
+            "常见前缀：un-/dis-/mis-（否定/错误）；re-（再）；pre-（前）",
+            "常见后缀：-er/-or（人）；-tion/-ment/-ness（名词）；-ful/-less（形容词）；-ly（副词）",
+            "转化判断：看它在句中作什么成分（主语是名词，谓语是动词）"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：三个大框——合成（两个词拼成一个，例 classroom）、派生（词根 + 前缀/后缀，例 un + happy、teach + -er）、转化（拼写不变、词性变，例 water 名词→动词）；每个框下标 2 个例子，并用箭头标明构成过程。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：单词像乐高，有三种拼法。第一步，合成：两个现成的词拼在一起，意思一加就出来了，class + room = 教室；第二步，派生：词根前后加‘零件’，un- 是‘不’，-er 是‘人’，unhappy 就是‘不高兴的’，teacher 就是‘教书的人’；第三步，转化：拼写一个字母都不变，换个位置意思就变了，water 作主语是‘水’，作谓语是‘浇水’。严格地说：合成看两个词，派生看前后缀，转化看句中成分。一句话总结：合成是拼词，派生是加零件，转化是换位置。",
+          "example": {
+            "stem": "The word ‘blackboard’ is formed by _____. A．compounding B．derivation C．conversion D．borrowing",
+            "solution": "思路：black + board，两个词合成一个新词，是合成法。答案：A。易错步骤：看到 board 就以为是派生——派生是加前后缀，black 不是前缀，是一个完整的词。"
+          },
+          "pitfall": "最容易错的是把合成和派生混起来：合成是‘词 + 词’（两个都能独立成词），派生是‘词根 + 前缀/后缀’（前后缀不能独立成词）。判断时先问：拆开的两部分能不能单独成词？都能，就是合成；有一部分不能，就是派生。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "Which word is formed by derivation?（ ）",
+              "options": [
+                "A．football",
+                "B．teacher",
+                "C．water",
+                "D．classroom"
+              ],
+              "answer": "B",
+              "explanation": "teacher = teach + -er，是派生。A、D 是合成；C 的 water 作动词是转化。"
+            },
+            {
+              "stem": "The word ‘unhappy’ is made up of（ ）",
+              "options": [
+                "A．un- + happy",
+                "B．un + happy",
+                "C．un- + happi",
+                "D．un + happ"
+              ],
+              "answer": "A",
+              "explanation": "un- 是前缀，happy 是词根，拼写不变。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u2-04",
+          "title": "写作：纠正误译 / 介绍英语学习",
+          "basic": "本单元写作任务：找出并纠正误译（Identifying and correcting mistranslations），如把 ‘pineapple’ 误译为‘松树苹果’。写作要点：① 先说明原译错在哪（望文生义/直译）；② 给出正确译法并解释词源或习惯用法；③ 总结：翻译要看语境和习惯，不能逐字直译。介绍英语学习时可用结构：我是怎么学的（方法）→ 遇到什么困难（问题）→ 怎么解决（办法）→ 有什么建议（建议）。常用句型：I learn English by… / I find it hard to… / My advice is to…",
+          "formulas": [
+            "纠正误译三步：指出错误 → 给出正译 → 解释原因",
+            "介绍学习：方法 → 困难 → 办法 → 建议"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：左右对照——左边一个学生把 pineapple 译成‘松树上的苹果’并打叉，右边同一学生写出正确意思‘菠萝’并打勾，中间箭头写‘看词源，不望文生义’；下方列出三步：指出错误 → 给出正译 → 解释原因。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：纠正误译就像当‘翻译医生’，先看病（错在哪），再开药（正确译法），最后讲病因（为什么错）。第一步，指出错误：这个译法是望文生义，把词拆开直译了；第二步，给出正译并解释：pineapple 是菠萝，因为它长得像松果、味道像苹果；第三步，总结规律：翻译不能逐字直译，要看习惯用法和语境。严格地说：纠错类写作 = 错误 + 正译 + 原因，三点缺一不可。一句话总结：先说错在哪，再说对的是什么，最后说为什么。",
+          "example": {
+            "stem": "下面哪句最适合放在纠正误译的‘解释原因’部分？A．Pineapple is a kind of fruit. B．The word comes from its shape and taste, not from pine trees. C．I like eating pineapples. D．Pineapples are sweet.",
+            "solution": "思路：解释原因要讲词源。B 讲了词的来源（形状和味道），正确；A、D 只讲水果本身，没解释错因；C 是个人喜好。答案：B。易错步骤：把‘介绍水果’当成‘解释原因’——解释原因要回答‘为什么这个译法是错的’。"
+          },
+          "pitfall": "最容易错的是只改错不讲原因：纠正误译必须三步齐全，只写‘应译为菠萝’不给原因，文章不完整。另一个易错点是建议部分空喊口号：建议要具体（比如‘翻译时先查词源’），别写‘我们要好好学习’。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "纠正误译的写作中，最重要的一步是（ ）",
+              "options": [
+                "A．指出错误并解释原因",
+                "B．多用高级词汇",
+                "C．写得越长越好",
+                "D．只写出正确译法"
+              ],
+              "answer": "A",
+              "explanation": "纠正误译要指出错误并解释原因，只给正译是不完整的。"
+            },
+            {
+              "stem": "介绍英语学习经验时，最合理的顺序是（ ）",
+              "options": [
+                "A．建议 → 方法 → 困难",
+                "B．方法 → 困难 → 办法 → 建议",
+                "C．困难 → 建议 → 方法",
+                "D．办法 → 方法 → 建议"
+              ],
+              "answer": "B",
+              "explanation": "先讲方法，再讲困难和解决办法，最后给建议，逻辑最顺。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用构词法写出所给词的派生词（2题）",
+        "阅读理解：Neither pine nor apple in pineapple 细节题（2题）",
+        "写作：纠正一处误译并说明原因（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "The word ‘careful’ is formed by _____.（ ）",
+            "options": [
+              "A．compounding",
+              "B．derivation",
+              "C．conversion",
+              "D．borrowing"
+            ],
+            "answer": "B",
+            "explanation": "care + -ful，后缀 -ful 构成形容词，是派生法。"
+          },
+          {
+            "stem": "—I don't understand this word. —You can _____ it in the dictionary.（ ）",
+            "options": [
+              "A．look up",
+              "B．look after",
+              "C．look for",
+              "D．look at"
+            ],
+            "answer": "A",
+            "explanation": "‘查词典’用 look up；look after 是照顾，look for 是寻找。"
+          },
+          {
+            "stem": "Which of the following is a compound word?（ ）",
+            "options": [
+              "A．unhappy",
+              "B．teacher",
+              "C．classroom",
+              "D．carefully"
+            ],
+            "answer": "C",
+            "explanation": "classroom = class + room，两个词合成。A、B、D 都是派生。"
+          },
+          {
+            "stem": "‘Misunderstanding’ is formed by _____.（ ）",
+            "options": [
+              "A．mis- + understanding",
+              "B．mis- + understand + -ment",
+              "C．miss + understanding",
+              "D．mis- + understand"
+            ],
+            "answer": "A",
+            "explanation": "mis-（错误地）+ understanding（理解）= 误解；-ment 不能加在 understand 后面。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：英语学习方法（10 空，考查本单元词汇与构词法）",
+          "阅读理解：词源趣文（4 小题，主旨+细节+猜词义）",
+          "语法填空：用构词法填空（5 空，前缀/后缀/合成词）",
+          "书面表达：纠正误译 ‘I am a Chinese’ 式的中式英语并说明原因（80 词左右）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b1-u3",
+      "section_name": "Unit 3 Family matters",
+      "points": [
+        {
+          "point_id": "english-b1-u3-01",
+          "title": "核心词汇：家庭、亲情类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① generation /ˌdʒenəˈreɪʃn/ n. 一代（人）。例句：Three generations live under one roof. 派生：generate v. 产生；generational adj. 一代的。② bond /bɒnd/ n. 纽带；联系。例句：The bond between father and son is strong. 派生：bond v. 使结合；建立关系。③ respect /rɪˈspekt/ v./n. 尊敬；尊重。例句：We should respect our parents. 派生：respectful adj. 尊敬的；respectable adj. 值得尊敬的。④ forgive /fəˈɡɪv/ v. 原谅。例句：Please forgive me for being late. 派生：forgiveness n. 宽恕（forgave 过去式，forgiven 过去分词）。⑤ apologize /əˈpɒlədʒaɪz/ v. 道歉。例句：He apologized to his father for his mistake. 派生：apology n. 道歉。⑥ grateful /ˈɡreɪtfl/ adj. 感激的。例句：I'm grateful to my parents for their support. 派生：gratitude n. 感激。⑦ feature /ˈfiːtʃə(r)/ n. 特征；v. 以……为特色。例句：The play features family life. 派生：无派生，常见搭配 feature film 故事片。⑧ adventure /ədˈventʃə(r)/ n. 冒险；奇遇。例句：Life is an adventure. 派生：adventurous adj. 爱冒险的。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：家庭场景拼图——三代同堂（generation）、父子牵手（bond）、孩子向长辈鞠躬（respect）、父子拥抱和解（forgive）、道歉的纸条（apologize）、感恩的餐桌（grateful）、戏剧舞台（feature）、一家人户外探险（adventure）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘家人之间怎么相处’转，记的时候按‘情感线’串起来。第一步，记情感词：respect（尊敬）、grateful（感激）、forgive（原谅）都是写亲情的高频词；第二步，记动词的‘固定搭档’：apologize to sb. for sth.（向某人道歉），forgive sb. for sth.（原谅某人某事），be grateful to sb. for sth.（感激某人某事），三个结构长得一样，记住‘to 人 + for 事’；第三步，记派生：grateful—gratitude，forgive—forgiveness，都是‘形容词/动词 → 名词’。严格地说：每个词过四关——读音、意思、例句、派生，动词重点记搭配。一句话总结：情感词串成线，搭配记‘to 人 for 事’。",
+          "example": {
+            "stem": "Please _____ me for my mistake. I didn't mean it. A．forgive B．respect C．feature D．adventure",
+            "solution": "思路：‘请原谅我的错误’用 forgive。答案：A。易错步骤：把 forgive 和 apologize 弄混——forgive 是‘原谅别人’，apologize 是‘自己道歉’，主语不一样。"
+          },
+          "pitfall": "最容易错的是 forgive 和 apologize 主语弄反：forgive 的主语是被得罪的人（请你原谅我），apologize 的主语是犯错的人（我向你道歉）。另一个易错点是 grateful 的搭配：be grateful to sb. for sth.，to 后面是人，for 后面是事。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "I'm _____ to my parents for everything they have done for me.（ ）",
+              "options": [
+                "A．grateful",
+                "B．respectful",
+                "C．adventurous",
+                "D．official"
+              ],
+              "answer": "A",
+              "explanation": "‘感激父母’用 grateful；respectful 是尊敬的，adventurous 是爱冒险的。"
+            },
+            {
+              "stem": "He _____ to his father for breaking the window.（ ）",
+              "options": [
+                "A．forgave",
+                "B．apologized",
+                "C．respected",
+                "D．featured"
+              ],
+              "answer": "B",
+              "explanation": "‘向父亲道歉’用 apologize to sb. for sth.。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u3-02",
+          "title": "阅读：Like father, like son（父子关系）",
+          "basic": "课文节选自话剧《Like father, like son》，讲父子两代人的关系：儿子起初不理解父亲，后来在共同经历中发现父子有很多相似之处，理解了父亲。主旨：父子之间有代沟，但血缘与共同经历让彼此理解；‘有其父必有其子’不只是外貌像，更是性格、价值观的传承。阅读方法：读剧本先分清说话人（看名字提示），再抓对话中的态度变化；细节题定位到具体台词，主旨题看结尾的和解。",
+          "formulas": [
+            "读剧本：先分说话人，再抓态度变化（不理解 → 理解）",
+            "主旨题：看结尾，父子和解 = 理解与传承"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：左右对照——左边父亲和儿子背对背站着，中间隔着一道墙，标‘不理解’；右边父子并肩走在一起，标‘理解’；中间箭头写‘共同经历 → 发现相似 → 互相理解’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇课文像一部短剧，父子俩一开始‘顶牛’，最后‘和好’，读的时候要跟着人物的态度走。第一步，分清谁在说话：剧本每句台词前都有人名，先看人名再读话；第二步，抓态度变化：儿子一开始觉得父亲‘老古董’，后来发现‘我和爸爸真像’，态度从不理解到理解；第三步，主旨题看结尾：结尾父子和解，说明主题是理解与传承。严格地说：读剧本 = 分说话人 + 跟态度变化 + 看结尾；细节题定位台词，主旨题看结尾。一句话总结：跟着态度走，结尾见主题。",
+          "example": {
+            "stem": "What does the son learn in the end? A．His father is always right. B．He and his father have a lot in common. C．He should leave home as soon as possible. D．His father doesn't love him.",
+            "solution": "思路：课文结尾儿子发现自己和父亲有很多相似之处，从而理解了父亲。答案：B。易错步骤：选 A‘父亲永远是对的’——课文讲的是理解与相似，不是‘谁对谁错’。"
+          },
+          "pitfall": "最容易错的是把‘理解’读成‘服从’：儿子理解父亲不等于父亲什么都对，主旨是‘父子相似、互相理解’。另一个易错点是细节题：台词是谁说的要看人名，别把父亲的话安到儿子头上。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "The title ‘Like father, like son’ means（ ）",
+              "options": [
+                "A．父亲和儿子长得一样",
+                "B．有其父必有其子",
+                "C．儿子应该听父亲的话",
+                "D．父亲比儿子更聪明"
+              ],
+              "answer": "B",
+              "explanation": "谚语意思是‘有其父必有其子’，指父子在性格、行为上相似。"
+            },
+            {
+              "stem": "At the beginning of the play, the son feels（ ）",
+              "options": [
+                "A．he understands his father well",
+                "B．his father doesn't understand him",
+                "C．he is proud of his father",
+                "D．his father is his best friend"
+              ],
+              "answer": "B",
+              "explanation": "开头儿子觉得父亲不理解自己，这是父子冲突的起点。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u3-03",
+          "title": "语法：时态复习（tenses）",
+          "basic": "时态复习：初中已学的八种基本时态。① 一般现在时：do/does，常态、习惯、真理，如 The sun rises in the east. ② 一般过去时：did，过去的动作，如 I visited my grandma yesterday. ③ 一般将来时：will do / be going to do，如 I'll call you tomorrow. ④ 现在进行时：be doing，正在进行，如 She is reading now. ⑤ 过去进行时：was/were doing，过去某时正在进行，如 I was sleeping at 10 last night. ⑥ 现在完成时：have/has done，过去发生对现在有影响，如 I have finished my homework. ⑦ 过去完成时：had done，过去的过去，如 When I arrived, he had left. ⑧ 现在完成进行时：have/has been doing，持续到现在的动作，如 It has been raining for hours. 判断方法：先看时间状语（yesterday/now/since/for…），再看动作与现在的关系。",
+          "formulas": [
+            "一般现在时：do/does（常态、习惯、真理）",
+            "一般过去时：did（过去的动作）",
+            "一般将来时：will do / be going to do",
+            "现在进行时：be doing；过去进行时：was/were doing",
+            "现在完成时：have/has done；过去完成时：had done"
+          ],
+          "derived_formulas": [
+            "现在完成时标志：since/for/already/yet/just/ever/never",
+            "过去完成时：主句过去时 + 从句 had done（过去的过去）",
+            "现在完成进行时：have/has been doing（持续 + 可能继续）"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：一条时间轴，左中右分别标过去、现在、将来；八种时态按位置排在轴上，每种配一个例句和时间状语（yesterday、now、since 2010、tomorrow）；下方小字注明‘先看时间状语，再看动作与现在的关系’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：时态就是给动作‘贴时间标签’。第一步，看时间状语：yesterday 是过去，now 是现在进行，tomorrow 是将来，since/for 是完成时；第二步，看动作和现在的关系：动作做完了但对现在有影响，用现在完成时（I have finished）；动作在过去的过去就完成了，用过去完成时（had left）；第三步，别被‘完成’两个字骗了：现在完成时强调‘到现在为止’，过去完成时强调‘到过去某时为止’。严格地说：时态 = 时间（过去/现在/将来）× 状态（一般/进行/完成），先定时间，再定状态。一句话总结：时间状语是路标，完成时看‘到什么时候为止’。",
+          "example": {
+            "stem": "By the time I got home, my mother _____ dinner. A．has cooked B．had cooked C．cooks D．is cooking",
+            "solution": "思路：主句 got 是过去时，‘到我回家时’妈妈已经做好饭了，是‘过去的过去’，用过去完成时 had cooked。答案：B。易错步骤：看到‘已经’就用现在完成时——主句是过去时，从句要退到过去完成时。"
+          },
+          "pitfall": "最容易错的是现在完成时和过去完成时混用：主句是现在时用 have done，主句是过去时用 had done。另一个易错点是 since/for：since + 过去时间点（since 2010），for + 一段时间（for three years），别写反。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "I _____ in this school since 2023.（ ）",
+              "options": [
+                "A．study",
+                "B．studied",
+                "C．have studied",
+                "D．will study"
+              ],
+              "answer": "C",
+              "explanation": "since 2023 表示从过去持续到现在，用现在完成时。"
+            },
+            {
+              "stem": "—What were you doing at 8 last night? —I _____ TV.（ ）",
+              "options": [
+                "A．watch",
+                "B．watched",
+                "C．am watching",
+                "D．was watching"
+              ],
+              "answer": "D",
+              "explanation": "过去某一时刻正在进行的动作，用过去进行时。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u3-04",
+          "title": "写作：家庭日出游计划",
+          "basic": "本单元写作任务：为家庭日（family day）写一份出游计划（Planning an itinerary for a family day out）。结构：① 开头：时间、地点、参加人（On Sunday, we'll…）；② 主体：按时间顺序写活动安排（First… Then… After that… Finally…），每项活动写清时间、地点、做什么；③ 结尾：期待与提醒（Don't forget to… / I'm sure we'll…）。语言要点：一般将来时（will/be going to）；时间连接词 first/then/after that/finally；祈使句作提醒。",
+          "formulas": [
+            "开头：时间 + 地点 + 参加人（On Sunday, we'll go to…）",
+            "主体：按时间顺序，First… Then… After that… Finally…",
+            "结尾：期待 + 提醒（Don't forget to…）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一家人出游的时间表——9:00 出发去公园，10:00 野餐，13:00 参观博物馆，16:00 回家；每格配小图（汽车、野餐篮、博物馆、夕阳），下方写提醒：Don't forget to bring water and hats.。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写出游计划就像给全家发一张‘行程单’，谁看了都知道几点去哪、干什么。第一步，开头写清时间、地点、参加人，一句话就够；第二步，主体按时间顺序写，每项活动写清‘几点、在哪、干什么’，用 First、Then、After that、Finally 串起来；第三步，结尾写一句期待加一句提醒，比如别忘了带水。严格地说：计划 = 时间 + 地点 + 活动 + 提醒，按时间顺序排，缺了时间就不是计划。一句话总结：时间地点先说清，活动按顺序排，结尾提醒别忘带。",
+          "example": {
+            "stem": "下面哪句最适合放在出游计划的主体部分？A．On Sunday, we'll go to the park. B．First, we'll have a picnic at 10:00. C．Don't forget to bring water. D．I'm sure we'll have a good time.",
+            "solution": "思路：主体部分按时间顺序写具体活动。B 有时间连接词 First 和具体时间、活动，正确；A 是开头（总起），C、D 是结尾。答案：B。易错步骤：把总起句当成主体——主体要写具体的分项活动，不是重复开头。"
+          },
+          "pitfall": "最容易错的是计划里没有时间：只写‘去公园、野餐、参观’，不写几点，就是清单不是计划。另一个易错点是时态：计划写将来的事，用 will/be going to，别用一般现在时。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写出游计划时，连接活动顺序的词是（ ）",
+              "options": [
+                "A．First, then, after that, finally",
+                "B．However, but, although",
+                "C．Because, so, therefore",
+                "D．In my opinion, I think"
+              ],
+              "answer": "A",
+              "explanation": "First/then/after that/finally 表示时间顺序。"
+            },
+            {
+              "stem": "下列哪句适合写进出游计划的结尾？（ ）",
+              "options": [
+                "A．We'll meet at 8:00 at the school gate.",
+                "B．Don't forget to bring your camera.",
+                "C．First, we'll visit the museum.",
+                "D．We went to the park last Sunday."
+              ],
+              "answer": "B",
+              "explanation": "结尾写提醒，Don't forget to… 是提醒句。A 是开头，C 是主体，D 是过去时，与计划不符。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用所给动词的适当时态填空（2题）",
+        "阅读理解：Like father, like son 细节与推理（2题）",
+        "写作：写一份家庭日出游计划（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "When I arrived home, my father _____ newspapers in the living room.（ ）",
+            "options": [
+              "A．reads",
+              "B．read",
+              "C．was reading",
+              "D．has read"
+            ],
+            "answer": "C",
+            "explanation": "‘到家时’父亲正在看报，过去某一时刻正在进行，用过去进行时。"
+          },
+          {
+            "stem": "—Have you ever been to Beijing? —Yes, I _____ there twice.（ ）",
+            "options": [
+              "A．went",
+              "B．have been",
+              "C．go",
+              "D．am going"
+            ],
+            "answer": "B",
+            "explanation": "ever…twice 与现在完成时连用，表示到现在为止的经历。"
+          },
+          {
+            "stem": "She _____ her homework before her mother came back.（ ）",
+            "options": [
+              "A．finishes",
+              "B．has finished",
+              "C．had finished",
+              "D．is finishing"
+            ],
+            "answer": "C",
+            "explanation": "‘妈妈回来之前’她已经做完了，是过去的过去，用过去完成时。"
+          },
+          {
+            "stem": "The sun _____ in the east every morning.（ ）",
+            "options": [
+              "A．rises",
+              "B．rose",
+              "C．has risen",
+              "D．will rise"
+            ],
+            "answer": "A",
+            "explanation": "every morning 表示经常性动作、客观真理，用一般现在时。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：父子之间的一次谈话（10 空，考查本单元词汇与时态）",
+          "阅读理解：关于代沟的短文（4 小题，主旨+细节+推理）",
+          "语法填空：用所给动词的适当时态填空（5 空）",
+          "书面表达：写一份家庭日出游计划（80 词左右，含时间、地点、活动）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b1-u4",
+      "section_name": "Unit 4 Friends forever",
+      "points": [
+        {
+          "point_id": "english-b1-u4-01",
+          "title": "核心词汇：友谊类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① friend /frend/ n. 朋友。例句：A real friend is someone who walks in when the rest of the world walks out. 派生：friendship n. 友谊；friendly adj. 友好的。② trust /trʌst/ v./n. 信任；相信。例句：Trust is the most important thing in friendship. 派生：trustworthy adj. 值得信赖的；distrust v. 不信任。③ share /ʃeə(r)/ v. 分享；共用。例句：Friends share happiness and sadness. 派生：sharing n. 分享。④ support /səˈpɔːt/ v./n. 支持。例句：A real friend is someone whose support we can count on. 派生：supportive adj. 支持的。⑤ honest /ˈɒnɪst/ adj. 诚实的。例句：An honest friend tells you the truth. 派生：honesty n. 诚实；dishonest adj. 不诚实的。⑥ loyal /ˈlɔɪəl/ adj. 忠诚的。例句：A loyal friend stands by you in hard times. 派生：loyalty n. 忠诚。⑦ count on 依靠；指望。例句：You can count on me. 派生：无，固定短语，= rely on。⑧ in common 共同（的）。例句：We have a lot in common. 派生：无，固定短语。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：友谊场景拼图——两个朋友勾肩搭背（friend/friendship）、握手（trust）、分吃一块蛋糕（share）、一个人扶起摔倒的朋友（support）、说真话的对话（honest）、风雨中并肩（loyal）、依靠的肩膀（count on）、相同的爱好拼图（in common）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都是‘好朋友长什么样’，记的时候按‘品质’分组。第一步，记品质词：honest（诚实）、loyal（忠诚）、trustworthy（值得信赖）都是形容好朋友的；第二步，记动词搭配：count on sb.（依靠某人）、share sth. with sb.（和某人分享）、support sb.（支持某人）；第三步，记派生：honest—honesty，loyal—loyalty，friend—friendship，都是‘形容词/名词 → 名词’。严格地说：每个词过四关——读音、意思、例句、派生，品质词成组记，动词重点记搭配。一句话总结：品质词成组记，动词记搭配。",
+          "example": {
+            "stem": "A real friend is someone _____ support we can count on. A．who B．whose C．which D．whom",
+            "solution": "思路：这是课文原句。support 前面要填表示所属关系的词，whose = of whom，修饰 support。答案：B。易错步骤：看到人就填 who——who 在从句中作主语或宾语，这里需要的是定语（……的支持），只能用 whose。"
+          },
+          "pitfall": "最容易错的是 whose 和 who 混用：whose 表示‘……的’，作定语；who 作主语或宾语。看到‘名词 + support’这种结构，先问‘缺的是所属关系还是主语/宾语’。另一个易错点是 count on：count on sb. 是‘依靠某人’，别写成 count in。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "We should be _____ to our friends and never tell lies.（ ）",
+              "options": [
+                "A．honest",
+                "B．loyal",
+                "C．friendly",
+                "D．all of the above"
+              ],
+              "answer": "D",
+              "explanation": "对朋友要诚实、忠诚、友好，三项都对。注意：这类题要看清题干，‘从不说谎’对应 honest，但 A、B、C 都是好朋友的品质，D 最全面。"
+            },
+            {
+              "stem": "You can always _____ me when you are in trouble.（ ）",
+              "options": [
+                "A．count on",
+                "B．count in",
+                "C．count out",
+                "D．count up"
+              ],
+              "answer": "A",
+              "explanation": "count on sb. 是‘依靠某人’；count in 是‘把……算在内’。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u4-02",
+          "title": "阅读：Click for a friend?（网络交友）",
+          "basic": "课文讨论网络交友：网上交友方便，能找到志同道合的人（find people who share our interests），但也有风险——网上的人可能不是真实的自己，友谊需要面对面的相处和时间的考验。主旨：网络可以帮你认识朋友，但真正的友谊需要真实交往，不能只靠点击。阅读方法：议论性文章先找观点句（首段末句或末段），再找支持观点的论据（例子、对比）；细节题注意‘作者赞成还是反对’的态度词。",
+          "formulas": [
+            "议论文：观点句（首/尾段）+ 论据（例子、对比）",
+            "态度题：看观点句和感情色彩词（should/need to/be careful）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：左右对照——左边一个学生对着电脑屏幕微笑，屏幕上有很多人像，标‘网上认识很多人’；右边两个朋友在现实中一起打球、聊天，标‘真正的友谊需要面对面’；中间一个问号：Click for a friend?",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一场辩论，正方说‘网上交友方便’，反方说‘网上的人未必真实’，作者最后站中间：可以网上认识，但友谊要靠真实相处。第一步，找观点句：首段末句或末段常有作者的态度；第二步，找论据：作者举了什么例子？网上能找到‘share our interests’的人，但也可能遇到假身份；第三步，态度题：看到 should、need to、be careful 这类词，就是作者在提建议。严格地说：议论文 = 观点 + 论据，观点在首尾，论据是例子和对比。一句话总结：先找观点句，再看例子，态度词是信号。",
+          "example": {
+            "stem": "What is the author's opinion on making friends online? A．We should never make friends online. B．Online friends are always true friends. C．The Internet helps us meet people, but real friendship needs real communication. D．Making friends online is better than meeting people in real life.",
+            "solution": "思路：作者承认网络能帮你找到志趣相投的人，但强调真正的友谊需要真实交往。答案：C。易错步骤：选 A‘永远不要网上交友’——作者没有全盘否定，只提醒要小心；选 B 也错，作者说网上的人可能不真实。"
+          },
+          "pitfall": "最容易错的是把‘部分肯定’读成‘完全肯定或完全否定’：议论文的观点常常是‘一方面……另一方面……’，做题要看作者的完整态度。另一个易错点是细节题：定位到例子时别把例子里的说法当成作者的观点。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "According to the passage, the Internet enables us to（ ）",
+              "options": [
+                "A．find people who share our interests",
+                "B．know everyone on the Internet well",
+                "C．make true friends easily",
+                "D．avoid meeting people in real life"
+              ],
+              "answer": "A",
+              "explanation": "课文原句：The digital age enables us to find people who share our interests。"
+            },
+            {
+              "stem": "The underlined word ‘click’ in the title most probably means（ ）",
+              "options": [
+                "A．敲门",
+                "B．点击鼠标",
+                "C．拍照",
+                "D．打电话"
+              ],
+              "answer": "B",
+              "explanation": "标题 Click for a friend? 是‘点一下鼠标就能交到朋友吗’，click 指点击。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u4-03",
+          "title": "语法：定语从句（1）",
+          "basic": "定语从句（1）：关系代词 who/whom/whose/that/which。定语从句是修饰名词或代词的从句，被修饰的词叫先行词，引导词叫关系词。① 先行词是人，在从句中作主语：who/that，如 I have a friend who/that likes music. ② 先行词是人，作宾语：whom/who/that（可省略），如 The man (whom/who/that) I met is my teacher. ③ 先行词是人或物，作定语：whose，如 A friend is someone whose support we can count on. ④ 先行词是物，作主语或宾语：which/that，如 This is the book which/that I bought. / The book which/that is on the desk is mine. ⑤ 只用 that 的情况：先行词是不定代词（all/everything/nothing 等）、被序数词或最高级修饰、先行词既有人又有物。",
+          "formulas": [
+            "先行词是人 + 作主语：who/that",
+            "先行词是人 + 作宾语：whom/who/that（可省）",
+            "作定语（……的）：whose（人或物）",
+            "先行词是物：which/that"
+          ],
+          "derived_formulas": [
+            "只用 that：先行词是 all/everything/nothing 等不定代词；被序数词/最高级修饰；先行词既有人又有物",
+            "关系代词作宾语时可省略；作主语、作定语时不可省略",
+            "that 不引导非限制性定语从句（有逗号的从句不用 that）"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：表格四行——先行词（人/物）× 从句成分（主语/宾语/定语），每个格子填关系词（who/whom/whose/which/that），并标‘可省略’或‘不可省略’；下方另列‘只用 that 的三种情况’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：定语从句像给名词贴‘标签’，关系词就是标签上的‘挂钩’。第一步，看先行词：是人还是物？第二步，看关系词在从句里干什么：缺主语用 who/which/that，缺宾语用 whom/who/which/that（可省），缺‘……的’用 whose；第三步，记住两条铁律：关系词作宾语可以省，作主语、作定语不能省；有逗号的非限制性从句不能用 that。严格地说：选关系词 = 先行词（人/物）+ 从句成分（主/宾/定），两步定一个词。一句话总结：先看先行词，再看缺什么成分，宾语可省、主语定语不可省。",
+          "example": {
+            "stem": "This is the man _____ helped me yesterday. A．whom B．whose C．who D．which",
+            "solution": "思路：先行词 man 是人；从句 helped me 缺主语，要填作主语的关系词，用 who（that 也行，但选项里没有 that）。答案：C。易错步骤：看到 man 就填 whom——whom 只能作宾语，这里缺的是主语。"
+          },
+          "pitfall": "最容易错的有三处：①缺主语填了 whom/which——先看从句缺什么成分；②关系词作主语时省略了——主语不可省；③非限制性从句用了 that——有逗号就不能用 that。做题三步：先行词是人是物？从句缺什么？有限制还是非限制？",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "I have a friend _____ likes playing football.（ ）",
+              "options": [
+                "A．who",
+                "B．whom",
+                "C．whose",
+                "D．which"
+              ],
+              "answer": "A",
+              "explanation": "先行词 friend 是人，从句缺主语，用 who。"
+            },
+            {
+              "stem": "The book _____ I bought yesterday is very interesting.（ ）",
+              "options": [
+                "A．who",
+                "B．whom",
+                "C．which",
+                "D．whose"
+              ],
+              "answer": "C",
+              "explanation": "先行词 book 是物，从句 bought 缺宾语，用 which（that 也行，关系代词作宾语可省略）。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u4-04",
+          "title": "写作：友谊主题诗歌",
+          "basic": "本单元写作任务：写一首关于友谊的诗（Writing a poem on friendship）。诗歌不要求押韵工整，但要：① 有真情实感（写具体的事，不空喊口号）；② 用比喻、排比等修辞（Friendship is… / A friend is…）；③ 结构：开头点题（什么是朋友）→ 中间举例（朋友做过什么）→ 结尾升华（友谊的意义）。常用句型：A friend is someone who… / Friendship is like… / When I…, my friend…",
+          "formulas": [
+            "开头：A friend is someone who…（点题）",
+            "中间：举具体事例（When I…, my friend…）",
+            "结尾：Friendship is…（升华意义）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一首短诗的手写稿，配插图——雨伞下的两个朋友（比喻：友谊像雨中的伞）、灯塔（比喻：朋友像灯塔）；诗句用不同颜色标出比喻句和排比句。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写友谊诗不是写口号，是把一件小事写出大意思。第一步，开头用一句比喻点题：A friend is someone who…；第二步，中间写一件具体的事：那次我难过的时候，朋友做了什么；第三步，结尾升华：Friendship is like…，用比喻收尾。严格地说：好诗 = 真事 + 比喻 + 结构，三样齐了才动人。一句话总结：开头比喻点题，中间真事举例，结尾比喻升华。",
+          "example": {
+            "stem": "下面哪句最适合作为友谊诗的开头？A．Friendship is very important. B．A friend is someone who walks in when the rest of the world walks out. C．I have many friends. D．My friend is tall and thin.",
+            "solution": "思路：诗的开头要用形象的比喻点题。B 是课文里的名句，用比喻写朋友，正确；A 是空喊口号，C、D 是平铺直叙，不像诗。答案：B。易错步骤：把说明文的开头用到诗里——诗要形象、要比喻。"
+          },
+          "pitfall": "最容易错的是写诗像写说明文：只罗列‘朋友很好’，没有比喻、没有具体事例。记住：诗里要有画面（比喻）和真事（例子），缺了这两样就是口号。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写友谊诗时，最适合用的修辞是（ ）",
+              "options": [
+                "A．比喻和排比",
+                "B．夸张和反问",
+                "C．对比和引用",
+                "D．设问和借代"
+              ],
+              "answer": "A",
+              "explanation": "友谊诗常用比喻（Friendship is like…）和排比（A friend is someone who…）。"
+            },
+            {
+              "stem": "下列哪句最适合放在友谊诗的结尾？（ ）",
+              "options": [
+                "A．My friend likes football.",
+                "B．Friendship is like a light in the dark.",
+                "C．I met my friend in 2023.",
+                "D．We go to school together every day."
+              ],
+              "answer": "B",
+              "explanation": "结尾用比喻升华主题。A、C、D 都是平铺直叙的事实。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用适当的关系词填空（2题）",
+        "阅读理解：Click for a friend? 细节与态度（2题）",
+        "写作：写一首四行友谊小诗（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "This is the girl _____ mother is a teacher.（ ）",
+            "options": [
+              "A．who",
+              "B．whom",
+              "C．whose",
+              "D．which"
+            ],
+            "answer": "C",
+            "explanation": "mother 前面缺表示所属关系的词，whose mother = 她的妈妈，作定语。"
+          },
+          {
+            "stem": "The person to _____ you talked yesterday is my best friend.（ ）",
+            "options": [
+              "A．who",
+              "B．whom",
+              "C．whose",
+              "D．which"
+            ],
+            "answer": "B",
+            "explanation": "介词 to 后面只能跟 whom（人），不能跟 who/that/which。"
+          },
+          {
+            "stem": "A true friend is someone to _____ you can turn for help.（ ）",
+            "options": [
+              "A．who",
+              "B．whom",
+              "C．whose",
+              "D．which"
+            ],
+            "answer": "B",
+            "explanation": "介词 to 后面只能跟 whom（人）；turn to sb. 是‘向某人求助’。"
+          },
+          {
+            "stem": "I like the music _____ is played by the band.（ ）",
+            "options": [
+              "A．who",
+              "B．whom",
+              "C．which",
+              "D．whose"
+            ],
+            "answer": "C",
+            "explanation": "先行词 music 是物，从句缺主语，用 which（that 也可）。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：真正的朋友（10 空，考查本单元词汇与定语从句）",
+          "阅读理解：网络交友的利与弊（4 小题，主旨+细节+态度）",
+          "语法填空：用适当的关系词填空（5 空）",
+          "书面表达：写一首友谊小诗（6–8 行，用上比喻）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b1-u5",
+      "section_name": "Unit 5 Into the wild",
+      "points": [
+        {
+          "point_id": "english-b1-u5-01",
+          "title": "核心词汇：野生动物、自然类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① wildlife /ˈwaɪldlaɪf/ n. 野生动植物。例句：We should protect wildlife. 派生：wild adj. 野生的；life n. 生命。② species /ˈspiːʃiːz/ n. 物种（单复数同形）。例句：Many species are in danger. 派生：无派生，注意 species 单复数同形，a species / two species。③ endangered /ɪnˈdeɪndʒəd/ adj. 濒危的。例句：The panda is an endangered animal. 派生：endanger v. 危及；danger n. 危险；dangerous adj. 危险的。④ habitat /ˈhæbɪtæt/ n. 栖息地。例句：Pollution destroys animals' habitats. 派生：无派生，常见搭配 natural habitat 自然栖息地。⑤ migrate /maɪˈɡreɪt/ v. 迁徙；迁移。例句：Monarch butterflies migrate thousands of kilometres every year. 派生：migration n. 迁徙。⑥ journey /ˈdʒɜːni/ n. 旅程；旅行。例句：The monarch's journey is amazing. 派生：无派生，注意 journey 指陆上长途旅行，travel 是泛指，trip 是短途往返。⑦ survive /səˈvaɪv/ v. 幸存；生存。例句：Few baby turtles survive to become adults. 派生：survival n. 生存；survivor n. 幸存者。⑧ protect /prəˈtekt/ v. 保护。例句：We must protect endangered animals. 派生：protection n. 保护；protective adj. 保护的。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：自然场景拼图——森林里的野生动物（wildlife）、不同物种的图鉴（species）、熊猫（endangered）、森林栖息地（habitat）、迁徙的帝王蝶群（migrate）、蝶群飞越山川的路线图（journey）、破壳的小海龟（survive）、护林员（protect）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘野生动物怎么活下来’转，记的时候按‘动物—处境—行动’串起来。第一步，记动物词：wildlife（野生动植物）、species（物种，注意单复数同形）；第二步，记处境词：endangered（濒危的）、habitat（栖息地）；第三步，记行动词：migrate（迁徙）、survive（生存）、protect（保护），派生顺着走：survive—survival—survivor，endanger—danger—dangerous。严格地说：每个词过四关——读音、意思、例句、派生，词义相近的要放在一起辨析（journey/travel/trip）。一句话总结：动物、处境、行动三组记，派生顺词根走。",
+          "example": {
+            "stem": "Many _____ are in danger because their habitats are destroyed. A．species B．journeys C．protections D．migrations",
+            "solution": "思路：‘很多物种濒危，因为栖息地被破坏’，填 species。注意 species 单复数同形，这里作复数。答案：A。易错步骤：看到 species 以 s 结尾以为一定是复数——species 单数也是这个拼写，要看语境。"
+          },
+          "pitfall": "最容易错的是 species 的单复数：a species（一个物种）、two species（两个物种），拼写不变。另一个易错点是 journey/travel/trip：journey 是陆上长途旅行，trip 是短途往返，travel 是泛指的旅行（不可数）。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Monarch butterflies _____ thousands of kilometres every year.（ ）",
+              "options": [
+                "A．migrate",
+                "B．protect",
+                "C．survive",
+                "D．endanger"
+              ],
+              "answer": "A",
+              "explanation": "帝王蝶每年迁徙数千公里，用 migrate。"
+            },
+            {
+              "stem": "We should do something to _____ the endangered animals.（ ）",
+              "options": [
+                "A．endanger",
+                "B．protect",
+                "C．migrate",
+                "D．destroy"
+              ],
+              "answer": "B",
+              "explanation": "‘保护濒危动物’用 protect；endanger 是‘危及’，意思相反。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u5-02",
+          "title": "阅读：The monarch's journey（帝王蝶迁徙）",
+          "basic": "课文讲帝王蝶（monarch butterfly）的迁徙：每年秋天，帝王蝶从北美飞往墨西哥过冬，行程数千公里，历时数月；它们靠太阳和地磁导航；令人惊奇的是，完成迁徙的并不是出发的那一代，而是它们的后代——几代蝴蝶接力完成旅程。主旨：帝王蝶的迁徙是大自然的奇迹，值得敬畏与保护。阅读方法：说明文先找‘是什么—为什么—怎么样’（现象、原因、过程）；数字题定位到具体数字（距离、时间、代数）。",
+          "formulas": [
+            "说明文：现象（迁徙）→ 原因（过冬）→ 过程（导航、接力）",
+            "数字题：定位到具体数字，别凭印象"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：北美地图上的迁徙路线——从加拿大/美国出发，箭头一路向南到墨西哥，沿途标出‘数千公里’‘数月’‘靠太阳和地磁导航’‘几代接力’四个要点；下方画帝王蝶群。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：帝王蝶的迁徙像一场‘接力长跑’——出发的蝴蝶跑不到终点，它的孩子、孙子接着跑，最后到达墨西哥。第一步，抓现象：谁迁徙？从哪到哪？多远？多久？第二步，抓原因：为什么迁徙？为了过冬；第三步，抓最神奇的点：完成旅程的不是同一代，而是几代接力——这是文章的‘惊奇点’，常考。严格地说：说明文 = 现象 + 原因 + 过程，数字题定位数字，主旨题看作者的态度（敬畏、呼吁保护）。一句话总结：先找现象原因过程，数字题定位数字，惊奇点常考。",
+          "example": {
+            "stem": "What is the most amazing thing about the monarch's journey? A．The butterflies fly very fast. B．The journey is completed by several generations, not one. C．The butterflies fly only in the daytime. D．The butterflies never stop during the journey.",
+            "solution": "思路：课文最神奇的点是几代蝴蝶接力完成迁徙，而不是同一代飞完全程。答案：B。易错步骤：选 A‘飞得很快’——课文强调的是距离远、时间长、几代接力，不是速度。"
+          },
+          "pitfall": "最容易错的是把‘几代接力’读成‘一代飞完全程’：帝王蝶寿命短，一代飞不完，全程是几代接力的。另一个易错点是数字题：距离、时间都要回原文定位，别凭印象写。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Why do monarch butterflies migrate to Mexico?（ ）",
+              "options": [
+                "A．To find food.",
+                "B．To spend the winter there.",
+                "C．To lay eggs.",
+                "D．To escape from hunters."
+              ],
+              "answer": "B",
+              "explanation": "帝王蝶秋天南飞到墨西哥过冬。"
+            },
+            {
+              "stem": "How do monarch butterflies find their way?（ ）",
+              "options": [
+                "A．By following other animals.",
+                "B．By the sun and the earth's magnetic field.",
+                "C．By following rivers.",
+                "D．By their sense of smell."
+              ],
+              "answer": "B",
+              "explanation": "课文说它们靠太阳和地磁导航。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u5-03",
+          "title": "语法：定语从句（2）",
+          "basic": "定语从句（2）：关系副词 when/where/why 与介词 + 关系代词。① 先行词是时间，在从句中作时间状语：when，如 I still remember the day when (= on which) we met. ② 先行词是地点，作地点状语：where，如 This is the place where (= in/at which) I was born. ③ 先行词是原因，作原因状语：why，如 That's the reason why (= for which) he was late. ④ 介词 + 关系代词：介词 + which（物）/ whom（人），如 The house in which I live = The house where I live. / The man with whom I talked = The man who I talked with. 判断方法：先看先行词是时间/地点/原因还是人/物，再看从句缺什么成分——缺状语用关系副词，缺主语/宾语用关系代词。",
+          "formulas": [
+            "先行词是时间 + 作时间状语：when（= 介词 + which）",
+            "先行词是地点 + 作地点状语：where（= 介词 + which）",
+            "先行词是原因 + 作原因状语：why（= for which）",
+            "介词 + which（物）/ whom（人）"
+          ],
+          "derived_formulas": [
+            "关系副词 = 介词 + which：when = on/in/at which；where = in/at/on which；why = for which",
+            "先行词是 the way 时，关系词用 that/in which 或省略",
+            "关系副词在从句中作状语，不可省略；关系代词作宾语可省略"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：三行对照表——先行词（时间/地点/原因）→ 关系副词（when/where/why）→ 等于介词 + which（on which/in which/for which）；下方另画介词 + 关系代词的例子：the house in which I live = the house where I live。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：关系副词就是‘介词 + which 的缩写’。第一步，看先行词：时间用 when，地点用 where，原因用 why；第二步，记住等式：when = on/in/at which，where = in/at which，why = for which，展开来意思一样；第三步，介词 + 关系代词：介词后面只能跟 which（物）或 whom（人），不能跟 that。严格地说：选关系副词 = 先行词（时间/地点/原因）+ 从句缺状语；选介词 + 关系代词 = 介词后面跟 which/whom。一句话总结：时间 when、地点 where、原因 why，介词后面跟 which/whom。",
+          "example": {
+            "stem": "This is the place _____ I was born. A．when B．where C．why D．which",
+            "solution": "思路：先行词 place 是地点，从句 I was born 缺地点状语（be born in/at 某地），用 where。答案：B。易错步骤：看到 place 就填 which——which 在从句中作主语或宾语，这里缺的是状语，要用 where。"
+          },
+          "pitfall": "最容易错的是先行词是地点/时间就填 which：要先看从句缺什么成分——缺主语/宾语用 which，缺状语用 where/when。另一个易错点是介词 + that：介词后面不能跟 that，只能跟 which/whom。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "I still remember the day _____ we first met.（ ）",
+              "options": [
+                "A．when",
+                "B．where",
+                "C．why",
+                "D．which"
+              ],
+              "answer": "A",
+              "explanation": "先行词 day 是时间，从句缺时间状语，用 when。"
+            },
+            {
+              "stem": "That's the reason _____ he didn't come.（ ）",
+              "options": [
+                "A．when",
+                "B．where",
+                "C．why",
+                "D．which"
+              ],
+              "answer": "C",
+              "explanation": "先行词 reason 是原因，从句缺原因状语，用 why。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u5-04",
+          "title": "写作：濒危动物保护海报",
+          "basic": "本单元写作任务：为一种濒危动物制作保护海报（Making a poster about an endangered animal）。海报结构：① 大标题：动物名 + 呼吁语（Save the…! / Protect the…!）；② 简介：这种动物生活在哪、长什么样、为什么濒危（原因：栖息地破坏、偷猎、污染）；③ 呼吁：我们能做什么（Don't… / We should… / Let's…）。语言要点：祈使句作呼吁；一般现在时介绍现状；用数字增强说服力（如只剩多少只）。",
+          "formulas": [
+            "大标题：动物名 + 呼吁语（Save the…!）",
+            "简介：生活在哪 + 长什么样 + 为什么濒危",
+            "呼吁：Don't… / We should… / Let's…"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一张保护熊猫的海报样例——上方大标题 Save the Pandas!，中间熊猫图片，下方三栏：Where they live（竹林）、Why they are in danger（栖息地减少）、What we can do（保护栖息地、不买熊猫制品），底部写 Let's act now!。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：海报不是文章，是‘一眼就能看懂的呼吁’，要短、要醒目、要有行动。第一步，大标题要喊出来：Save the…!，让人一眼知道保护谁；第二步，简介写三句话：住哪、长啥样、为什么濒危，每句都要有事实（比如栖息地被破坏）；第三步，呼吁写行动：Don't buy… / We should… / Let's…，告诉读者具体能做什么。严格地说：海报 = 标题 + 事实 + 行动，缺了行动就只是介绍，不是呼吁。一句话总结：标题喊出来，事实讲清楚，行动说明白。",
+          "example": {
+            "stem": "下面哪句最适合放在保护海报的呼吁部分？A．Pandas live in bamboo forests. B．Pandas eat bamboo. C．Let's protect pandas by saving their habitats. D．Pandas are black and white.",
+            "solution": "思路：呼吁部分要写行动。C 用 Let's 提出具体行动，正确；A、B、D 都是介绍事实，应放简介部分。答案：C。易错步骤：把简介句放到呼吁部分——呼吁要写‘我们能做什么’，不是‘动物长什么样’。"
+          },
+          "pitfall": "最容易错的是海报写成说明文：只介绍动物，不呼吁行动。记住：海报的三段任务是标题（喊）、简介（讲事实）、呼吁（说行动），行动部分必须有祈使句或 Let's…。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "保护海报的大标题最适合用（ ）",
+              "options": [
+                "A．陈述句",
+                "B．疑问句",
+                "C．祈使句",
+                "D．感叹句"
+              ],
+              "answer": "C",
+              "explanation": "大标题用祈使句作呼吁，如 Save the Pandas!。"
+            },
+            {
+              "stem": "下列哪项不适合写进保护海报的简介部分？（ ）",
+              "options": [
+                "A．动物生活在哪里",
+                "B．动物为什么濒危",
+                "C．我们应该做什么",
+                "D．动物长什么样"
+              ],
+              "answer": "C",
+              "explanation": "‘我们应该做什么’属于呼吁部分，不是简介。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用适当的关系副词填空（2题）",
+        "阅读理解：The monarch's journey 细节与推理（2题）",
+        "写作：为一种濒危动物写保护海报文案（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "This is the house _____ I lived ten years ago.（ ）",
+            "options": [
+              "A．when",
+              "B．where",
+              "C．why",
+              "D．which"
+            ],
+            "answer": "B",
+            "explanation": "先行词 house 是地点，从句缺地点状语，用 where。"
+          },
+          {
+            "stem": "The day _____ we visited the zoo was sunny.（ ）",
+            "options": [
+              "A．when",
+              "B．where",
+              "C．why",
+              "D．which"
+            ],
+            "answer": "A",
+            "explanation": "先行词 day 是时间，从句缺时间状语，用 when。"
+          },
+          {
+            "stem": "Do you know the reason _____ he was late?（ ）",
+            "options": [
+              "A．when",
+              "B．where",
+              "C．why",
+              "D．which"
+            ],
+            "answer": "C",
+            "explanation": "先行词 reason 是原因，用 why。"
+          },
+          {
+            "stem": "The room in _____ we had the meeting is very large.（ ）",
+            "options": [
+              "A．that",
+              "B．where",
+              "C．which",
+              "D．when"
+            ],
+            "answer": "C",
+            "explanation": "介词 in 后面只能跟 which（物），不能跟 that/where/when。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：帝王蝶的迁徙（10 空，考查本单元词汇与定语从句）",
+          "阅读理解：保护野生动物的短文（4 小题，主旨+细节+推理）",
+          "语法填空：用适当的关系词填空（5 空，关系代词+关系副词）",
+          "书面表达：为大熊猫写保护海报文案（80 词左右）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b1-u6",
+      "section_name": "Unit 6 At one with nature",
+      "points": [
+        {
+          "point_id": "english-b1-u6-01",
+          "title": "核心词汇：自然地理类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① terrace /ˈterəs/ n. 梯田；阳台。例句：The Longji Rice Terraces are beautiful. 派生：terraced adj. 梯田的。② landscape /ˈlændskeɪp/ n. 风景；地貌。例句：The landscape here is amazing. 派生：无派生，常见搭配 natural landscape 自然风光。③ scenery /ˈsiːnəri/ n. 风景；景色（不可数）。例句：We enjoyed the beautiful scenery. 派生：scenic adj. 风景优美的。注意：scenery 不可数，不能说 a scenery / sceneries。④ reflect /rɪˈflekt/ v. 反映；反射。例句：The water reflects the sky. 派生：reflection n. 反映；倒影。⑤ harvest /ˈhɑːvɪst/ n./v. 收获；收割。例句：Farmers are busy with the harvest. 派生：无派生，常见搭配 harvest time 收获季节。⑥ admire /ədˈmaɪə(r)/ v. 欣赏；钦佩。例句：We admire the wisdom of farmers. 派生：admiration n. 钦佩；admirable adj. 值得钦佩的。⑦ precious /ˈpreʃəs/ adj. 珍贵的。例句：Water is precious. 派生：无派生，常见搭配 precious time 宝贵的时间。⑧ in harmony with 与……和谐相处。例句：We should live in harmony with nature. 派生：无，固定短语；harmony n. 和谐；harmonious adj. 和谐的。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：龙脊梯田全景拼图——层层梯田（terrace）、远山风景（landscape/scenery）、水中倒影（reflect）、金黄稻穗收获（harvest）、游客驻足欣赏（admire）、清澈的山泉（precious）、人与自然和谐共处（in harmony with）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘梯田风光’转，记的时候按‘看—想—悟’串起来。第一步，记风景词：terrace（梯田）、landscape（风景）、scenery（景色，不可数）；第二步，记感受词：admire（欣赏）、precious（珍贵的）、in harmony with（与……和谐）；第三步，记动作词：reflect（反映/反射）、harvest（收获）。严格地说：每个词过四关——读音、意思、例句、派生，不可数名词（scenery）要单独记。严格地说：scenery 没有复数，a scenery 是错的。一句话总结：风景词、感受词、动作词三组记，不可数名词单独记。",
+          "example": {
+            "stem": "The water in the terraces _____ the sky like a mirror. A．reflects B．admires C．harvests D．protects",
+            "solution": "思路：‘梯田里的水像镜子一样映出天空’，用 reflect（反射/反映）。答案：A。易错步骤：把 reflect 和 admire 弄混——reflect 是‘映出’，admire 是‘欣赏’，主语是水，只能是 reflect。"
+          },
+          "pitfall": "最容易错的是 scenery 的数：scenery 是不可数名词，不能说 a scenery 或 sceneries，要说 beautiful scenery。另一个易错点是 reflect 的两个意思：‘反射’（水面映出天空）和‘反映’（这件事反映了……），要看主语。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "We should live _____ nature, not fight against it.（ ）",
+              "options": [
+                "A．in harmony with",
+                "B．in danger of",
+                "C．in search of",
+                "D．in need of"
+              ],
+              "answer": "A",
+              "explanation": "‘与自然和谐相处’用 in harmony with。"
+            },
+            {
+              "stem": "The Longji Rice _____ are famous all over the world.（ ）",
+              "options": [
+                "A．Terrace",
+                "B．Terraces",
+                "C．Landscape",
+                "D．Scenery"
+              ],
+              "answer": "B",
+              "explanation": "Longji Rice Terraces 是专有名词，复数形式。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u6-02",
+          "title": "阅读：Longji Rice Terraces（龙脊梯田）",
+          "basic": "课文介绍广西龙脊梯田：梯田层层叠叠，从山脚到山顶，像一条条曲线；不同季节景色不同——春天水满如镜，夏天绿油油，秋天金黄，冬天雪白；梯田是当地农民几百年智慧的结晶，体现了人与自然和谐相处。主旨：梯田之美在于自然与人工的结合，值得欣赏与保护。阅读方法：描写性文章抓‘感官词’（颜色、形状）和‘时间变化’（四季）；细节题定位到季节或景物词。",
+          "formulas": [
+            "描写文：感官词（颜色、形状）+ 时间变化（四季）",
+            "细节题：定位到季节或景物词"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：龙脊梯田四季拼图——春（水满如镜）、夏（绿油油）、秋（金黄稻浪）、冬（雪白），每格下标季节和景色词；下方写‘人与自然和谐相处’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：读这篇课文像看四季明信片，春夏秋冬各一张，颜色都不一样。第一步，抓感官词：春天的水像镜子，秋天的稻子金黄——颜色词就是答案的线索；第二步，抓时间变化：文章按四季写，细节题问‘秋天怎么样’就定位到秋天那段；第三步，主旨看结尾：梯田是农民智慧的结晶，人与自然和谐相处。严格地说：描写文 = 景物 + 感受，细节题定位景物词，主旨题看作者的感受。一句话总结：颜色词是线索，四季是结构，结尾见主题。",
+          "example": {
+            "stem": "What does the writer think of the Longji Rice Terraces? A．They are just farmland. B．They are beautiful and show the wisdom of farmers. C．They are too far away to visit. D．They are only beautiful in autumn.",
+            "solution": "思路：作者赞美梯田之美，并说它是农民智慧的结晶。答案：B。易错步骤：选 D‘只有秋天美’——课文写了四季都美，秋天只是其中之一。"
+          },
+          "pitfall": "最容易错的是以偏概全：文章写四季之美，别只抓住一个季节当主旨。另一个易错点是细节题：问哪个季节就定位哪个季节，别串到别的季节去。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "In spring, the terraces look like（ ）",
+              "options": [
+                "A．green seas",
+                "B．mirrors",
+                "C．golden waves",
+                "D．white snow"
+              ],
+              "answer": "B",
+              "explanation": "春天梯田灌满水，像镜子一样映出天空。"
+            },
+            {
+              "stem": "The terraces were built by（ ）",
+              "options": [
+                "A．nature alone",
+                "B．local farmers over centuries",
+                "C．tourists",
+                "D．the government in recent years"
+              ],
+              "answer": "B",
+              "explanation": "梯田是当地农民几百年智慧的结晶。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u6-03",
+          "title": "语法：定语从句（3）",
+          "basic": "定语从句（3）：非限制性定语从句与 as/which 指代整个句子。① 非限制性定语从句：用逗号与主句隔开，对先行词作补充说明，去掉后主句意思仍完整，如 My father, who is a teacher, likes reading. 注意：非限制性从句不能用 that，只能用 who/whom/whose/which。② which 指代整个句子：which 指代前面整个句子的内容，如 He passed the exam, which made his parents happy.（which = 他通过考试这件事）③ as 引导的定语从句：as 指代整个句子，可放在句首、句中、句末，如 As is known to all, the earth goes around the sun. / He is a good student, as we all know. 判断方法：先看有没有逗号——有逗号是非限制性，不能用 that；再看先行词是名词还是整个句子——是整个句子用 which/as。",
+          "formulas": [
+            "非限制性定语从句：逗号隔开，补充说明，不用 that",
+            "which 指代整个句子：He passed the exam, which made his parents happy.",
+            "as 指代整个句子：As is known to all, …"
+          ],
+          "derived_formulas": [
+            "非限制性从句的先行词可以是专有名词（My father, who…）",
+            "which 指代全句时，which 在从句中作主语；as 指代全句时，as 在从句中作主语/宾语/表语",
+            "as 引导的从句可放句首（As is known…），which 引导的只能放句末"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：左右对照——左边限制性从句（无逗号，去掉后意思不完整，例 The man who helped me is my teacher），右边非限制性从句（有逗号，去掉后意思完整，例 My father, who is a teacher, likes reading）；下方另画 which/as 指代全句的两个例句。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：限制性从句是‘点名’，非限制性从句是‘补充介绍’。第一步，看逗号：有逗号就是补充说明，去掉也不影响主句；没逗号就是点名，去掉就不知道说的是谁；第二步，记住铁律：有逗号的从句不能用 that；第三步，which/as 指代全句：which 只能放句末，as 可以放句首、句中、句末，As is known to all 是最常见的句首用法。严格地说：限制性 = 限定识别，不可去掉；非限制性 = 补充说明，可以去掉；which/as 指代的是前面整个句子。一句话总结：有逗号是补充，不能用 that；指代全句用 which/as。",
+          "example": {
+            "stem": "He passed the exam, _____ made his parents very happy. A．that B．who C．which D．whom",
+            "solution": "思路：逗号后是非限制性从句，不能用 that；which 指代‘他通过考试’整件事，在从句中作主语。答案：C。易错步骤：选 that——非限制性从句禁用 that；选 who——who 指人，这里指代的是整件事。"
+          },
+          "pitfall": "最容易错的是非限制性从句用 that：看到逗号就要想‘不能用 that’。另一个易错点是 which 和 as 的位置：which 指代全句只能放句末，as 可以放句首（As is known to all…）。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "My English teacher, _____ is from Beijing, is very kind.（ ）",
+              "options": [
+                "A．that",
+                "B．who",
+                "C．whom",
+                "D．which"
+              ],
+              "answer": "B",
+              "explanation": "非限制性从句（有逗号），不能用 that；先行词是人，作主语，用 who。"
+            },
+            {
+              "stem": "_____, the earth moves around the sun.（ ）",
+              "options": [
+                "A．Which is known to all",
+                "B．As is known to all",
+                "C．That is known to all",
+                "D．What is known to all"
+              ],
+              "answer": "B",
+              "explanation": "as 指代全句可放句首，As is known to all 是固定句型；which 指代全句只能放句末。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b1-u6-04",
+          "title": "写作：校园植物图鉴手册",
+          "basic": "本单元写作任务：为校园植物写一份图鉴手册（Making an illustrated handbook of campus plants）。结构：① 标题 + 图片：植物名（中英文）；② 简介：长什么样（叶子、花、果实）、长在哪、有什么特点；③ 补充：花期、用途或有趣的事。语言要点：一般现在时描述特征；用形容词写颜色、形状、大小（green leaves, white flowers）；用 There be 句型写位置（There is a… in front of…）。",
+          "formulas": [
+            "标题 + 图片：植物名（中英文）",
+            "简介：长相（叶子/花/果实）+ 位置 + 特点",
+            "补充：花期、用途或趣事"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一页图鉴手册样例——上方一张银杏树照片，下方三栏：Name（Ginkgo 银杏）、Looks like（fan-shaped leaves 扇形叶子，golden in autumn 秋天金黄）、Where（in front of the library 图书馆前）；旁边配小字‘花期、用途’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写图鉴手册就像给植物办一张‘身份证’，照片、名字、长相、住址都要有。第一步，标题写植物名，最好中英文都有；第二步，简介写长相：叶子什么形状、花什么颜色、果实什么样，用形容词写清楚；第三步，补充写位置和趣事：它长在哪、什么时候开花、有什么用。严格地说：图鉴 = 图片 + 名字 + 长相 + 位置 + 特点，缺了长相就不是图鉴。一句话总结：先写名字，再写长相，最后写位置和趣事。",
+          "example": {
+            "stem": "下面哪句最适合写进植物图鉴的‘长相’部分？A．There is a tree in front of the library. B．The tree has fan-shaped leaves, which turn golden in autumn. C．I like the tree very much. D．The tree was planted in 2000.",
+            "solution": "思路：‘长相’部分要写叶子、花、果实的形状和颜色。B 写了扇形叶子、秋天变金黄，正确；A 是位置，C 是感受，D 是历史。答案：B。易错步骤：把感受句（I like…）当成描述——图鉴要写客观特征，不是个人感受。"
+          },
+          "pitfall": "最容易错的是图鉴写成抒情文：只写‘我很喜欢这棵树’，不写它长什么样。记住：图鉴的三段任务是名字、长相、位置/特点，每段都要有客观事实。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写植物图鉴时，描述叶子形状最适合用（ ）",
+              "options": [
+                "A．形容词",
+                "B．副词",
+                "C．动词",
+                "D．介词"
+              ],
+              "answer": "A",
+              "explanation": "描述形状、颜色、大小用形容词，如 fan-shaped、golden。"
+            },
+            {
+              "stem": "下列哪句适合写进植物图鉴的位置部分？（ ）",
+              "options": [
+                "A．The tree is tall and beautiful.",
+                "B．There is a ginkgo in front of the library.",
+                "C．Ginkgo leaves turn golden in autumn.",
+                "D．I often sit under the tree."
+              ],
+              "answer": "B",
+              "explanation": "位置部分用 There be 句型写‘在哪’。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用适当的关系词填空（非限制性从句，2题）",
+        "阅读理解：Longji Rice Terraces 细节题（2题）",
+        "写作：为一种校园植物写图鉴条目（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "The sun rises in the east, _____ is known to all.（ ）",
+            "options": [
+              "A．that",
+              "B．who",
+              "C．which",
+              "D．whom"
+            ],
+            "answer": "C",
+            "explanation": "which 指代‘太阳从东方升起’整件事，在从句中作主语；非限制性从句不能用 that。"
+          },
+          {
+            "stem": "She is a good student, _____ we all know.（ ）",
+            "options": [
+              "A．which",
+              "B．that",
+              "C．as",
+              "D．who"
+            ],
+            "answer": "C",
+            "explanation": "as 指代全句，在从句中作宾语（we all know as = 我们都知道这件事），可放句中。"
+          },
+          {
+            "stem": "The terraces, _____ are in Guangxi, attract many visitors.（ ）",
+            "options": [
+              "A．that",
+              "B．which",
+              "C．who",
+              "D．whom"
+            ],
+            "answer": "B",
+            "explanation": "非限制性从句（有逗号），先行词是物，不能用 that，用 which。"
+          },
+          {
+            "stem": "He failed the exam, _____ made him very sad.（ ）",
+            "options": [
+              "A．that",
+              "B．who",
+              "C．which",
+              "D．whom"
+            ],
+            "answer": "C",
+            "explanation": "which 指代‘他考试不及格’整件事。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：龙脊梯田四季（10 空，考查本单元词汇与定语从句）",
+          "阅读理解：人与自然和谐相处的短文（4 小题，主旨+细节+推理）",
+          "语法填空：用适当的关系词填空（5 空，限制性+非限制性）",
+          "书面表达：为校园里的一种植物写图鉴条目（80 词左右）"
+        ]
+      },
+      "section_note": ""
+    }
+  ]
+}

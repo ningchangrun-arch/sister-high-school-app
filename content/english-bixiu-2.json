@@ -1,0 +1,1611 @@
+{
+  "book_id": "english-bixiu-2",
+  "book_name": "英语必修第二册",
+  "edition": "2019",
+  "publisher": "外研社（《英语》新标准）",
+  "notes": "重要更正：框架中本册语法点与教材不符，已按教材 Scope and sequence 更正——U1 情态动词（1）、U2 情态动词（2）、U3 不定式作定语与结果状语、U4 -ing 作状语、U5 -ing 作定语、U6 -ing/-ed 作宾补（框架原写的‘-ing 作主语/宾语、被动语态、定语从句关系副词、现在完成进行时、情态动词+have done’与本册教材不符，请宁核对）。U2–U6 课文标题据 Scope 推断，见各点标注 [待宁确认]。",
+  "sections": [
+    {
+      "section_id": "english-b2-u1",
+      "section_name": "Unit 1 Food for thought",
+      "points": [
+        {
+          "point_id": "english-b2-u1-01",
+          "title": "核心词汇：食物、饮食类词汇",
+          "basic": "本单元核心词（已核对教材及配套教辅词表；录音音频后续添加）：① addict /ˈædɪkt/ n. 对……着迷的人。课文例句：Manuela has a healthy addiction — cooking. 派生：addictive adj. 使人上瘾的；addiction n. 瘾；addicted adj. 入了迷的（be addicted to…）。② recommend /ˌrekəˈmend/ v. 推荐；建议。例句：We strongly recommend that the school give students more free time. 派生：recommendation n. 推荐；建议。③ satisfying /ˈsætɪsfaɪɪŋ/ adj. 令人满意的。例句：A satisfying meal makes us happy. 派生：satisfy v. 使满足；satisfied adj. 满足的；satisfaction n. 满足。④ convenient /kənˈviːniənt/ adj. 方便的。例句：Fast food is convenient but not always healthy. 派生：convenience n. 方便；inconvenient adj. 不方便的。⑤ resist /rɪˈzɪst/ v. 忍住；抵制。例句：It's hard to resist delicious food. 派生：resistance n. 抵抗。⑥ roast /rəʊst/ n. 大块烤肉；adj. 烤好的；v. 烤。课文例句：We all love roast beef and vegetables. 派生：无派生，注意 roast 作名词是‘烤肉’。⑦ end up 最终处于；到头来。例句：If you eat too much, you'll end up out of shape. 派生：无，固定短语。⑧ catch up 赶上；叙旧。例句：Let's meet and catch up. 派生：无，固定短语。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：饮食场景拼图——沉迷烹饪的人（addict）、服务员推荐菜品（recommend）、满足的笑脸（satisfying）、便利店快餐（convenient）、忍住不吃甜点（resist）、烤牛肉大餐（roast）、吃太多变胖的箭头（end up）、老友叙旧（catch up）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘吃’转，记的时候按‘词族’成串记。第一步，记词族：addict—addictive—addiction—addicted，一家四口，词性不同意思相近；satisfy—satisfying—satisfied—satisfaction 也是一家；第二步，记搭配：be addicted to（doing）sth.（沉迷于）、recommend sb. to do sth. / recommend that…（建议……）；第三步，记短语：end up（最终落得）、catch up（赶上/叙旧），短语要整串记。严格地说：每个词过四关——读音、意思、例句、派生，词族要成串记，短语要整串记。一句话总结：词族成串记，搭配整句记。",
+          "example": {
+            "stem": "He is _____ to playing online games and can't stop. A．addicted B．convenient C．satisfying D．roast",
+            "solution": "思路：‘沉迷于玩网游’用 be addicted to…。答案：A。易错步骤：把 addicted 和 addictive 弄混——addicted 是‘入了迷的（人）’，addictive 是‘使人上瘾的（物）’，主语是人用 addicted。"
+          },
+          "pitfall": "最容易错的是 -ed 和 -ing 形容词：addicted（人感到上瘾）、addictive（物使人上瘾）；satisfied（人感到满意）、satisfying（物令人满意）。主语是人用 -ed，主语是物用 -ing。另一个易错点是 recommend 的从句：recommend that… 从句用 (should) + 动词原形。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "We strongly _____ that you try the local food.（ ）",
+              "options": [
+                "A．recommend",
+                "B．resist",
+                "C．satisfy",
+                "D．end"
+              ],
+              "answer": "A",
+              "explanation": "‘强烈建议你尝尝当地食物’用 recommend。"
+            },
+            {
+              "stem": "Fast food is _____ but it may not be good for our health.（ ）",
+              "options": [
+                "A．convenient",
+                "B．inconvenient",
+                "C．satisfying",
+                "D．addicted"
+              ],
+              "answer": "A",
+              "explanation": "快餐方便但不一定健康，用 convenient。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u1-02",
+          "title": "阅读：A child of two cuisines（两种饮食文化的孩子）",
+          "basic": "课文讲作者在英国长大，父亲是英国人，母亲是中国人（四川人），从小吃两种文化的食物：爸爸的 full English breakfast（全套英式早餐）和 Sunday roast（周日烤肉），妈妈的四川火锅；爸爸不敢吃鸡爪、臭豆腐等，作者却都喜欢。主旨：饮食与文化紧密相连（culture and cuisine go hand in hand），两种饮食文化可以和谐共存。阅读方法：记叙文抓‘人物—事件—感受’；细节题定位到具体食物或人物；主旨题看首尾段（首段点题，尾段升华：one man's meat is another man's poison）。",
+          "formulas": [
+            "记叙文：人物（爸爸/妈妈/我）— 事件（吃什么）— 感受",
+            "细节题：定位到具体食物或人物；主旨题：看首尾段"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：左右对照——左边英式早餐（煎蛋、香肠、烤面包）和周日烤肉，右边四川火锅和臭豆腐，中间一个孩子笑着举起筷子和刀叉，配文字‘culture and cuisine go hand in hand’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一顿‘中西合璧的饭’，爸爸代表英国菜，妈妈代表中国菜，作者两种都爱。第一步，分人物：爸爸吃什么、妈妈吃什么、‘我’吃什么，三个人三条线；第二步，抓对比：爸爸不敢吃鸡爪和臭豆腐，‘我’却觉得臭豆腐像蓝纹奶酪、越吃越喜欢；第三步，主旨看首尾：首段说从小吃两种食物，尾段说饮食与文化手拉手。严格地说：记叙文 = 人物 + 事件 + 感受，细节题定位人物或食物，主旨题看首尾。一句话总结：分人物、抓对比、首尾见主旨。",
+          "example": {
+            "stem": "What is the main idea of the passage? A．How the family stays healthy by eating Chinese food. B．How the family combines food from two cultures. C．How the family cooks both Chinese and English food. D．What the family has done to promote Chinese food.",
+            "solution": "思路：这是课文第 3 题原题。全文讲一家三口吃两种文化的食物、两种文化和谐共存，B 最全面。答案：B。易错步骤：选 C‘怎么做两种菜’——文章重点不是做法，而是两种文化的结合与感受。"
+          },
+          "pitfall": "最容易错的是主旨题选了只讲一方面的选项：A 只讲中国菜，C 只讲做法，D 只讲推广，都不全面。主旨要覆盖‘两种文化’和‘结合’两个关键词。另一个易错点是细节题：爸爸不敢吃的东西（鸡爪、臭豆腐）别安到‘我’头上。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "What does Dad dare not try even after many years of marriage?（ ）",
+              "options": [
+                "A．Hot pot.",
+                "B．Some dishes Mum cooks, like chicken feet.",
+                "C．Roast beef.",
+                "D．Full English breakfast."
+              ],
+              "answer": "B",
+              "explanation": "课文说爸爸结婚多年仍不敢吃妈妈做的一些菜，如鸡爪。"
+            },
+            {
+              "stem": "The writer compares stinky tofu to（ ）",
+              "options": [
+                "A．roast beef",
+                "B．blue cheese",
+                "C．hot pot",
+                "D．black pudding"
+              ],
+              "answer": "B",
+              "explanation": "课文说臭豆腐让作者想起蓝纹奶酪，都是气味浓烈、有人爱有人恨的食物。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u1-03",
+          "title": "语法：情态动词（1）",
+          "basic": "情态动词（1）：can/could/may/might/must/should 的基本用法。① 表能力：can/could（能、会），如 She can speak three languages. ② 表允许/请求：can/could/may（可以、请），如 May I come in? / Could you help me?（could 比 can 更客气）。③ 表推测：must（一定是）、can't（一定不是）、may/might（也许），如 He must be at home. / It can't be true. / It may rain tomorrow.（must 推测肯定，can't 推测否定，may/might 可能性较小）。④ 表建议/义务：should/ought to（应该），must（必须），如 You should eat less sugar. / You must stop at a red light. 注意：情态动词后跟动词原形，没有人称和数的变化；must 的否定是 mustn't（禁止），不是 needn't（不必）。",
+          "formulas": [
+            "表能力：can/could + do",
+            "表允许/请求：can/could/may + do（could 更客气）",
+            "表推测：must be（一定是）；can't be（一定不是）；may/might be（也许）",
+            "表建议/义务：should/ought to（应该）；must（必须）"
+          ],
+          "derived_formulas": [
+            "mustn't = 禁止（don't do）；needn't = 不必（don't need to）",
+            "could 表请求比 can 更客气；may 表允许最正式",
+            "推测可能性：must（肯定）> may/might（也许）；can't（否定肯定）"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：四栏——能力（can/could）、允许请求（can/could/may）、推测（must/can't/may/might，按可能性从高到低排）、建议义务（should/must）；每栏配 1 个例句；下方用红框标‘情态动词 + 动词原形’和‘mustn't ≠ needn't’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：情态动词像给动词加‘语气’，同一个动作，加不同的情态动词意思完全不同。第一步，看说话人想表达什么：是‘能’（can）、‘可以吗’（may）、‘一定是’（must）、‘也许’（may/might）还是‘应该’（should）；第二步，记推测的‘三兄弟’：must 是‘肯定是’，can't 是‘肯定不是’，may/might 是‘也许是’；第三步，记两个易混点：mustn't 是‘禁止’，needn't 是‘不必’；could 请求比 can 更客气。严格地说：情态动词 + 动词原形，情态动词本身无人称、时态变化（除 can—could、may—might 的过去式）。一句话总结：先定语气（能力/允许/推测/建议），再选词，推测记 must/can't/may 三兄弟。",
+          "example": {
+            "stem": "—Must I finish the work today? —No, you _____. You can do it tomorrow. A．mustn't B．needn't C．can't D．shouldn't",
+            "solution": "思路：‘不必今天做完’用 needn't（不必），mustn't 是‘禁止’，意思完全不同。答案：B。易错步骤：看到 must 就答 mustn't——mustn't 是‘不许’，needn't 才是‘不必’。"
+          },
+          "pitfall": "最容易错的是 mustn't 和 needn't：mustn't = don't do（禁止），needn't = don't need to do（不必）。另一个易错点是推测：must 表肯定推测，can't 表否定推测，别把 can't 写成 mustn't。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "It _____ be true. He never tells lies.（ ）",
+              "options": [
+                "A．must",
+                "B．can't",
+                "C．may",
+                "D．should"
+              ],
+              "answer": "A",
+              "explanation": "‘他从不说谎，所以这一定是真的’，肯定推测用 must。"
+            },
+            {
+              "stem": "—_____ I use your phone? —Of course.（ ）",
+              "options": [
+                "A．Must",
+                "B．Should",
+                "C．May",
+                "D．Need"
+              ],
+              "answer": "C",
+              "explanation": "请求允许用 May I…?，最正式客气。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u1-04",
+          "title": "写作：健康饮食建议",
+          "basic": "本单元写作任务：给人写健康饮食建议（Making a recommendation / Writing a recipe）。结构：① 开头：说明目的（想吃得健康，先从……做起）；② 主体：分条建议，每条一句话（Eat… / Drink… / Avoid…），每条配一个理由（because…）；③ 结尾：总结 + 鼓励（If you follow these tips, you'll…）。语言要点：祈使句提建议（Eat more vegetables.）；情态动词 should（You should…）；连接词 First/Second/Finally 分条。",
+          "formulas": [
+            "开头：说明目的（To eat healthily, …）",
+            "主体：分条建议 + 理由（Eat… because…）",
+            "结尾：总结 + 鼓励（If you follow these tips, …）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一张健康饮食建议卡——上方标题 Eat Healthily!，中间三条建议配小图（多吃蔬菜、少喝含糖饮料、多喝水），每条后面跟 because 讲理由，下方写 If you follow these tips, you'll feel better.。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写建议像开‘健康处方’，每条建议后面都要跟一句‘为什么’，不然就是空话。第一步，开头一句话说明目的：为了吃得健康；第二步，主体分三条写，每条格式是‘做什么 + 为什么’（Eat more vegetables because they are rich in vitamins.）；第三步，结尾鼓励一句：照着做，你会感觉更好。严格地说：建议文 = 目的 + 建议（带理由）+ 鼓励，建议不带理由就是口号。一句话总结：开头说目的，中间建议加理由，结尾鼓励一句。",
+          "example": {
+            "stem": "下面哪句最适合放在健康饮食建议的主体部分？A．To eat healthily, we should change our eating habits. B．Eat more vegetables because they are rich in vitamins. C．If you follow these tips, you'll feel better. D．Healthy eating is important.",
+            "solution": "思路：主体部分要写带理由的具体建议。B 是‘建议 + because 理由’，正确；A、D 是开头/总起，C 是结尾。答案：B。易错步骤：把总起句当成主体——主体要写具体的分条建议，每条带理由。"
+          },
+          "pitfall": "最容易错的是建议不带理由：只写 Eat more vegetables. 不写为什么，说服力不够。另一个易错点是分条不用连接词：First、Second、Finally 要写出来，文章才有条理。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写健康饮食建议时，提建议最适合用（ ）",
+              "options": [
+                "A．祈使句和 should",
+                "B．疑问句",
+                "C．感叹句",
+                "D．过去时"
+              ],
+              "answer": "A",
+              "explanation": "提建议用祈使句（Eat…）或 should（You should…）。"
+            },
+            {
+              "stem": "下列哪句适合写进建议的结尾？（ ）",
+              "options": [
+                "A．Eat less sugar.",
+                "B．Drink more water.",
+                "C．If you follow these tips, you'll be healthier.",
+                "D．Vegetables are good for us."
+              ],
+              "answer": "C",
+              "explanation": "结尾用 If…you'll… 总结并鼓励。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用适当的情态动词填空（2题）",
+        "阅读理解：A child of two cuisines 细节与主旨（2题）",
+        "写作：写一份健康饮食建议（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "You _____ eat too much roast food; it may make you suffer from heat inside your body.（ ）",
+            "options": [
+              "A．should",
+              "B．shouldn't",
+              "C．must",
+              "D．can't"
+            ],
+            "answer": "B",
+            "explanation": "课文原句：Mum says we'd better not eat too much roast food。‘不应该吃太多’用 shouldn't。"
+          },
+          {
+            "stem": "He _____ be at home now; the lights are on.（ ）",
+            "options": [
+              "A．can't",
+              "B．must",
+              "C．may not",
+              "D．shouldn't"
+            ],
+            "answer": "B",
+            "explanation": "‘灯亮着，他一定在家’，肯定推测用 must。"
+          },
+          {
+            "stem": "—Can I borrow your dictionary? —Sorry, you _____. I'm using it.（ ）",
+            "options": [
+              "A．can't",
+              "B．mustn't",
+              "C．needn't",
+              "D．shouldn't"
+            ],
+            "answer": "A",
+            "explanation": "‘不能借，我正在用’，表示不允许用 can't；mustn't 是‘禁止’，语气过重。"
+          },
+          {
+            "stem": "The food in the restaurant is both delicious and _____.（ ）",
+            "options": [
+              "A．satisfy",
+              "B．satisfied",
+              "C．satisfying",
+              "D．satisfaction"
+            ],
+            "answer": "C",
+            "explanation": "主语是物（food），用 -ing 形容词 satisfying（令人满意的）。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：健康饮食（10 空，考查本单元词汇与情态动词）",
+          "阅读理解：饮食与文化（4 小题，主旨+细节+推理）",
+          "语法填空：用适当的情态动词填空（5 空）",
+          "书面表达：写一份健康饮食建议（80 词左右，分条+理由）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b2-u2",
+      "section_name": "Unit 2 Let's celebrate!",
+      "points": [
+        {
+          "point_id": "english-b2-u2-01",
+          "title": "核心词汇：节日、庆祝类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① celebrate /ˈselɪbreɪt/ v. 庆祝。例句：We celebrate the Spring Festival with our family. 派生：celebration n. 庆祝；庆典。② festival /ˈfestɪvl/ n. 节日。例句：The Lantern Festival is on the 15th day of the first lunar month. 派生：无派生，常见搭配 traditional festival 传统节日。③ tradition /trəˈdɪʃn/ n. 传统。例句：It is a tradition to eat dumplings at the Spring Festival. 派生：traditional adj. 传统的；traditionally adv. 传统上。④ decorate /ˈdekəreɪt/ v. 装饰。例句：We decorate our house with lanterns. 派生：decoration n. 装饰。⑤ gather /ˈɡæðə(r)/ v. 聚集；集合。例句：Family members gather together at the Spring Festival. 派生：gathering n. 聚会。⑥ wish /wɪʃ/ v. 希望；祝愿；n. 愿望。例句：I wish you a happy new year! 派生：无派生，注意 wish sb. sth.（祝某人……）和 wish to do sth.（希望做……）。⑦ custom /ˈkʌstəm/ n. 风俗；习惯。例句：It is a custom to give red packets to children. 派生：customary adj. 习惯上的。⑧ invite /ɪnˈvaɪt/ v. 邀请。例句：She invited me to her birthday party. 派生：invitation n. 邀请；invite sb. to do sth. 邀请某人做某事。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：节日场景拼图——一家人吃年夜饭（celebrate）、灯笼与元宵（festival）、包饺子（tradition）、挂灯笼装饰（decorate）、全家团聚（gather）、许愿（wish）、发红包（custom）、请柬（invite）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘过节’转，记的时候按‘过节流程’串起来。第一步，记节日词：festival（节日）、celebration（庆典）、tradition（传统）、custom（风俗）；第二步，记动作词：celebrate（庆祝）、decorate（装饰）、gather（聚集）、invite（邀请）；第三步，记搭配：celebrate sth.（庆祝……）、decorate…with…（用……装饰……）、invite sb. to do sth.（邀请某人做某事）、wish sb. sth.（祝某人……）。严格地说：每个词过四关——读音、意思、例句、派生，动词重点记搭配。一句话总结：节日词、动作词两组记，动词记搭配。",
+          "example": {
+            "stem": "We _____ the house with lanterns before the Spring Festival. A．decorate B．celebrate C．gather D．invite",
+            "solution": "思路：‘用灯笼装饰房子’，decorate…with… 是固定搭配。答案：A。易错步骤：把 decorate 和 celebrate 弄混——decorate 是‘装饰’，celebrate 是‘庆祝’，主语是‘我们’、宾语是‘房子’，只能是装饰。"
+          },
+          "pitfall": "最容易错的是 decorate 和 celebrate：decorate 的宾语是被装饰的东西（房子、房间），celebrate 的宾语是节日或事件。另一个易错点是 invite 的搭配：invite sb. to do sth.，to 后面是动词原形。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "It is a _____ to eat dumplings at the Spring Festival.（ ）",
+              "options": [
+                "A．tradition",
+                "B．festival",
+                "C．invitation",
+                "D．celebration"
+              ],
+              "answer": "A",
+              "explanation": "‘吃饺子是春节的传统’，用 tradition（代代相传的传统）。"
+            },
+            {
+              "stem": "She _____ me to her birthday party yesterday.（ ）",
+              "options": [
+                "A．invites",
+                "B．invited",
+                "C．will invite",
+                "D．is inviting"
+              ],
+              "answer": "B",
+              "explanation": "yesterday 是过去时间，用一般过去时。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u2-02",
+          "title": "阅读：中外节日文化对比[待宁确认]",
+          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘中外节日文化对比’编写，标题与细节请宁核对。课文对比中外节日：中国的春节、元宵节与西方的圣诞节等，讲不同节日的庆祝方式（吃团圆饭、挂灯笼、送礼物、装饰圣诞树）与共同点（家人团聚、表达祝福、传承文化）。主旨：节日虽不同，但都表达人们对美好生活的向往；了解中外节日有助于跨文化理解。阅读方法：对比类文章抓‘相同点’和‘不同点’，做表格；细节题定位到具体节日。",
+          "formulas": [
+            "对比类文章：相同点 + 不同点，做表格",
+            "细节题：定位到具体节日"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：左右对照表——左边中国春节（红灯笼、饺子、红包），右边西方圣诞节（圣诞树、礼物、圣诞老人），中间一栏写共同点：家人团聚、表达祝福、传承文化。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：对比文章像一张‘对照表’，左边中国节日，右边西方节日，中间是共同点。第一步，画表：节日名、时间、怎么庆祝、吃什么，三列填进去；第二步，找相同点：不管哪个国家，节日都讲团聚和祝福；第三步，找不同点：吃什么、做什么不一样。严格地说：对比文 = 相同点 + 不同点，细节题定位节日，主旨题看共同点。一句话总结：画表找异同，共同点是主旨。",
+          "example": {
+            "stem": "What do Chinese and Western festivals have in common? A．People eat the same food. B．People celebrate on the same day. C．People get together with family and express good wishes. D．People wear the same clothes.",
+            "solution": "思路：中外节日共同点是家人团聚、表达祝福。答案：C。易错步骤：选 A‘吃同样的食物’——食物恰恰是不同点，春节吃饺子，圣诞节吃火鸡。"
+          },
+          "pitfall": "最容易错的是把不同点当成共同点：食物、日期、习俗多是不同点，团聚和祝福才是共同点。做题先画表，再判断。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "At the Spring Festival, Chinese people usually（ ）",
+              "options": [
+                "A．decorate Christmas trees",
+                "B．eat dumplings with family",
+                "C．send Christmas cards",
+                "D．wear new clothes only"
+              ],
+              "answer": "B",
+              "explanation": "春节吃饺子、家人团聚是典型习俗。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how to make dumplings",
+                "B．festivals in China and in Western countries",
+                "C．the history of Christmas",
+                "D．how to celebrate birthdays"
+              ],
+              "answer": "B",
+              "explanation": "全文对比中外节日文化。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u2-03",
+          "title": "语法：情态动词（2）",
+          "basic": "情态动词（2）：情态动词 + have done（对过去的推测与评价）。① must have done：对过去肯定推测，‘一定做过……’，如 He must have finished his homework.（他一定做完作业了。）② can't/couldn't have done：对过去否定推测，‘不可能做过……’，如 She can't have said that. ③ should/ought to have done：‘本应该做而没做’（责备/遗憾），如 You should have told me earlier. ④ shouldn't have done：‘本不应该做而做了’，如 You shouldn't have lied to him. ⑤ needn't have done：‘本不必做而做了’，如 You needn't have bought so much food. 判断方法：先看情态动词（must/can't/should/needn't），再看 have done 的意思——must/can't 是推测，should/needn't 是评价。",
+          "formulas": [
+            "must have done：对过去肯定推测（一定做过）",
+            "can't/couldn't have done：对过去否定推测（不可能做过）",
+            "should/ought to have done：本应该做而没做",
+            "shouldn't have done：本不应该做而做了",
+            "needn't have done：本不必做而做了"
+          ],
+          "derived_formulas": [
+            "should have done 与 shouldn't have done 是一对：前者是‘该做没做’，后者是‘不该做却做了’",
+            "needn't have done ≠ didn't need to do：前者是‘做了但没必要’，后者是‘没做也没必要’",
+            "推测用 must/can't；评价用 should/needn't"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：五栏对照表——情态动词 + have done，每栏写意思、例句和‘推测/评价’标签；下方用红框标‘should have done（该做没做）≠ shouldn't have done（不该做却做了）’和‘needn't have done（做了没必要）≠ didn't need to do（没做没必要）’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：情态动词 + have done 就是‘站在现在，回头看过去’。第一步，分两类：推测类（must/can't）是猜过去发生了什么，评价类（should/needn't）是说过去做得对不对；第二步，记 should 的一对：should have done 是‘该做没做’（遗憾），shouldn't have done 是‘不该做却做了’（责备）；第三步，记 needn't have done：‘做了，但没必要’，和 didn't need to do（‘没做，也没必要’）不是一回事。严格地说：must/can't + have done 是推测，should/needn't + have done 是评价，have done 表示动作发生在过去。一句话总结：推测看 must/can't，评价看 should/needn't，should 一对别弄反。",
+          "example": {
+            "stem": "You _____ have told him the truth. Now he is angry with you. A．should B．must C．can't D．needn't",
+            "solution": "思路：‘你本应该告诉他真相（但你没说），现在他生气了’，是‘该做没做’，用 should have done。答案：A。易错步骤：选 must have done——must have done 是推测‘一定做了’，这里是责备‘该做没做’。"
+          },
+          "pitfall": "最容易错的是 should have done 和 must have done：前者是评价（该做没做），后者是推测（一定做了）。另一个易错点是 needn't have done 和 didn't need to do：前者做了（白做了），后者没做（也不用做）。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "He _____ have finished the work; it's too difficult for him.（ ）",
+              "options": [
+                "A．must",
+                "B．can't",
+                "C．should",
+                "D．needn't"
+              ],
+              "answer": "B",
+              "explanation": "‘他不可能做完，太难了’，否定推测用 can't have done；can't 与 have finished 构成 can't have finished。"
+            },
+            {
+              "stem": "You _____ have bought so many cakes. We can't eat them all.（ ）",
+              "options": [
+                "A．should",
+                "B．must",
+                "C．needn't",
+                "D．can't"
+              ],
+              "answer": "C",
+              "explanation": "‘你本不必买这么多蛋糕’，needn't have done 表示做了但没必要。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u2-04",
+          "title": "写作：节日介绍短文",
+          "basic": "本单元写作任务：写一封节日邀请信 / 介绍一个节日（Writing a letter to express ideas / Creating your own special day）。结构：① 开头：说明写信目的（邀请对方参加节日 / 介绍节日）；② 主体：介绍节日的时间、来历、庆祝方式、吃什么（When… / People… / We…）；③ 结尾：发出邀请并表达期待（I hope you can come. / I'm looking forward to…）。语言要点：一般现在时介绍习俗；用 First/Then/Finally 写庆祝流程；邀请用 Would you like to…? / I hope you can…",
+          "formulas": [
+            "开头：写信目的（邀请/介绍）",
+            "主体：时间 + 来历 + 庆祝方式 + 吃什么",
+            "结尾：邀请 + 期待（I hope you can come.）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一封节日邀请信的手写稿，配插图——灯笼、饺子、请柬；信中关键句用不同颜色标出：开头（写信目的）、主体（节日介绍）、结尾（邀请期待）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：介绍节日像给外国朋友‘导游’，先说节日是哪天、怎么来的，再说那天人们干什么、吃什么，最后邀请他一起来。第一步，开头一句话说明目的：我想邀请你参加春节；第二步，主体按‘时间—来历—庆祝—食物’写，每点一句话；第三步，结尾邀请并期待：希望你能来，我很期待。严格地说：节日介绍 = 时间 + 来历 + 庆祝 + 食物 + 邀请，缺了邀请就不是邀请信。一句话总结：开头说目的，中间介绍节日，结尾发出邀请。",
+          "example": {
+            "stem": "下面哪句最适合放在节日介绍信的结尾？A．The Spring Festival is on the first day of the first lunar month. B．People eat dumplings at the Spring Festival. C．I hope you can come and celebrate it with us. D．The Lantern Festival is after the Spring Festival.",
+            "solution": "思路：结尾要发出邀请并表达期待。C 用 I hope you can come 邀请，正确；A、B、D 都是介绍节日事实，应放主体。答案：C。易错步骤：把介绍句放到结尾——结尾要写邀请和期待，不是重复介绍。"
+          },
+          "pitfall": "最容易错的是介绍信没有邀请：只介绍节日，不邀请对方，文章任务就没完成。另一个易错点是时态：介绍习俗用一般现在时，邀请用将来时（I hope you can come），别混用。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "介绍节日时，最适合用的时态是（ ）",
+              "options": [
+                "A．一般现在时",
+                "B．一般过去时",
+                "C．现在完成时",
+                "D．过去完成时"
+              ],
+              "answer": "A",
+              "explanation": "介绍习俗、常规活动用一般现在时。"
+            },
+            {
+              "stem": "下列哪句适合写进节日介绍的主体部分？（ ）",
+              "options": [
+                "A．I hope you can come.",
+                "B．People usually get together with family at the Spring Festival.",
+                "C．I'm looking forward to your reply.",
+                "D．Dear Tom,"
+              ],
+              "answer": "B",
+              "explanation": "主体介绍节日习俗，用一般现在时。A、C 是结尾，D 是称呼。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用适当的情态动词+have done 填空（2题）",
+        "阅读理解：中外节日文化对比 细节与推理（2题）",
+        "写作：写一封节日邀请信（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "She _____ have seen the film; she was ill in bed yesterday.（ ）",
+            "options": [
+              "A．must",
+              "B．can't",
+              "C．should",
+              "D．needn't"
+            ],
+            "answer": "B",
+            "explanation": "‘她昨天卧病在床，不可能看过电影’，否定推测用 can't have done。"
+          },
+          {
+            "stem": "You _____ have waited for me; I told you I would be late.（ ）",
+            "options": [
+              "A．shouldn't",
+              "B．mustn't",
+              "C．can't",
+              "D．needn't"
+            ],
+            "answer": "D",
+            "explanation": "‘你本不必等我，我说过我会迟到’，needn't have done 表示做了但没必要。"
+          },
+          {
+            "stem": "He looks tired. He _____ have stayed up late last night.（ ）",
+            "options": [
+              "A．must",
+              "B．can't",
+              "C．should",
+              "D．needn't"
+            ],
+            "answer": "A",
+            "explanation": "‘他看起来很累，一定熬夜了’，肯定推测用 must have done。"
+          },
+          {
+            "stem": "We _____ the classroom with flowers before the party.（ ）",
+            "options": [
+              "A．celebrated",
+              "B．decorated",
+              "C．gathered",
+              "D．invited"
+            ],
+            "answer": "B",
+            "explanation": "‘用花装饰教室’，decorate…with…。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：春节（10 空，考查本单元词汇与情态动词）",
+          "阅读理解：中外节日（4 小题，主旨+细节+推理）",
+          "语法填空：用情态动词+have done 填空（5 空）",
+          "书面表达：写一封邀请信，邀请外国朋友参加春节（80 词左右）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b2-u3",
+      "section_name": "Unit 3 On the move",
+      "points": [
+        {
+          "point_id": "english-b2-u3-01",
+          "title": "核心词汇：交通、出行类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① transport /ˈtrænspɔːt/ n. 交通；运输；v. 运输。例句：Public transport in the city is convenient. 派生：transportation n. 交通（美式常用）。② convenient /kənˈviːniənt/ adj. 方便的（本单元复现）。例句：The underground is the most convenient way to travel. 派生：convenience n. 方便。③ traffic /ˈtræfɪk/ n. 交通；车辆。例句：There is heavy traffic in the morning. 派生：traffic jam 交通堵塞；traffic light 红绿灯。④ journey /ˈdʒɜːni/ n. 旅程（本单元复现）。例句：The journey takes about two hours. 派生：无派生。⑤ afford /əˈfɔːd/ v. 买得起；负担得起。例句：I can't afford a car. 派生：affordable adj. 买得起的。⑥ environment /ɪnˈvaɪrənmənt/ n. 环境。例句：Cycling is good for the environment. 派生：environmental adj. 环境的。⑦ reduce /rɪˈdjuːs/ v. 减少。例句：We should reduce air pollution. 派生：reduction n. 减少。⑧ choice /tʃɔɪs/ n. 选择。例句：We have many choices of transport. 派生：choose v. 选择（chose 过去式，chosen 过去分词）。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：城市交通场景拼图——地铁、公交（transport）、拥堵的车流（traffic）、骑行的人（environment）、钱包与汽车（afford）、减排箭头（reduce）、分叉路口的路牌（choice）、长途列车（journey）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘怎么出门’转，记的时候按‘方式—问题—办法’串起来。第一步，记方式词：transport（交通）、journey（旅程）；第二步，记问题词：traffic（交通堵塞）、environment（环境）；第三步，记办法词：reduce（减少）、choice（选择）、afford（负担得起）。严格地说：每个词过四关——读音、意思、例句、派生，动词重点记搭配（afford to do sth.，reduce pollution）。一句话总结：方式、问题、办法三组记，动词记搭配。",
+          "example": {
+            "stem": "Cycling to work is good for the _____. A．traffic B．environment C．journey D．choice",
+            "solution": "思路：‘骑车上班对环境好’，用 environment。答案：B。易错步骤：选 traffic——traffic 是‘交通；车辆’，不是‘环境’。"
+          },
+          "pitfall": "最容易错的是 transport 和 traffic：transport 是‘交通（系统/运输）’，traffic 是‘路上的车辆、交通状况’。另一个易错点是 afford：afford to do sth.（负担得起做某事），can't afford 是‘买不起’。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "There is heavy _____ on the road in the morning.（ ）",
+              "options": [
+                "A．transport",
+                "B．traffic",
+                "C．environment",
+                "D．choice"
+              ],
+              "answer": "B",
+              "explanation": "‘早高峰路上车多’，heavy traffic 是固定搭配。"
+            },
+            {
+              "stem": "We should _____ air pollution by using public transport.（ ）",
+              "options": [
+                "A．reduce",
+                "B．afford",
+                "C．choose",
+                "D．gather"
+              ],
+              "answer": "A",
+              "explanation": "‘减少空气污染’用 reduce。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u3-02",
+          "title": "阅读：交通方式与城市生活[待宁确认]",
+          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘交通方式与城市生活’编写，标题与细节请宁核对。课文讲不同交通方式的优缺点：开车方便但堵车、污染；坐公交、地铁便宜环保但拥挤；骑车健康环保但受天气影响；步行最环保但慢。主旨：选择交通方式要综合考虑方便、费用、环保；绿色出行是趋势。阅读方法：说明文抓‘方式—优点—缺点’，做表格；细节题定位到具体方式。",
+          "formulas": [
+            "说明文：方式 — 优点 — 缺点，做表格",
+            "细节题：定位到具体交通方式"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：三种交通方式对照——小汽车（方便但堵车污染）、地铁（便宜环保但拥挤）、自行车（健康环保但怕雨），每种下面列优点和缺点，底部写‘绿色出行’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一张‘交通方式对比表’，每种方式都有优点和缺点。第一步，画表：方式、优点、缺点三列；第二步，填内容：开车方便但堵车，地铁便宜但拥挤，骑车健康但怕下雨；第三步，主旨看结尾：绿色出行是趋势。严格地说：说明文 = 方式 + 优缺点，细节题定位方式，主旨题看结尾。一句话总结：画表填优缺点，结尾见趋势。",
+          "example": {
+            "stem": "According to the passage, cycling is good because it is _____. A．fast and cheap B．healthy and good for the environment C．comfortable in all weather D．the fastest way to travel",
+            "solution": "思路：骑车健康又环保，选 B。易错步骤：选 C‘任何天气都舒服’——骑车受天气影响，不是在任何天气都舒服。答案：B。"
+          },
+          "pitfall": "最容易错的是把‘健康环保’和‘最快’混起来：骑车健康环保，但不是最快的交通方式。做题要定位到作者的具体描述。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Which is the most environmentally friendly way to travel?（ ）",
+              "options": [
+                "A．Driving a car.",
+                "B．Taking a taxi.",
+                "C．Walking or cycling.",
+                "D．Taking a plane."
+              ],
+              "answer": "C",
+              "explanation": "步行和骑车最环保。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how to drive a car",
+                "B．different ways of travelling and their advantages and disadvantages",
+                "C．the history of transport",
+                "D．how to buy a bike"
+              ],
+              "answer": "B",
+              "explanation": "全文讲不同交通方式及其优缺点。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u3-03",
+          "title": "语法：不定式作定语与结果状语",
+          "basic": "不定式作定语与结果状语（to-infinitive as attributive and adverbial of result）。① 作定语：不定式放在名词后面修饰它，表示‘将要做的’或‘用来做的’，如 I have something important to tell you. / the first person to arrive / a house to live in（注意：不定式作定语时，若动词是不及物动词，后面要加介词，如 something to talk about）。② 作结果状语：表示动作的结果，常是出乎意料的结果，如 He hurried to the station only to find the train had left.（他匆匆赶到车站，结果发现火车已经开走了。）/ He lived to be 90. ③ 其他常见结构：too…to…（太……而不能……）、adj./adv. + enough to do（足够……可以……）、It's time to do sth.。判断方法：看不定式在句中作什么成分——修饰名词是定语，表示结果是结果状语。",
+          "formulas": [
+            "作定语：n. + to do（something to eat；the first to come）",
+            "作结果状语：only to do（出乎意料的结果）",
+            "too…to…（太……而不能）；adj. + enough to do（足够……可以）"
+          ],
+          "derived_formulas": [
+            "不定式作定语：不及物动词后加介词（a house to live in；something to talk about）",
+            "only to do 表‘出乎意料的结果’，常与 hurried/rushed 等动词连用",
+            "the first/last/only + to do：序数词后用不定式作定语"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：左右两栏——左栏‘作定语’（名词 + to do，例 something to eat；the first person to arrive），右栏‘作结果状语’（only to do，例 He hurried only to find…）；下方另列 too…to… 和 enough to do 两个句型。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：不定式像个‘多面手’，放在名词后面是‘定语’，放在句末表结果是‘结果状语’。第一步，看位置：名词后面的是定语（something to eat = 要吃的东西）；第二步，看意思：only to do 是‘结果却……’，常常是坏结果（赶到车站，结果火车走了）；第三步，记两个句型：too…to…（太……而不能……）和 adj. + enough to do（足够……可以……）。严格地说：不定式作定语修饰名词，作结果状语表示出乎意料的结果，位置和意思决定成分。一句话总结：名词后面是定语，only to do 是结果，too…to…和 enough to do 要记牢。",
+          "example": {
+            "stem": "He ran to the station only _____ the train had left. A．find B．to find C．finding D．found",
+            "solution": "思路：only to do 表出乎意料的结果，‘他跑到车站，结果发现火车走了’。答案：B。易错步骤：选 A find——only 后面要跟不定式 to find，不是动词原形；选 C finding 是 -ing 作状语，不表这种结果。"
+          },
+          "pitfall": "最容易错的是 only to do 写成 only do：only 后面必须跟不定式。另一个易错点是不定式作定语漏介词：a house to live in（住的房子），in 不能省；something to talk about（谈论的事），about 不能省。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "I have a lot of homework _____ today.（ ）",
+              "options": [
+                "A．to do",
+                "B．doing",
+                "C．do",
+                "D．done"
+              ],
+              "answer": "A",
+              "explanation": "homework 后面用不定式作定语，表示‘要做的作业’。"
+            },
+            {
+              "stem": "She is the first student _____ the question.（ ）",
+              "options": [
+                "A．answer",
+                "B．answering",
+                "C．to answer",
+                "D．answered"
+              ],
+              "answer": "C",
+              "explanation": "the first + 不定式作定语，‘第一个回答问题的学生’。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u3-04",
+          "title": "写作：出行计划与建议",
+          "basic": "本单元写作任务：写一份出行计划 / 推荐一种运动（按框架：出行计划与建议）。结构：① 开头：说明目的地和时间（We're going to… on…）；② 主体：按时间顺序写行程（First… Then… After that…），每项写清交通方式、时间、活动；③ 结尾：提醒注意事项（Don't forget to… / Remember to…）。语言要点：一般将来时（will/be going to）；时间连接词；祈使句作提醒。",
+          "formulas": [
+            "开头：目的地 + 时间（We're going to… on…）",
+            "主体：按时间顺序，交通方式 + 时间 + 活动",
+            "结尾：提醒（Don't forget to…）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一份出行计划表——目的地、日期、交通方式、行程（9:00 坐地铁出发，10:00 参观，12:00 午餐），下方写提醒：Don't forget to bring your ticket.。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写出行计划像给全家发‘行程单’，几点、坐什么车、去哪、干什么，都要写清。第一步，开头写目的地和时间；第二步，主体按时间顺序写，每项写清交通方式和活动；第三步，结尾提醒注意事项。严格地说：出行计划 = 时间 + 交通 + 活动 + 提醒，缺了交通方式就不是出行计划。一句话总结：时间交通先说清，活动按顺序排，结尾提醒别忘带。",
+          "example": {
+            "stem": "下面哪句最适合放在出行计划的主体部分？A．We're going to Beijing on Saturday. B．First, we'll take the underground to the museum at 9:00. C．Don't forget to bring your ticket. D．I'm sure we'll have a good time.",
+            "solution": "思路：主体要写具体的分项行程（含交通方式和时间）。B 有 First、交通方式和时间，正确；A 是开头，C、D 是结尾。答案：B。易错步骤：把总起句当成主体——主体要写分项行程。"
+          },
+          "pitfall": "最容易错的是出行计划不写交通方式：只写‘去博物馆’，不写‘坐地铁去’，就不是出行计划。另一个易错点是时态：计划用将来时，别用过去时。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写出行计划时，主体部分必须包括（ ）",
+              "options": [
+                "A．交通方式和时间",
+                "B．家庭住址",
+                "C．个人爱好",
+                "D．过去的经历"
+              ],
+              "answer": "A",
+              "explanation": "出行计划主体要写交通方式、时间、活动。"
+            },
+            {
+              "stem": "下列哪句适合写进出行计划的结尾？（ ）",
+              "options": [
+                "A．We'll take the bus at 8:00.",
+                "B．Remember to bring your ID card.",
+                "C．First, we'll visit the park.",
+                "D．We went to Shanghai last year."
+              ],
+              "answer": "B",
+              "explanation": "结尾写提醒，Remember to… 是提醒句。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用不定式填空（作定语/结果状语，2题）",
+        "阅读理解：交通方式与城市生活 细节题（2题）",
+        "写作：写一份出行计划（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "I have something important _____ you.（ ）",
+            "options": [
+              "A．to tell",
+              "B．telling",
+              "C．tell",
+              "D．told"
+            ],
+            "answer": "A",
+            "explanation": "something 后面用不定式作定语，‘有重要的事要告诉你’。"
+          },
+          {
+            "stem": "He worked hard only _____ the exam.（ ）",
+            "options": [
+              "A．fail",
+              "B．to fail",
+              "C．failing",
+              "D．failed"
+            ],
+            "answer": "B",
+            "explanation": "only to do 表出乎意料的结果，‘他努力学习，结果却考试不及格’。"
+          },
+          {
+            "stem": "The book is too difficult for me _____.（ ）",
+            "options": [
+              "A．to understand",
+              "B．understanding",
+              "C．understand",
+              "D．understood"
+            ],
+            "answer": "A",
+            "explanation": "too…to… 结构，‘太难了，我理解不了’。"
+          },
+          {
+            "stem": "She is old enough _____ to school by herself.（ ）",
+            "options": [
+              "A．go",
+              "B．going",
+              "C．to go",
+              "D．went"
+            ],
+            "answer": "C",
+            "explanation": "adj. + enough to do，‘足够大，可以自己上学’。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：绿色出行（10 空，考查本单元词汇与不定式）",
+          "阅读理解：交通方式（4 小题，主旨+细节+推理）",
+          "语法填空：用不定式填空（5 空）",
+          "书面表达：写一份周末出行计划（80 词左右，含交通方式和时间）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b2-u4",
+      "section_name": "Unit 4 Stage and screen",
+      "points": [
+        {
+          "point_id": "english-b2-u4-01",
+          "title": "核心词汇：戏剧、电影类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① stage /steɪdʒ/ n. 舞台；阶段。例句：The actors are on the stage. 派生：无派生，常见搭配 on stage 在舞台上。② screen /skriːn/ n. 屏幕；银幕。例句：The film will be shown on the big screen. 派生：无派生。③ perform /pəˈfɔːm/ v. 表演；演出。例句：They will perform a short play. 派生：performance n. 表演；performer n. 表演者。④ audience /ˈɔːdiəns/ n. 观众（集合名词）。例句：The audience cheered loudly. 派生：无派生，注意 audience 作主语时谓语常用复数（表示观众个体时）或单数（表示整体时）。⑤ character /ˈkærəktə(r)/ n. 角色；性格。例句：Hamlet is the main character in the play. 派生：characteristic adj. 典型的；n. 特征。⑥ act /ækt/ v. 表演；行动；n. 幕；行为。例句：He acted very well in the play. 派生：actor n. 男演员；actress n. 女演员；action n. 行动。⑦ direct /dɪˈrekt/ v. 导演；指导；adj. 直接的。例句：Who directed the film? 派生：director n. 导演。⑧ review /rɪˈvjuː/ n./v. 评论；复习。例句：The film got a good review. 派生：reviewer n. 评论者。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：剧院场景拼图——舞台（stage）、大银幕（screen）、演员表演（perform）、观众席（audience）、哈姆雷特角色（character）、演出中的演员（act）、导演喊开始（direct）、报纸上的影评（review）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘看戏、演戏’转，记的时候按‘台前幕后’串起来。第一步，记地方词：stage（舞台）、screen（银幕）；第二步，记人词：audience（观众）、character（角色）、director（导演）、actor/actress（演员）；第三步，记动作词：perform（表演）、act（表演）、direct（导演）、review（评论）。严格地说：每个词过四关——读音、意思、例句、派生，perform—performance—performer 一家要成串记。一句话总结：地方、人、动作三组记，词族成串记。",
+          "example": {
+            "stem": "The _____ cheered loudly when the play ended. A．audience B．character C．director D．review",
+            "solution": "思路：‘演出结束时观众大声喝彩’，用 audience。答案：A。易错步骤：选 character——character 是‘角色’，不是观众。"
+          },
+          "pitfall": "最容易错的是 audience 的数：audience 是集合名词，表示观众整体时谓语用单数，表示一个个观众时用复数。另一个易错点是 act 和 perform：act 侧重‘扮演角色’，perform 侧重‘公开表演’。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Who _____ the film ‘Hamlet’?（ ）",
+              "options": [
+                "A．directed",
+                "B．performed",
+                "C．reviewed",
+                "D．acted"
+              ],
+              "answer": "A",
+              "explanation": "‘谁导演了这部电影’用 direct；perform 是表演，review 是评论。"
+            },
+            {
+              "stem": "Hamlet is the main _____ in the play.（ ）",
+              "options": [
+                "A．audience",
+                "B．character",
+                "C．stage",
+                "D．screen"
+              ],
+              "answer": "B",
+              "explanation": "哈姆雷特是剧中的主要角色，用 character。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u4-02",
+          "title": "阅读：戏剧与电影赏析[待宁确认]",
+          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘戏剧与电影赏析’编写，标题与细节请宁核对。课文（据 Scope 推断标题为 The theatres that time never forgot）讲戏剧与电影：莎士比亚的《哈姆雷特》历久弥新，京剧与西方戏剧各有特色；电影把戏剧搬上银幕，让更多人看到。主旨：好的戏剧跨越时间与文化，戏剧与电影互相成就。阅读方法：赏析类文章抓‘作品—特点—评价’；细节题定位到作品名或人物。",
+          "formulas": [
+            "赏析类文章：作品 — 特点 — 评价",
+            "细节题：定位到作品名或人物"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：左右对照——左边莎士比亚剧院（哈姆雷特独白‘To be, or not to be’），右边京剧舞台（脸谱、长袖），中间是电影银幕，配文字‘好的戏剧跨越时间与文化’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一场‘戏剧展览’，展品是《哈姆雷特》和京剧，讲解员告诉你它们为什么好。第一步，抓作品：讲了哪几部戏？各有什么特点？第二步，抓评价：作者觉得它们好在哪（历久弥新、跨越文化）？第三步，主旨看结尾：好戏跨越时间与文化。严格地说：赏析文 = 作品 + 特点 + 评价，细节题定位作品名，主旨题看结尾。一句话总结：先找作品，再看评价，结尾见主旨。",
+          "example": {
+            "stem": "Why is Hamlet still popular today? A．Because it is easy to understand. B．Because its themes are timeless and touch everyone. C．Because it is short. D．Because it is funny.",
+            "solution": "思路：《哈姆雷特》历久弥新是因为主题永恒、打动人心。答案：B。易错步骤：选 A‘容易理解’——莎士比亚的语言并不容易，流行是因为主题深刻。"
+          },
+          "pitfall": "最容易错的是把‘流行’的原因想简单：好作品流行的原因是主题深刻、跨越文化，不是‘简单’或‘搞笑’。做题要定位到作者的评价句。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "The passage mentions Peking Opera to show（ ）",
+              "options": [
+                "A．Chinese opera is better than Western drama",
+                "B．different cultures have their own great theatre traditions",
+                "C．Peking Opera is only for old people",
+                "D．Western drama is boring"
+              ],
+              "answer": "B",
+              "explanation": "提到京剧是为了说明不同文化各有伟大的戏剧传统。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how to act in a play",
+                "B．theatre and film, and why great drama lasts",
+                "C．the life of Shakespeare",
+                "D．how to make a film"
+              ],
+              "answer": "B",
+              "explanation": "全文讲戏剧与电影，以及好戏为何历久弥新。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u4-03",
+          "title": "语法：-ing 作状语",
+          "basic": "-ing 作状语（-ing as adverbial）：动词-ing（现在分词）作状语，表示时间、原因、条件、伴随、结果等。① 表伴随：He walked along, singing a song.（他边走边唱歌。）② 表时间：When walking in the street, I met an old friend.（= When I was walking…）③ 表原因：Being ill, he didn't go to school.（因为生病，他没上学。）④ 表结果：The rain continued, causing floods. ⑤ 表条件：Working hard, you will succeed. ⑥ 先后动作：Having finished his homework, he went out.（做完作业后，他出去了。）注意：-ing 的逻辑主语必须与主句主语一致，否则是悬垂分词（错误），如 Walking in the street, a car hit me.（错：walking 的主语是我，hit 的主语是 car，不一致。）",
+          "formulas": [
+            "表伴随：He walked along, singing.（边……边……）",
+            "表时间：When walking…, I met…（当……时）",
+            "表原因：Being ill, he didn't go.（因为……）",
+            "表结果：…, causing…（结果……）",
+            "先后动作：Having done…, …（做完……后）"
+          ],
+          "derived_formulas": [
+            "-ing 的逻辑主语 = 主句主语（不一致就是悬垂分词，错）",
+            "Having done 表‘先后’：分词动作先于主句动作",
+            "Being done 表被动：Being asked, he answered.（被问到时，他回答了。）"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：五栏对照表——状语意义（伴随/时间/原因/结果/先后）→ -ing 形式（doing/Having done/Being done）→ 例句；下方用红框标‘逻辑主语必须一致’，并给一个悬垂分词的错例。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：-ing 作状语像给主句加一个‘背景镜头’，镜头里的人必须和主句是同一个人。第一步，看意义：是‘边……边……’（伴随）、‘当……时’（时间）、‘因为……’（原因）还是‘结果……’；第二步，看先后：分词动作先发生用 Having done，后发生或同时用 doing；第三步，检查主语：-ing 的动作是谁做的？必须和主句主语是同一个人，不一致就是错的。严格地说：-ing 作状语 = 意义 + 先后 + 主语一致，三点缺一不可。一句话总结：先定意义，再看先后，主语必须一致。",
+          "example": {
+            "stem": "_____ in the street, I met an old friend. A．Walk B．Walking C．Walked D．To walk",
+            "solution": "思路：‘当我在街上走的时候，遇到了老朋友’，-ing 作时间状语，逻辑主语是 I，与主句一致。答案：B。易错步骤：选 C Walked——过去分词作状语表被动或完成，‘走路’是主动进行的动作，要用 Walking。"
+          },
+          "pitfall": "最容易错的是悬垂分词：-ing 的逻辑主语与主句主语不一致，如 Walking in the street, a car hit me.（走路的是我，被撞的也是我，但 hit 的主语是 car，错。）做题先问‘-ing 的动作是谁做的’，再看主句主语是不是同一个人。另一个易错点是 Having done 和 doing：先后动作用 Having done，同时/伴随用 doing。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "_____ hard, you will succeed.（ ）",
+              "options": [
+                "A．Work",
+                "B．Working",
+                "C．Worked",
+                "D．To work"
+              ],
+              "answer": "B",
+              "explanation": "-ing 作条件状语，‘努力学习，你就会成功’。"
+            },
+            {
+              "stem": "_____ his homework, he went out to play.（ ）",
+              "options": [
+                "A．Finish",
+                "B．Finishing",
+                "C．Having finished",
+                "D．Finished"
+              ],
+              "answer": "C",
+              "explanation": "‘做完作业后，他出去玩了’，分词动作先于主句动作，用 Having finished。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u4-04",
+          "title": "写作：影评 / 剧评",
+          "basic": "本单元写作任务：写一篇影评/剧评（Writing a movie review）。结构：① 开头：电影/戏剧名、导演、主演（The film… directed by… starring…）；② 主体：讲故事梗概（不多剧透）+ 谈优点（表演、音乐、画面）+ 谈缺点（节奏慢/情节简单）；③ 结尾：总体评价 + 推荐与否（I recommend it to… / It's worth watching.）。语言要点：一般现在时谈剧情（用现在时讲故事是影评习惯）；评价用形容词（moving/exciting/boring）；推荐用 I recommend… / It's worth…",
+          "formulas": [
+            "开头：片名 + 导演 + 主演",
+            "主体：故事梗概 + 优点 + 缺点",
+            "结尾：总体评价 + 推荐（I recommend…）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一篇影评手稿，配电影海报；关键句用不同颜色标出：开头（片名导演主演）、主体（梗概+优点+缺点）、结尾（推荐）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写影评像给朋友‘推荐电影’，先说这是什么电影，再说它好在哪、差在哪，最后说值不值得看。第一步，开头写片名、导演、主演；第二步，主体先讲故事梗概（别剧透结局），再谈优点和缺点；第三步，结尾给总体评价：推荐给谁、值不值得看。严格地说：影评 = 信息 + 梗概 + 优缺点 + 推荐，缺了优缺点就是简介，不是影评。一句话总结：先说是什么，再说好坏，最后说值不值得看。",
+          "example": {
+            "stem": "下面哪句最适合放在影评的结尾？A．The film was directed by Zhang Yimou. B．The story is about a young man. C．It's worth watching, and I recommend it to everyone. D．The film lasts two hours.",
+            "solution": "思路：结尾要给总体评价和推荐。C 用 It's worth watching + recommend，正确；A、B、D 都是信息或梗概，应放开头/主体。答案：C。易错步骤：把信息句放到结尾——结尾要写评价和推荐。"
+          },
+          "pitfall": "最容易错的是影评只讲故事不评价：梗概写了一大段，优点缺点一句没有，就不是影评。另一个易错点是剧透：梗概别把结局全讲出来，留点悬念。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写影评时，谈剧情最适合用的时态是（ ）",
+              "options": [
+                "A．一般现在时",
+                "B．一般过去时",
+                "C．现在完成时",
+                "D．过去完成时"
+              ],
+              "answer": "A",
+              "explanation": "影评讲剧情习惯用一般现在时。"
+            },
+            {
+              "stem": "下列哪句适合写进影评的主体部分？（ ）",
+              "options": [
+                "A．It's worth watching.",
+                "B．The acting is excellent, but the story is a bit slow.",
+                "C．I recommend it to everyone.",
+                "D．The film was made in 2024."
+              ],
+              "answer": "B",
+              "explanation": "主体谈优缺点：表演出色，但故事有点慢。A、C 是结尾，D 是开头信息。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用 -ing 形式填空（作状语，2题）",
+        "阅读理解：戏剧与电影赏析 细节题（2题）",
+        "写作：写一篇影评（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "_____ in the forest, we heard birds singing.（ ）",
+            "options": [
+              "A．Walk",
+              "B．Walking",
+              "C．Walked",
+              "D．To walk"
+            ],
+            "answer": "B",
+            "explanation": "-ing 作时间状语，‘当我们在森林里走的时候’，逻辑主语是 we。"
+          },
+          {
+            "stem": "_____ from the top of the hill, the park looks more beautiful.（ ）",
+            "options": [
+              "A．See",
+              "B．Seeing",
+              "C．Seen",
+              "D．To see"
+            ],
+            "answer": "C",
+            "explanation": "‘从山顶看，公园更美’，see 与主语 the park 是被动关系（公园被看），用过去分词 Seen。注意：本题考查 -ed 作状语（与 -ing 对比），分词的逻辑主语是 the park。"
+          },
+          {
+            "stem": "The teacher came in, _____ a book in his hand.（ ）",
+            "options": [
+              "A．carry",
+              "B．carrying",
+              "C．carried",
+              "D．to carry"
+            ],
+            "answer": "B",
+            "explanation": "-ing 作伴随状语，‘老师走进来，手里拿着一本书’。"
+          },
+          {
+            "stem": "_____ the news, he jumped with joy.（ ）",
+            "options": [
+              "A．Hear",
+              "B．Hearing",
+              "C．Heard",
+              "D．To hear"
+            ],
+            "answer": "B",
+            "explanation": "-ing 作原因状语，‘听到这个消息，他高兴得跳起来’。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：一场精彩的演出（10 空，考查本单元词汇与 -ing 状语）",
+          "阅读理解：戏剧与电影（4 小题，主旨+细节+推理）",
+          "语法填空：用 -ing/-ed 形式填空（5 空）",
+          "书面表达：写一篇影评（80 词左右，含优缺点和推荐）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b2-u5",
+      "section_name": "Unit 5 On the road",
+      "points": [
+        {
+          "point_id": "english-b2-u5-01",
+          "title": "核心词汇：旅行、道路类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① destination /ˌdestɪˈneɪʃn/ n. 目的地。例句：What's your final destination? 派生：destine v. 注定；destined adj. 注定的。② guide /ɡaɪd/ n. 导游；指南；v. 引导。例句：The guide showed us around the museum. 派生：guidance n. 指导。③ scenery /ˈsiːnəri/ n. 风景（本单元复现，不可数）。例句：We enjoyed the scenery along the way. 派生：scenic adj. 风景优美的。④ amazing /əˈmeɪzɪŋ/ adj. 令人惊奇的。例句：We had an amazing trip. 派生：amaze v. 使惊奇；amazed adj. 感到惊奇的；amazement n. 惊奇。⑤ adventure /ədˈventʃə(r)/ n. 冒险（本单元复现）。例句：Travelling alone is an adventure. 派生：adventurous adj. 爱冒险的。⑥ experience /ɪkˈspɪəriəns/ n. 经历；经验；v. 经历。例句：Travelling gives us rich experiences. 派生：experienced adj. 有经验的。⑦ prepare /prɪˈpeə(r)/ v. 准备。例句：Prepare well before the trip. 派生：preparation n. 准备。⑧ pack /pæk/ v. 打包；收拾；n. 包。例句：Pack your bag before you go. 派生：package n. 包裹；包裹。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：旅行场景拼图——地图上的目的地（destination）、导游举旗（guide）、沿途风景（scenery）、惊奇的表情（amazing）、独自探险（adventure）、旅行日记（experience）、收拾行李（prepare/pack）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘出门旅行’转，记的时候按‘旅行流程’串起来。第一步，记准备词：prepare（准备）、pack（打包）；第二步，记路上词：destination（目的地）、guide（导游）、scenery（风景）；第三步，记感受词：amazing（令人惊奇的）、adventure（冒险）、experience（经历）。严格地说：每个词过四关——读音、意思、例句、派生，-ed 和 -ing 形容词要分清（amazed 是人感到惊奇，amazing 是物令人惊奇）。一句话总结：准备、路上、感受三组记，-ed/-ing 分主语。",
+          "example": {
+            "stem": "We had an _____ trip to the mountains last summer. A．amazed B．amazing C．experience D．adventure",
+            "solution": "思路：‘令人惊奇的旅行’，主语 trip 是物，用 -ing 形容词 amazing。答案：B。易错步骤：选 A amazed——amazed 是‘人感到惊奇的’，主语是人才用。"
+          },
+          "pitfall": "最容易错的是 -ed 和 -ing 形容词：amazed（人感到惊奇）、amazing（物令人惊奇）；experienced（有经验的）、experience 是名词/动词。主语是人用 -ed，主语是物用 -ing。另一个易错点是 pack：pack your bag（收拾行李），package 是‘包裹’。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Please _____ your bag before you go to bed.（ ）",
+              "options": [
+                "A．prepare",
+                "B．pack",
+                "C．guide",
+                "D．experience"
+              ],
+              "answer": "B",
+              "explanation": "‘收拾行李’用 pack your bag。"
+            },
+            {
+              "stem": "What's your final _____?（ ）",
+              "options": [
+                "A．destination",
+                "B．guide",
+                "C．scenery",
+                "D．adventure"
+              ],
+              "answer": "A",
+              "explanation": "‘最终目的地是哪里’用 destination。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u5-02",
+          "title": "阅读：旅行见闻与感悟[待宁确认]",
+          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘旅行见闻与感悟’编写，标题与细节请宁核对。课文（据 Scope 推断标题为 The top five tourist destinations）讲旅行见闻：作者去了几个旅游胜地，看到不同的风景、遇到不同的人，感受到旅行开阔眼界、增长见识。主旨：旅行不只是看风景，更是体验不同的生活、认识世界。阅读方法：游记抓‘地点—见闻—感悟’；细节题定位到地点或见闻。",
+          "formulas": [
+            "游记：地点 — 见闻 — 感悟",
+            "细节题：定位到地点或见闻"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：旅行路线图——几个目的地用图钉标出，每个目的地配一张小图（海滩、古城、雪山），下方写‘旅行不只是看风景，更是认识世界’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：读游记像跟着作者‘走一趟’，每到一个地方，看他看到了什么、想到了什么。第一步，分地点：作者去了哪几个地方？第二步，抓见闻：每个地方看到了什么、遇到了谁？第三步，抓感悟：旅行让他明白了什么（开阔眼界、认识世界）？严格地说：游记 = 地点 + 见闻 + 感悟，细节题定位地点，主旨题看感悟。一句话总结：跟着地点走，见闻是细节，感悟是主旨。",
+          "example": {
+            "stem": "What does travelling bring to the writer? A．A lot of money. B．A wider view of the world. C．Many new friends only. D．A good job.",
+            "solution": "思路：旅行让作者开阔眼界、认识世界。答案：B。易错步骤：选 C‘只交到新朋友’——交朋友只是其中一点，主旨是开阔眼界。"
+          },
+          "pitfall": "最容易错的是把‘见闻’当成‘感悟’：见闻是看到了什么，感悟是明白了什么，主旨题要选感悟。做题先分清‘写了什么’和‘想说什么’。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "According to the passage, the best part of travelling is（ ）",
+              "options": [
+                "A．taking photos",
+                "B．experiencing different ways of life",
+                "C．buying gifts",
+                "D．staying in hotels"
+              ],
+              "answer": "B",
+              "explanation": "旅行最棒的是体验不同的生活方式。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．how to plan a trip",
+                "B．the writer's travel experiences and what travelling means",
+                "C．the most famous places in the world",
+                "D．how to take good photos"
+              ],
+              "answer": "B",
+              "explanation": "全文讲作者的旅行经历和旅行对他的意义。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u5-03",
+          "title": "语法：-ing 作定语",
+          "basic": "-ing 作定语（-ing as attributive）：现在分词作定语，修饰名词。① 单个分词作定语：放在名词前面，如 a sleeping baby（正在睡觉的婴儿）、boiling water（沸水）、a developing country（发展中国家）。② 分词短语作定语：放在名词后面，如 the man standing over there（站在那边的那个人）、the boy playing football（正在踢足球的男孩）。③ -ing 作定语表主动、进行：被修饰的名词与分词是主动关系，如 a boy swimming in the river（在河里游泳的男孩）。④ 与 -ed 作定语的区别：-ing 表主动/进行（a moving car 正在行驶的汽车），-ed 表被动/完成（a broken window 破了的窗户；a written report 写好的报告）。判断方法：看名词与分词的关系——主动用 -ing，被动用 -ed。",
+          "formulas": [
+            "单个分词：a sleeping baby（名词前）",
+            "分词短语：the man standing there（名词后）",
+            "-ing 表主动/进行；-ed 表被动/完成"
+          ],
+          "derived_formulas": [
+            "-ing 作定语：名词与分词是主动关系（a boy swimming）",
+            "-ed 作定语：名词与分词是被动关系（a broken window）",
+            "单个分词放名词前，分词短语放名词后"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：左右对照表——左边 -ing 作定语（主动/进行，例 a sleeping baby、the man standing there），右边 -ed 作定语（被动/完成，例 a broken window、the letter written by him）；下方写判断口诀‘主动 -ing，被动 -ed’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：-ing 作定语像给名词贴‘正在干什么’的标签。第一步，看名词和分词的关系：名词自己在做这个动作，用 -ing（a boy swimming，男孩自己在游）；名词是被做的，用 -ed（a broken window，窗户是被打破的）；第二步，看位置：单个分词放名词前面（a sleeping baby），分词短语放名词后面（the man standing there）；第三步，记口诀：主动 -ing，被动 -ed。严格地说：-ing 作定语 = 名词 + 主动进行的动作；-ed 作定语 = 名词 + 被动完成的动作。一句话总结：主动用 -ing，被动用 -ed，单个在前、短语在后。",
+          "example": {
+            "stem": "The boy _____ football on the playground is my brother. A．play B．playing C．played D．to play",
+            "solution": "思路：‘在操场上踢足球的男孩’，男孩与踢球是主动关系，用现在分词 playing 作定语。答案：B。易错步骤：选 C played——played 作定语表被动/完成，男孩是主动踢球，不是用 played。"
+          },
+          "pitfall": "最容易错的是 -ing 和 -ed 作定语混用：先看名词与分词的关系，主动用 -ing，被动用 -ed。另一个易错点是位置：分词短语要放在名词后面（the boy playing football），别放到前面。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "The _____ water is hot. Be careful!（ ）",
+              "options": [
+                "A．boil",
+                "B．boiling",
+                "C．boiled",
+                "D．to boil"
+              ],
+              "answer": "B",
+              "explanation": "‘沸水’，水与沸腾是主动关系，用 boiling。"
+            },
+            {
+              "stem": "The window _____ by the boy is broken.（ ）",
+              "options": [
+                "A．breaking",
+                "B．broken",
+                "C．break",
+                "D．to break"
+              ],
+              "answer": "B",
+              "explanation": "‘被男孩打破的窗户’，窗户与打破是被动关系，用 broken。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u5-04",
+          "title": "写作：旅行游记",
+          "basic": "本单元写作任务：写一篇旅行游记（Writing a postcard / travel journal）。结构：① 开头：时间、地点、同行人（Last summer, I went to… with…）；② 主体：按时间/地点顺序写见闻（First… Then…），写看到的、吃到的、遇到的；③ 结尾：感受与收获（I think… / Travelling…）。语言要点：一般过去时写经历；用形容词写感受（amazing/beautiful）；用 First/Then/Finally 串联。",
+          "formulas": [
+            "开头：时间 + 地点 + 同行人（Last summer, I went to…）",
+            "主体：按顺序写见闻（First… Then…）",
+            "结尾：感受与收获（I think…）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一篇游记手稿配旅行照片——开头（时间地点同行人）、主体（见闻按顺序）、结尾（感受），关键句用不同颜色标出。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写游记像给朋友‘讲旅行故事’，先说去哪了，再说看到了什么，最后说有什么感受。第一步，开头写时间、地点、同行人；第二步，主体按顺序写见闻，每到一个地方写一两句看到的、吃到的；第三步，结尾写感受：这次旅行让我明白了什么。严格地说：游记 = 行程 + 见闻 + 感受，缺了感受就是流水账。一句话总结：先说去哪，再说看到什么，最后说有什么感受。",
+          "example": {
+            "stem": "下面哪句最适合放在游记的结尾？A．Last summer, I went to Beijing with my family. B．First, we visited the Great Wall. C．Travelling to Beijing gave me a wider view of the world. D．We ate Beijing duck for lunch.",
+            "solution": "思路：结尾要写感受与收获。C 写了旅行的意义，正确；A 是开头，B、D 是主体见闻。答案：C。易错步骤：把见闻句放到结尾——结尾要写感受，不是重复见闻。"
+          },
+          "pitfall": "最容易错的是游记写成流水账：只写‘去了哪、吃了什么’，不写感受。记住：游记的三段任务是行程、见闻、感受，感受部分必须有自己的想法。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写游记时，写经历最适合用的时态是（ ）",
+              "options": [
+                "A．一般过去时",
+                "B．一般现在时",
+                "C．一般将来时",
+                "D．现在完成时"
+              ],
+              "answer": "A",
+              "explanation": "写过去的旅行经历用一般过去时。"
+            },
+            {
+              "stem": "下列哪句适合写进游记的主体部分？（ ）",
+              "options": [
+                "A．Travelling is a good way to learn.",
+                "B．Then we visited the Summer Palace and took many photos.",
+                "C．I want to travel again next year.",
+                "D．Last year, I went to Beijing."
+              ],
+              "answer": "B",
+              "explanation": "主体按顺序写见闻，用过去时。A、C 是感受/期待，D 是开头。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用 -ing/-ed 形式填空（作定语，2题）",
+        "阅读理解：旅行见闻与感悟 细节题（2题）",
+        "写作：写一篇旅行游记（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "The girl _____ a red coat is my sister.（ ）",
+            "options": [
+              "A．wear",
+              "B．wearing",
+              "C．worn",
+              "D．to wear"
+            ],
+            "answer": "B",
+            "explanation": "‘穿红外套的女孩’，女孩与穿是主动关系，用 wearing。"
+          },
+          {
+            "stem": "The book _____ on the desk is mine.（ ）",
+            "options": [
+              "A．lying",
+              "B．laying",
+              "C．lied",
+              "D．to lie"
+            ],
+            "answer": "A",
+            "explanation": "‘放在桌上的书’，书与 lie（放置）是主动关系，用 lying；lay 是‘放置’的及物动词，lied 是 lie（说谎）的过去式。"
+          },
+          {
+            "stem": "We visited a _____ country last year.（ ）",
+            "options": [
+              "A．develop",
+              "B．developed",
+              "C．developing",
+              "D．development"
+            ],
+            "answer": "C",
+            "explanation": "‘发展中国家’，developing country 是固定说法；developed country 是发达国家。"
+          },
+          {
+            "stem": "The _____ boy is sleeping in the room.（ ）",
+            "options": [
+              "A．tiring",
+              "B．tired",
+              "C．tire",
+              "D．to tire"
+            ],
+            "answer": "B",
+            "explanation": "‘疲倦的男孩’，男孩感到累，用 -ed 形容词 tired；tiring 是‘使人累的’，修饰物。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：一次难忘的旅行（10 空，考查本单元词汇与 -ing 定语）",
+          "阅读理解：旅行见闻（4 小题，主旨+细节+推理）",
+          "语法填空：用 -ing/-ed 形式填空（5 空）",
+          "书面表达：写一篇旅行游记（80 词左右，含见闻和感受）"
+        ]
+      },
+      "section_note": ""
+    },
+    {
+      "section_id": "english-b2-u6",
+      "section_name": "Unit 6 Earth first",
+      "points": [
+        {
+          "point_id": "english-b2-u6-01",
+          "title": "核心词汇：环保类词汇",
+          "basic": "本单元核心词（[待宁确认]：词表未逐词核对教材附录；录音音频后续添加）：① environment /ɪnˈvaɪrənmənt/ n. 环境（本单元复现）。例句：We must protect the environment. 派生：environmental adj. 环境的；environmentally adv. 在环境方面。② pollution /pəˈluːʃn/ n. 污染。例句：Air pollution is a serious problem. 派生：pollute v. 污染；polluted adj. 被污染的。③ waste /weɪst/ n. 废物；v. 浪费。例句：Don't waste water. / We should reduce waste. 派生：wasteful adj. 浪费的。④ recycle /ˌriːˈsaɪkl/ v. 回收利用。例句：We should recycle paper and plastic. 派生：recycling n. 回收利用；recyclable adj. 可回收的。⑤ energy /ˈenədʒi/ n. 能源；能量。例句：We should save energy. 派生：energetic adj. 精力充沛的。⑥ global /ˈɡləʊbl/ adj. 全球的。例句：Global warming is a big problem. 派生：globe n. 地球；globally adv. 全球地。⑦ warming /ˈwɔːmɪŋ/ n. 变暖。例句：Global warming makes the earth hotter. 派生：warm v. 使变暖；adj. 温暖的。⑧ protect /prəˈtekt/ v. 保护（本单元复现）。例句：We should protect the earth. 派生：protection n. 保护。",
+          "formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "单词配图",
+            "caption": "一张单词配图：环保场景拼图——地球（environment/global）、烟囱排烟（pollution）、浪费的水龙头（waste）、分类回收箱（recycle）、太阳能板（energy）、变暖的地球（warming）、护林员（protect）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这单元的词都围着‘地球生病了，我们怎么办’转，记的时候按‘问题—办法’串起来。第一步，记问题词：pollution（污染）、waste（废物/浪费）、global warming（全球变暖）；第二步，记办法词：recycle（回收利用）、save energy（节约能源）、protect（保护）；第三步，记派生：pollute—pollution—polluted，recycle—recycling—recyclable。严格地说：每个词过四关——读音、意思、例句、派生，问题词和办法词要成对记。一句话总结：问题词、办法词两组记，派生顺词根走。",
+          "example": {
+            "stem": "We should _____ paper and plastic to protect the environment. A．waste B．pollute C．recycle D．reduce",
+            "solution": "思路：‘回收利用纸张和塑料’用 recycle。答案：C。易错步骤：选 D reduce——reduce 是‘减少’，reduce waste（减少废物）是对的，但这里宾语是 paper and plastic，要说 recycle。"
+          },
+          "pitfall": "最容易错的是 recycle 和 reduce：recycle 是‘回收利用’，reduce 是‘减少’，看宾语是什么——回收纸张用 recycle，减少废物用 reduce。另一个易错点是 waste 的词性：waste 可作名词（废物）和动词（浪费），Don't waste water. 是动词。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Air _____ is a serious problem in big cities.（ ）",
+              "options": [
+                "A．pollution",
+                "B．pollute",
+                "C．polluted",
+                "D．protect"
+              ],
+              "answer": "A",
+              "explanation": "‘空气污染’，pollution 是名词，air pollution 是固定搭配。"
+            },
+            {
+              "stem": "Don't _____ water when you brush your teeth.（ ）",
+              "options": [
+                "A．recycle",
+                "B．waste",
+                "C．protect",
+                "D．reduce"
+              ],
+              "answer": "B",
+              "explanation": "‘刷牙时别浪费水’，waste 作动词‘浪费’。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u6-02",
+          "title": "阅读：地球保护与可持续发展[待宁确认]",
+          "basic": "[待宁确认]：本课文标题未核对教材原文，以下按框架‘地球保护与可持续发展’编写，标题与细节请宁核对。课文（据 Scope 推断标题为 Save life on Earth）讲地球面临的问题：全球变暖、污染、物种减少；以及我们能做什么：节约能源、减少废物、回收利用、绿色出行。主旨：地球是我们唯一的家，保护地球从每个人做起。阅读方法：问题解决类文章抓‘问题—原因—办法’；细节题定位到具体问题或办法。",
+          "formulas": [
+            "问题解决类文章：问题 — 原因 — 办法",
+            "细节题：定位到具体问题或办法"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：左右对照——左边生病的地球（烟囱、垃圾、变暖），右边健康的地球（绿树、清水、太阳能），中间箭头写‘节约能源、减少废物、回收利用、绿色出行’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：这篇文章像一份‘地球体检报告’，先说地球得了什么病，再说怎么治。第一步，抓问题：全球变暖、污染、物种减少；第二步，抓原因：人类活动（烧煤、开车、乱扔垃圾）；第三步，抓办法：节约能源、回收利用、绿色出行。严格地说：问题解决文 = 问题 + 原因 + 办法，细节题定位问题或办法，主旨题看结尾的呼吁。一句话总结：先找问题，再找原因，最后看办法。",
+          "example": {
+            "stem": "What is the main cause of global warming according to the passage? A．Too much rain. B．Human activities, like burning coal and driving cars. C．Too many trees. D．The sun getting hotter.",
+            "solution": "思路：全球变暖的主因是人类活动（烧煤、开车排放温室气体）。答案：B。易错步骤：选 D‘太阳变热’——太阳不是主因，人类活动才是。"
+          },
+          "pitfall": "最容易错的是把‘现象’当成‘原因’：变暖是现象，烧煤开车是原因。做题先分清‘是什么问题’和‘为什么会这样’。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "Which of the following is a good way to protect the earth?（ ）",
+              "options": [
+                "A．Waste water.",
+                "B．Drive cars everywhere.",
+                "C．Recycle paper and plastic.",
+                "D．Cut down more trees."
+              ],
+              "answer": "C",
+              "explanation": "回收利用是保护地球的好办法。"
+            },
+            {
+              "stem": "The passage is mainly about（ ）",
+              "options": [
+                "A．the problems facing the earth and what we can do",
+                "B．how to make money",
+                "C．the history of the earth",
+                "D．how to travel around the world"
+              ],
+              "answer": "A",
+              "explanation": "全文讲地球面临的问题和我们能做的事。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u6-03",
+          "title": "语法：-ing 与 -ed 作宾补",
+          "basic": "-ing 与 -ed 作宾补（-ing and -ed as complement）：动词-ing 和过去分词作宾语补足语，补充说明宾语的状态。① 感官动词 + O + doing/done：see/hear/watch/feel sb. doing（看到某人正在做……）/ sb. done（看到某人被……），如 I saw him playing football. / I saw the window broken by him. ② find/consider + O + doing/done/adj.：find sth. interesting（发现某事有趣），find the door locked（发现门锁着）。③ have/get + O + done：have sth. done（让别人做某事），如 I had my bike repaired. ④ keep/leave + O + doing：keep sb. waiting（让某人等着）。判断方法：看宾语与补足语的关系——主动/进行用 -ing，被动/完成用 -ed。",
+          "formulas": [
+            "感官动词 + O + doing（正在做）/ done（被……）",
+            "find/consider + O + adj./doing/done",
+            "have/get + O + done（让别人做某事）",
+            "keep/leave + O + doing（让某人一直……）"
+          ],
+          "derived_formulas": [
+            "-ing 作宾补：宾语与补足语是主动关系（I saw him playing.）",
+            "-ed 作宾补：宾语与补足语是被动关系（I saw the window broken.）",
+            "have sth. done ≠ have sb. do sth.：前者是‘让别人做’，后者是‘让某人做’"
+          ],
+          "image": {
+            "type": "语法结构图",
+            "caption": "一张语法结构图：四栏对照表——动词（感官动词/find/have/keep）→ 结构（+ O + doing/done）→ 例句；下方用红框标‘主动 -ing，被动 -ed’和‘have sth. done（让别人做）’。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：宾补像给宾语拍一张‘状态照’，照片里宾语在干什么，决定了用 -ing 还是 -ed。第一步，看宾语在干什么：宾语自己在做，用 -ing（I saw him playing，他自己在踢）；宾语是被做的，用 -ed（I saw the window broken，窗户是被打破的）；第二步，记四个动词家族：感官动词（see/hear/watch）、find/consider、have/get、keep/leave；第三步，记 have sth. done：‘让别人做某事’，如 I had my bike repaired（我让人修了自行车）。严格地说：宾补 = 宾语的状态，主动用 -ing，被动用 -ed。一句话总结：主动 -ing，被动 -ed，have sth. done 是‘让别人做’。",
+          "example": {
+            "stem": "I saw him _____ football on the playground. A．plays B．playing C．played D．to play",
+            "solution": "思路：see sb. doing，‘看到他正在踢足球’，宾语 him 与踢球是主动关系，用 playing。答案：B。易错步骤：选 C played——played 作宾补表被动，踢球是主动的，不能用 played；选 A plays——see 后面不能跟第三人称单数形式。"
+          },
+          "pitfall": "最容易错的是 -ing 和 -ed 作宾补混用：先看宾语与补足语的关系，主动用 -ing，被动用 -ed。另一个易错点是 have sth. done：I had my bike repaired 是‘我让人修了车’，不是‘我修了车’（那是 I repaired my bike）。",
+          "in_formula_book": true,
+          "mc_questions": [
+            {
+              "stem": "I found the door _____.（ ）",
+              "options": [
+                "A．lock",
+                "B．locking",
+                "C．locked",
+                "D．to lock"
+              ],
+              "answer": "C",
+              "explanation": "‘发现门锁着’，门与锁是被动关系，用 locked。"
+            },
+            {
+              "stem": "I had my hair _____ yesterday.（ ）",
+              "options": [
+                "A．cut",
+                "B．cutting",
+                "C．cuts",
+                "D．to cut"
+              ],
+              "answer": "A",
+              "explanation": "have sth. done，‘我昨天让人理了发’，用过去分词 cut。"
+            }
+          ]
+        },
+        {
+          "point_id": "english-b2-u6-04",
+          "title": "写作：环保倡议书",
+          "basic": "本单元写作任务：写一封环保倡议书（Writing a persuasive letter / Campaigning for a greener school）。结构：① 开头：说明写信目的（为了让校园更绿色，我写信建议……）；② 主体：指出问题（校园里浪费水电、乱扔垃圾）+ 提出建议（分条：节约用水、节约用电、垃圾分类），每条配理由；③ 结尾：呼吁行动（Let's work together to… / If we all do our part, …）。语言要点：情态动词 should（We should…）；祈使句呼吁（Let's…）；连接词 First/Second/Finally。",
+          "formulas": [
+            "开头：写信目的（为了更绿色的校园）",
+            "主体：问题 + 分条建议（带理由）",
+            "结尾：呼吁行动（Let's work together…）"
+          ],
+          "derived_formulas": [
+            "无公式，以概念/规律为准"
+          ],
+          "image": {
+            "type": "场景图",
+            "caption": "一张场景图：一封环保倡议书手稿，配校园绿化图；关键句用不同颜色标出：开头（目的）、主体（问题+建议）、结尾（呼吁）。",
+            "source": "自绘示意图",
+            "url": ""
+          },
+          "explanation": "先想个直观的：写倡议书像‘召集大家一起干一件事’，先说为什么要干，再说具体干什么，最后喊大家一起干。第一步，开头说明目的：为了让校园更绿色；第二步，主体先说问题（浪费水电、乱扔垃圾），再分条提建议，每条带理由；第三步，结尾呼吁：让我们一起行动。严格地说：倡议书 = 目的 + 问题 + 建议 + 呼吁，缺了呼吁就不是倡议书。一句话总结：先说为什么，再说干什么，最后喊大家一起干。",
+          "example": {
+            "stem": "下面哪句最适合放在环保倡议书的结尾？A．Our school wastes a lot of water. B．We should turn off the lights when we leave. C．Let's work together to make our school greener. D．Many students throw rubbish everywhere.",
+            "solution": "思路：结尾要呼吁行动。C 用 Let's work together 呼吁，正确；A、D 是问题，应放主体；B 是建议，应放主体。答案：C。易错步骤：把问题句或建议句放到结尾——结尾要写呼吁。"
+          },
+          "pitfall": "最容易错的是倡议书只有建议没有呼吁：建议写完了，结尾要喊一句 Let's…，文章才完整。另一个易错点是建议不带理由：每条建议后面要跟 because，说明为什么要这样做。",
+          "in_formula_book": false,
+          "mc_questions": [
+            {
+              "stem": "写环保倡议书时，提建议最适合用（ ）",
+              "options": [
+                "A．We should…",
+                "B．I went…",
+                "C．He is…",
+                "D．It was…"
+              ],
+              "answer": "A",
+              "explanation": "提建议用 We should…。"
+            },
+            {
+              "stem": "下列哪句适合写进倡议书的主体部分？（ ）",
+              "options": [
+                "A．Let's work together.",
+                "B．We should save water because water is precious.",
+                "C．If we all do our part, our school will be greener.",
+                "D．Dear students,"
+              ],
+              "answer": "B",
+              "explanation": "主体写带理由的建议。A、C 是结尾，D 是称呼。"
+            }
+          ]
+        }
+      ],
+      "pdf_non_mc": [
+        "填空题：用 -ing/-ed 形式填空（作宾补，2题）",
+        "阅读理解：地球保护与可持续发展 细节题（2题）",
+        "写作：写一封环保倡议书（1题）"
+      ],
+      "consolidation_test": {
+        "note": "综合巩固卷：难度略高于基础题，经典题型，几道精题。",
+        "mc_questions": [
+          {
+            "stem": "I heard someone _____ in the next room.（ ）",
+            "options": [
+              "A．sing",
+              "B．singing",
+              "C．sung",
+              "D．to sing"
+            ],
+            "answer": "B",
+            "explanation": "hear sb. doing，‘听到有人在隔壁唱歌’，表示正在进行。"
+          },
+          {
+            "stem": "We found the classroom _____ and tidy.（ ）",
+            "options": [
+              "A．clean",
+              "B．cleaning",
+              "C．cleans",
+              "D．to clean"
+            ],
+            "answer": "A",
+            "explanation": "find + O + adj.，‘发现教室干净整洁’，clean 是形容词作宾补。"
+          },
+          {
+            "stem": "She had her dress _____ by her mother.（ ）",
+            "options": [
+              "A．make",
+              "B．making",
+              "C．made",
+              "D．to make"
+            ],
+            "answer": "C",
+            "explanation": "have sth. done，‘她让妈妈做了裙子’，用过去分词 made。"
+          },
+          {
+            "stem": "Don't keep me _____ for a long time.（ ）",
+            "options": [
+              "A．wait",
+              "B．waiting",
+              "C．waited",
+              "D．to wait"
+            ],
+            "answer": "B",
+            "explanation": "keep sb. doing，‘别让我等太久’。"
+          }
+        ],
+        "pdf_non_mc": [
+          "完形填空：保护地球（10 空，考查本单元词汇与 -ing/-ed 宾补）",
+          "阅读理解：环保（4 小题，主旨+细节+推理）",
+          "语法填空：用 -ing/-ed 形式填空（5 空）",
+          "书面表达：写一封环保倡议书（80 词左右，问题+建议+呼吁）"
+        ]
+      },
+      "section_note": ""
+    }
+  ]
+}
