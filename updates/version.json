@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.1.7",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.7/UP-v1.1.7.apk",
-  "changelog": "通义千问改走业务空间自己的推理域名，解决新密钥报 403；报错提示分 401/403 说明原因。"
+  "versionCode": 22,
+  "versionName": "1.1.8",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.8/UP-v1.1.8.apk",
+  "changelog": "通义千问换成在售的 Qwen3-VL-Plus 模型（原 qwen2.5-vl-72b-instruct 已下架，报 403）。"
 }
