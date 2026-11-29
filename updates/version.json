@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.1.2",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.2/UP-v1.1.2.apk",
-  "changelog": "下拉刷新：首页换大学；知识刷学习进度；错题本刷最新错题；刷题刷完成进度；我的刷各模块真实进度。"
+  "versionCode": 17,
+  "versionName": "1.1.3",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.3/UP-v1.1.3.apk",
+  "changelog": "拍照判卷接通义千问 VL：有图真看图判（读出手写过程再按步骤给分），无图沿用 DeepSeek 文字判；设置里新增通义千问密钥入口。"
 }
