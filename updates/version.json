@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.1.11",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v0.1.11/UP.-v0.1.11.apk",
-  "changelog": "我的页、知识点详情、错题本的按钮显示修复；软件改名 UP!；检查更新提示更清楚。"
+  "versionCode": 14,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.0/UP-v1.1.0.apk",
+  "changelog": "首页改版为打气页（励志短句、目标大学、名牌大学推荐）；知识模块顶层改为科目卡片，点击直达该科目知识树。"
 }
