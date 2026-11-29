@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.1.4",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.4/UP-v1.1.4.apk",
-  "changelog": "AI 答疑：拍照提问走通义千问 VL 真看图讲题，文字提问还走 DeepSeek。"
+  "versionCode": 19,
+  "versionName": "1.1.5",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.5/UP-v1.1.5.apk",
+  "changelog": "公式本默认全部收起，点哪个组头展开哪个；点公式行跳回知识点详情。"
 }
