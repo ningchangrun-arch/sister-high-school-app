@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.1.13",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.13/UP-v1.1.13.apk",
-  "changelog": "AI 答疑老师：语音输入（点麦克风说话提问）+ 女老师讲课视频形象（打开答疑页自动循环播放，静音）"
+  "versionCode": 28,
+  "versionName": "1.1.14",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.14/UP-v1.1.14.apk",
+  "changelog": "修复 AI 答疑老师打开闪退（TextureView 背景问题）"
 }
