@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.0/UP-v1.1.0.apk",
-  "changelog": "首页改版为打气页（励志短句、目标大学、名牌大学推荐）；知识模块顶层改为科目卡片，点击直达该科目知识树。"
+  "versionCode": 15,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.1/UP-v1.1.1.apk",
+  "changelog": "知识：点哪科进去只显示哪科；刷题：先选科目，点进某科只显示该科章节。"
 }
