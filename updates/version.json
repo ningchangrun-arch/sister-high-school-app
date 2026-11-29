@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.1/UP-v1.1.1.apk",
-  "changelog": "知识：点哪科进去只显示哪科；刷题：先选科目，点进某科只显示该科章节。"
+  "versionCode": 16,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.2/UP-v1.1.2.apk",
+  "changelog": "下拉刷新：首页换大学；知识刷学习进度；错题本刷最新错题；刷题刷完成进度；我的刷各模块真实进度。"
 }
