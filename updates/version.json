@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.1.15",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.15/UP-v1.1.15.apk",
-  "changelog": "语音输入兜底：没有系统语音识别服务的手机/平板也能用麦克风提问（本机录音+百炼转写）"
+  "versionCode": 30,
+  "versionName": "1.1.16",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.16/UP-v1.1.16.apk",
+  "changelog": "英语发音：单词本和单元单词点喇叭听单词，录音全部换成美式发音，音标也改成美式；英语知识点排版：词汇点逐条显示，带圈数字分行"
 }
