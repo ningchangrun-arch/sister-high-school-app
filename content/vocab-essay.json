@@ -1,0 +1,1056 @@
+{
+  "name": "作文高频单词",
+  "count": 150,
+  "words": [
+    {
+      "example": "China has abundant natural resources for future development.",
+      "meaning": "丰富的，充足的",
+      "phonetic": "/əˈbʌndənt/",
+      "pos": "adj.",
+      "word": "abundant"
+    },
+    {
+      "example": "Accurate information helps us make wise decisions in life.",
+      "meaning": "准确的",
+      "phonetic": "/ˈækjərət/",
+      "pos": "adj.",
+      "word": "accurate"
+    },
+    {
+      "example": "With hard work, we can achieve our dreams step by step.",
+      "meaning": "实现，达到",
+      "phonetic": "/əˈtʃiːv/",
+      "pos": "v.",
+      "word": "achieve"
+    },
+    {
+      "example": "We should acknowledge the importance of protecting the environment.",
+      "meaning": "承认",
+      "phonetic": "/əkˈnɑlɪdʒ/",
+      "pos": "v.",
+      "word": "acknowledge"
+    },
+    {
+      "example": "Young people should adapt to the rapid changes in society.",
+      "meaning": "适应",
+      "phonetic": "/əˈdæpt/",
+      "pos": "v.",
+      "word": "adapt"
+    },
+    {
+      "example": "We should advocate a healthy lifestyle among teenagers.",
+      "meaning": "提倡，主张",
+      "phonetic": "/ˈædvəkeɪt/",
+      "pos": "v.",
+      "word": "advocate"
+    },
+    {
+      "example": "Public transport can alleviate traffic problems in big cities.",
+      "meaning": "减轻，缓解",
+      "phonetic": "/əˈliːvieɪt/",
+      "pos": "v.",
+      "word": "alleviate"
+    },
+    {
+      "example": "We need alternative sources of clean energy for the future.",
+      "meaning": "替代的，可供选择的",
+      "phonetic": "/ɑːlˈtɝːnətɪv/",
+      "pos": "adj.",
+      "word": "alternative"
+    },
+    {
+      "example": "It is appropriate for students to take part in social activities.",
+      "meaning": "适当的，合适的",
+      "phonetic": "/əˈproʊpriət/",
+      "pos": "adj.",
+      "word": "appropriate"
+    },
+    {
+      "example": "Approximately half of the students support the new school rule.",
+      "meaning": "大约",
+      "phonetic": "/əˈprɑksɪmətli/",
+      "pos": "adv.",
+      "word": "approximately"
+    },
+    {
+      "example": "Education plays an important role in every aspect of life.",
+      "meaning": "方面",
+      "phonetic": "/ˈæspekt/",
+      "pos": "n.",
+      "word": "aspect"
+    },
+    {
+      "example": "A positive attitude is essential to success in our studies.",
+      "meaning": "态度",
+      "phonetic": "/ˈætɪtjuːd/",
+      "pos": "n.",
+      "word": "attitude"
+    },
+    {
+      "example": "More learning resources are now available to students online.",
+      "meaning": "可用的，可获得的",
+      "phonetic": "/əˈveɪləbl/",
+      "pos": "adj.",
+      "word": "available"
+    },
+    {
+      "example": "We should avoid wasting water in our daily life.",
+      "meaning": "避免",
+      "phonetic": "/əˈvɔɪd/",
+      "pos": "v.",
+      "word": "avoid"
+    },
+    {
+      "example": "We should raise public awareness of environmental protection.",
+      "meaning": "意识",
+      "phonetic": "/əˈwernəs/",
+      "pos": "n.",
+      "word": "awareness"
+    },
+    {
+      "example": "Students should keep a balance between study and rest.",
+      "meaning": "平衡",
+      "phonetic": "/ˈbæləns/",
+      "pos": "n.",
+      "word": "balance"
+    },
+    {
+      "example": "Good behaviour reflects a person's character and education.",
+      "meaning": "行为",
+      "phonetic": "/bɪˈheɪvjər/",
+      "pos": "n.",
+      "word": "behaviour"
+    },
+    {
+      "example": "Reading is beneficial to our personal growth and knowledge.",
+      "meaning": "有益的",
+      "phonetic": "/ˌbenɪˈfɪʃl/",
+      "pos": "adj.",
+      "word": "beneficial"
+    },
+    {
+      "example": "Regular exercise brings great benefit to our health.",
+      "meaning": "益处，好处",
+      "phonetic": "/ˈbenɪfɪt/",
+      "pos": "n.",
+      "word": "benefit"
+    },
+    {
+      "example": "Climate change is a great challenge for the whole world.",
+      "meaning": "挑战",
+      "phonetic": "/ˈtʃælɪndʒ/",
+      "pos": "n.",
+      "word": "challenge"
+    },
+    {
+      "example": "Under no circumstance should we give up our dreams.",
+      "meaning": "情况，环境",
+      "phonetic": "/ˈsɝːkəmstəns/",
+      "pos": "n.",
+      "word": "circumstance"
+    },
+    {
+      "example": "Good communication helps us understand each other better.",
+      "meaning": "交流，沟通",
+      "phonetic": "/kəˌmjuːnɪˈkeɪʃn/",
+      "pos": "n.",
+      "word": "communication"
+    },
+    {
+      "example": "We need a comprehensive plan to solve this social problem.",
+      "meaning": "全面的，综合的",
+      "phonetic": "/ˌkɑmprɪˈhensɪv/",
+      "pos": "adj.",
+      "word": "comprehensive"
+    },
+    {
+      "example": "Food safety is a major concern for many families today.",
+      "meaning": "关心，担忧",
+      "phonetic": "/kənˈsɝːn/",
+      "pos": "n.",
+      "word": "concern"
+    },
+    {
+      "example": "He studied hard; consequently, he passed the exam successfully.",
+      "meaning": "因此，所以",
+      "phonetic": "/ˈkɑnsɪkwəntli/",
+      "pos": "adv.",
+      "word": "consequently"
+    },
+    {
+      "example": "The project has made considerable progress in recent years.",
+      "meaning": "相当大的",
+      "phonetic": "/kənˈsɪdərəbl/",
+      "pos": "adj.",
+      "word": "considerable"
+    },
+    {
+      "example": "Everyone can contribute to building a beautiful society.",
+      "meaning": "贡献，捐献",
+      "phonetic": "/kənˈtrɪbjuːt/",
+      "pos": "v.",
+      "word": "contribute"
+    },
+    {
+      "example": "This is a controversial issue that needs careful discussion.",
+      "meaning": "有争议的",
+      "phonetic": "/ˌkɑntrəˈvɝːʃl/",
+      "pos": "adj.",
+      "word": "controversial"
+    },
+    {
+      "example": "Facts can convince people more easily than empty words.",
+      "meaning": "说服",
+      "phonetic": "/kənˈvɪns/",
+      "pos": "v.",
+      "word": "convince"
+    },
+    {
+      "example": "It is crucial for students to develop good study habits.",
+      "meaning": "关键的，至关重要的",
+      "phonetic": "/ˈkruːʃl/",
+      "pos": "adj.",
+      "word": "crucial"
+    },
+    {
+      "example": "We should protect traditional culture and pass it on.",
+      "meaning": "文化",
+      "phonetic": "/ˈkʌltʃər/",
+      "pos": "n.",
+      "word": "culture"
+    },
+    {
+      "example": "Making a wise decision requires careful thought and information.",
+      "meaning": "决定",
+      "phonetic": "/dɪˈsɪʒn/",
+      "pos": "n.",
+      "word": "decision"
+    },
+    {
+      "example": "The results demonstrate the value of teamwork in learning.",
+      "meaning": "表明，证明",
+      "phonetic": "/ˈdemənstreɪt/",
+      "pos": "v.",
+      "word": "demonstrate"
+    },
+    {
+      "example": "Despite many difficulties, he never gave up his dream.",
+      "meaning": "尽管",
+      "phonetic": "/dɪˈspaɪt/",
+      "pos": "prep.",
+      "word": "despite"
+    },
+    {
+      "example": "Schools should help students develop their interests and talents.",
+      "meaning": "发展，培养",
+      "phonetic": "/dɪˈveləp/",
+      "pos": "v.",
+      "word": "develop"
+    },
+    {
+      "example": "Many teenagers face the dilemma of choosing a future career.",
+      "meaning": "困境，两难",
+      "phonetic": "/dɪˈlemə/",
+      "pos": "n.",
+      "word": "dilemma"
+    },
+    {
+      "example": "Our society needs diverse talents for its future development.",
+      "meaning": "多样的",
+      "phonetic": "/daɪˈvɝːs/",
+      "pos": "adj.",
+      "word": "diverse"
+    },
+    {
+      "example": "An effective method can greatly improve our learning efficiency.",
+      "meaning": "有效的",
+      "phonetic": "/ɪˈfektɪv/",
+      "pos": "adj.",
+      "word": "effective"
+    },
+    {
+      "example": "Efficient use of time is the key to success.",
+      "meaning": "高效的",
+      "phonetic": "/ɪˈfɪʃnt/",
+      "pos": "adj.",
+      "word": "efficient"
+    },
+    {
+      "example": "Teachers often emphasize the importance of reading widely.",
+      "meaning": "强调",
+      "phonetic": "/ˈemfəsaɪz/",
+      "pos": "v.",
+      "word": "emphasize"
+    },
+    {
+      "example": "Parents should encourage children to try new things bravely.",
+      "meaning": "鼓励",
+      "phonetic": "/ɪnˈkʌrɪdʒ/",
+      "pos": "v.",
+      "word": "encourage"
+    },
+    {
+      "example": "Protecting the environment is our common responsibility.",
+      "meaning": "环境",
+      "phonetic": "/ɪnˈvaɪrənmənt/",
+      "pos": "n.",
+      "word": "environment"
+    },
+    {
+      "example": "Honesty is essential in building trust between people.",
+      "meaning": "必要的，本质的",
+      "phonetic": "/ɪˈsenʃl/",
+      "pos": "adj.",
+      "word": "essential"
+    },
+    {
+      "example": "We should establish good habits from a young age.",
+      "meaning": "建立",
+      "phonetic": "/ɪˈstæblɪʃ/",
+      "pos": "v.",
+      "word": "establish"
+    },
+    {
+      "example": "It is difficult to estimate the cost of the project now.",
+      "meaning": "估计",
+      "phonetic": "/ˈestɪmeɪt/",
+      "pos": "v.",
+      "word": "estimate"
+    },
+    {
+      "example": "We should evaluate our progress regularly to improve ourselves.",
+      "meaning": "评估，评价",
+      "phonetic": "/ɪˈvæljueɪt/",
+      "pos": "v.",
+      "word": "evaluate"
+    },
+    {
+      "example": "With great effort, he eventually achieved his goal.",
+      "meaning": "最终",
+      "phonetic": "/ɪˈventʃuəli/",
+      "pos": "adv.",
+      "word": "eventually"
+    },
+    {
+      "example": "There is strong evidence that exercise improves our memory.",
+      "meaning": "证据",
+      "phonetic": "/ˈevɪdəns/",
+      "pos": "n.",
+      "word": "evidence"
+    },
+    {
+      "example": "Reading widely can expand our knowledge and broaden our minds.",
+      "meaning": "扩大，扩展",
+      "phonetic": "/ɪkˈspænd/",
+      "pos": "v.",
+      "word": "expand"
+    },
+    {
+      "example": "Young people should explore the world with curiosity and courage.",
+      "meaning": "探索",
+      "phonetic": "/ɪkˈsplɔːr/",
+      "pos": "v.",
+      "word": "explore"
+    },
+    {
+      "example": "We need extensive reading to improve our English writing skills.",
+      "meaning": "广泛的",
+      "phonetic": "/ɪkˈstensɪv/",
+      "pos": "adj.",
+      "word": "extensive"
+    },
+    {
+      "example": "Family is an important factor in a child's growth.",
+      "meaning": "因素",
+      "phonetic": "/ˈfæktər/",
+      "pos": "n.",
+      "word": "factor"
+    },
+    {
+      "example": "Honesty is a fundamental value in our society.",
+      "meaning": "基本的，根本的",
+      "phonetic": "/ˌfʌndəˈmentl/",
+      "pos": "adj.",
+      "word": "fundamental"
+    },
+    {
+      "example": "We should save water; furthermore, we should save electricity.",
+      "meaning": "此外，而且",
+      "phonetic": "/ˈfɝːðərmɔːr/",
+      "pos": "adv.",
+      "word": "furthermore"
+    },
+    {
+      "example": "Reading can generate new ideas and inspire our thinking.",
+      "meaning": "产生，引起",
+      "phonetic": "/ˈdʒenəreɪt/",
+      "pos": "v.",
+      "word": "generate"
+    },
+    {
+      "example": "The government should take measures to protect the environment.",
+      "meaning": "政府",
+      "phonetic": "/ˈɡʌvərnmənt/",
+      "pos": "n.",
+      "word": "government"
+    },
+    {
+      "example": "Our city is gradually becoming greener and more beautiful.",
+      "meaning": "逐渐地",
+      "phonetic": "/ˈɡrædʒuəli/",
+      "pos": "adv.",
+      "word": "gradually"
+    },
+    {
+      "example": "Good habits can guarantee better results in our studies.",
+      "meaning": "保证",
+      "phonetic": "/ˌɡærənˈtiː/",
+      "pos": "v.",
+      "word": "guarantee"
+    },
+    {
+      "example": "We should build a harmonious relationship with nature.",
+      "meaning": "和谐的",
+      "phonetic": "/hɑːˈrmoʊniəs/",
+      "pos": "adj.",
+      "word": "harmonious"
+    },
+    {
+      "example": "The task is difficult; however, we will not give up.",
+      "meaning": "然而",
+      "phonetic": "/haʊˈevər/",
+      "pos": "adv.",
+      "word": "however"
+    },
+    {
+      "example": "This example can illustrate the importance of teamwork clearly.",
+      "meaning": "说明，阐明",
+      "phonetic": "/ˈɪləstreɪt/",
+      "pos": "v.",
+      "word": "illustrate"
+    },
+    {
+      "example": "Social media has a great impact on teenagers' daily life.",
+      "meaning": "影响",
+      "phonetic": "/ˈɪmpækt/",
+      "pos": "n.",
+      "word": "impact"
+    },
+    {
+      "example": "Schools should implement measures to reduce students' pressure.",
+      "meaning": "实施，执行",
+      "phonetic": "/ˈɪmplɪment/",
+      "pos": "v.",
+      "word": "implement"
+    },
+    {
+      "example": "We all know the importance of protecting our eyesight.",
+      "meaning": "重要性",
+      "phonetic": "/ɪmˈpɔːrtns/",
+      "pos": "n.",
+      "word": "importance"
+    },
+    {
+      "example": "We should improve our ability to solve problems independently.",
+      "meaning": "提高，改善",
+      "phonetic": "/ɪmˈpruːv/",
+      "pos": "v.",
+      "word": "improve"
+    },
+    {
+      "example": "More and more people are increasingly aware of health.",
+      "meaning": "日益，越来越多地",
+      "phonetic": "/ɪnˈkriːsɪŋli/",
+      "pos": "adv.",
+      "word": "increasingly"
+    },
+    {
+      "example": "Water is indispensable to all living things on earth.",
+      "meaning": "不可缺少的",
+      "phonetic": "/ˌɪndɪˈspensəbl/",
+      "pos": "adj.",
+      "word": "indispensable"
+    },
+    {
+      "example": "Each individual should take responsibility for the environment.",
+      "meaning": "个人的，个别的",
+      "phonetic": "/ˌɪndɪˈvɪdʒuəl/",
+      "pos": "adj.",
+      "word": "individual"
+    },
+    {
+      "example": "It is inevitable that science will change our life greatly.",
+      "meaning": "不可避免的",
+      "phonetic": "/ɪnˈevɪtəbl/",
+      "pos": "adj.",
+      "word": "inevitable"
+    },
+    {
+      "example": "Parents' words can influence children's behaviour deeply.",
+      "meaning": "影响",
+      "phonetic": "/ˈɪnfluəns/",
+      "pos": "v.",
+      "word": "influence"
+    },
+    {
+      "example": "We need innovative ideas to solve old problems in new ways.",
+      "meaning": "创新的",
+      "phonetic": "/ˈɪnəveɪtɪv/",
+      "pos": "adj.",
+      "word": "innovative"
+    },
+    {
+      "example": "Great teachers inspire students to love learning and life.",
+      "meaning": "激励，鼓舞",
+      "phonetic": "/ɪnˈspaɪər/",
+      "pos": "v.",
+      "word": "inspire"
+    },
+    {
+      "example": "We should walk to school instead of taking a car.",
+      "meaning": "代替，反而",
+      "phonetic": "/ɪnˈsted/",
+      "pos": "adv.",
+      "word": "instead"
+    },
+    {
+      "example": "Scientists investigate the causes of air pollution carefully.",
+      "meaning": "调查，研究",
+      "phonetic": "/ɪnˈvestɪɡeɪt/",
+      "pos": "v.",
+      "word": "investigate"
+    },
+    {
+      "example": "Everyone should be treated with justice and respect.",
+      "meaning": "公正，正义",
+      "phonetic": "/ˈdʒʌstɪs/",
+      "pos": "n.",
+      "word": "justice"
+    },
+    {
+      "example": "Knowledge changes our life and opens the door to success.",
+      "meaning": "知识",
+      "phonetic": "/ˈnɑlɪdʒ/",
+      "pos": "n.",
+      "word": "knowledge"
+    },
+    {
+      "example": "It is likely that more people will work from home.",
+      "meaning": "很可能的",
+      "phonetic": "/ˈlaɪkli/",
+      "pos": "adj.",
+      "word": "likely"
+    },
+    {
+      "example": "We should maintain a healthy lifestyle every day.",
+      "meaning": "保持，维持",
+      "phonetic": "/meɪnˈteɪn/",
+      "pos": "v.",
+      "word": "maintain"
+    },
+    {
+      "example": "We should study hard; meanwhile, we should keep healthy.",
+      "meaning": "同时",
+      "phonetic": "/ˈmiːnwaɪl/",
+      "pos": "adv.",
+      "word": "meanwhile"
+    },
+    {
+      "example": "The school will take measures to improve students' health.",
+      "meaning": "措施",
+      "phonetic": "/ˈmeʒər/",
+      "pos": "n.",
+      "word": "measure"
+    },
+    {
+      "example": "Reading is useful; moreover, it brings us great joy.",
+      "meaning": "而且，此外",
+      "phonetic": "/mɔːˈroʊvər/",
+      "pos": "adv.",
+      "word": "moreover"
+    },
+    {
+      "example": "Good examples can motivate students to work harder.",
+      "meaning": "激励，激发",
+      "phonetic": "/ˈmoʊtɪveɪt/",
+      "pos": "v.",
+      "word": "motivate"
+    },
+    {
+      "example": "It is necessary for us to learn English well.",
+      "meaning": "必要的",
+      "phonetic": "/ˈnesəseri/",
+      "pos": "adj.",
+      "word": "necessary"
+    },
+    {
+      "example": "The weather was bad; nevertheless, we finished the trip happily.",
+      "meaning": "然而，尽管如此",
+      "phonetic": "/ˌnevərðəˈles/",
+      "pos": "adv.",
+      "word": "nevertheless"
+    },
+    {
+      "example": "Numerous students take part in volunteer activities every year.",
+      "meaning": "众多的",
+      "phonetic": "/ˈnjuːmərəs/",
+      "pos": "adj.",
+      "word": "numerous"
+    },
+    {
+      "example": "We should take an objective view of this new technology.",
+      "meaning": "客观的",
+      "phonetic": "/əbˈdʒektɪv/",
+      "pos": "adj.",
+      "word": "objective"
+    },
+    {
+      "example": "It is obvious that reading helps us learn more.",
+      "meaning": "明显的",
+      "phonetic": "/ˈɑbviəs/",
+      "pos": "adj.",
+      "word": "obvious"
+    },
+    {
+      "example": "Travel gives us a great opportunity to learn about culture.",
+      "meaning": "机会",
+      "phonetic": "/ˌɑpərˈtjuːnəti/",
+      "pos": "n.",
+      "word": "opportunity"
+    },
+    {
+      "example": "Students should have the option to choose their favourite courses.",
+      "meaning": "选择",
+      "phonetic": "/ˈɑpʃn/",
+      "pos": "n.",
+      "word": "option"
+    },
+    {
+      "example": "We need original ideas to make our writing more interesting.",
+      "meaning": "新颖的，独创的",
+      "phonetic": "/əˈrɪdʒɪnl/",
+      "pos": "adj.",
+      "word": "original"
+    },
+    {
+      "example": "Students should actively participate in class discussions.",
+      "meaning": "参加，参与",
+      "phonetic": "/pɑːˈrtɪsɪpeɪt/",
+      "pos": "v.",
+      "word": "participate"
+    },
+    {
+      "example": "Exercise is particularly important for teenagers' health.",
+      "meaning": "特别地",
+      "phonetic": "/pərˈtɪkjələrli/",
+      "pos": "adv.",
+      "word": "particularly"
+    },
+    {
+      "example": "We should look at the problem from a different perspective.",
+      "meaning": "观点，视角",
+      "phonetic": "/pərˈspektɪv/",
+      "pos": "n.",
+      "word": "perspective"
+    },
+    {
+      "example": "This social phenomenon deserves our serious attention.",
+      "meaning": "现象",
+      "phonetic": "/fɪˈnɑmɪnən/",
+      "pos": "n.",
+      "word": "phenomenon"
+    },
+    {
+      "example": "The population of our city is growing every year.",
+      "meaning": "人口",
+      "phonetic": "/ˌpɑpjuˈleɪʃn/",
+      "pos": "n.",
+      "word": "population"
+    },
+    {
+      "example": "We should keep a positive attitude towards difficulties.",
+      "meaning": "积极的",
+      "phonetic": "/ˈpɑzətɪv/",
+      "pos": "adj.",
+      "word": "positive"
+    },
+    {
+      "example": "Young people have great potential for future development.",
+      "meaning": "潜力",
+      "phonetic": "/pəˈtenʃl/",
+      "pos": "n.",
+      "word": "potential"
+    },
+    {
+      "example": "We should learn practical skills for our future life.",
+      "meaning": "实用的",
+      "phonetic": "/ˈpræktɪkl/",
+      "pos": "adj.",
+      "word": "practical"
+    },
+    {
+      "example": "We must preserve our traditional culture for future generations.",
+      "meaning": "保护，保存",
+      "phonetic": "/prɪˈzɝːv/",
+      "pos": "v.",
+      "word": "preserve"
+    },
+    {
+      "example": "Regular exercise can prevent many health problems.",
+      "meaning": "预防，防止",
+      "phonetic": "/prɪˈvent/",
+      "pos": "v.",
+      "word": "prevent"
+    },
+    {
+      "example": "Honesty is an important principle in our daily life.",
+      "meaning": "原则",
+      "phonetic": "/ˈprɪnsəpl/",
+      "pos": "n.",
+      "word": "principle"
+    },
+    {
+      "example": "Safety should be our first priority in school life.",
+      "meaning": "优先事项",
+      "phonetic": "/praɪˈɑrəti/",
+      "pos": "n.",
+      "word": "priority"
+    },
+    {
+      "example": "Reading can promote our understanding of the world.",
+      "meaning": "促进，推动",
+      "phonetic": "/prəˈmoʊt/",
+      "pos": "v.",
+      "word": "promote"
+    },
+    {
+      "example": "Libraries provide a quiet place for students to study.",
+      "meaning": "提供",
+      "phonetic": "/prəˈvaɪd/",
+      "pos": "v.",
+      "word": "provide"
+    },
+    {
+      "example": "Public libraries play an important role in our life.",
+      "meaning": "公共的",
+      "phonetic": "/ˈpʌblɪk/",
+      "pos": "adj.",
+      "word": "public"
+    },
+    {
+      "example": "The purpose of education is to help students grow.",
+      "meaning": "目的",
+      "phonetic": "/ˈpɝːpəs/",
+      "pos": "n.",
+      "word": "purpose"
+    },
+    {
+      "example": "We should pay attention to the quality of our life.",
+      "meaning": "质量",
+      "phonetic": "/ˈkwɑləti/",
+      "pos": "n.",
+      "word": "quality"
+    },
+    {
+      "example": "We should raise public awareness of saving water.",
+      "meaning": "提高，引起",
+      "phonetic": "/reɪz/",
+      "pos": "v.",
+      "word": "raise"
+    },
+    {
+      "example": "Technology is developing rapidly in our country.",
+      "meaning": "迅速地",
+      "phonetic": "/ˈræpɪdli/",
+      "pos": "adv.",
+      "word": "rapidly"
+    },
+    {
+      "example": "I would rather read books than watch television.",
+      "meaning": "宁愿",
+      "phonetic": "/ˈræðər/",
+      "pos": "adv.",
+      "word": "rather"
+    },
+    {
+      "example": "It is reasonable for students to have enough sleep.",
+      "meaning": "合理的",
+      "phonetic": "/ˈriːznəbl/",
+      "pos": "adj.",
+      "word": "reasonable"
+    },
+    {
+      "example": "We should recognize the value of traditional culture.",
+      "meaning": "认识到，认出",
+      "phonetic": "/ˈrekəɡnaɪz/",
+      "pos": "v.",
+      "word": "recognize"
+    },
+    {
+      "example": "I recommend this book to all students who love reading.",
+      "meaning": "推荐",
+      "phonetic": "/ˌrekəˈmend/",
+      "pos": "v.",
+      "word": "recommend"
+    },
+    {
+      "example": "We should reduce waste to protect our environment.",
+      "meaning": "减少",
+      "phonetic": "/rɪˈdjuːs/",
+      "pos": "v.",
+      "word": "reduce"
+    },
+    {
+      "example": "Our actions reflect our values and attitudes.",
+      "meaning": "反映",
+      "phonetic": "/rɪˈflekt/",
+      "pos": "v.",
+      "word": "reflect"
+    },
+    {
+      "example": "We should keep learning regardless of our age.",
+      "meaning": "不管，不论",
+      "phonetic": "/rɪˈɡɑːrdləs/",
+      "pos": "adv.",
+      "word": "regardless"
+    },
+    {
+      "example": "This book is highly relevant to our daily life.",
+      "meaning": "相关的",
+      "phonetic": "/ˈreləvənt/",
+      "pos": "adj.",
+      "word": "relevant"
+    },
+    {
+      "example": "A reliable friend always keeps his promise.",
+      "meaning": "可靠的",
+      "phonetic": "/rɪˈlaɪəbl/",
+      "pos": "adj.",
+      "word": "reliable"
+    },
+    {
+      "example": "She has made remarkable progress in English this term.",
+      "meaning": "显著的，非凡的",
+      "phonetic": "/rɪˈmɑːrkəbl/",
+      "pos": "adj.",
+      "word": "remarkable"
+    },
+    {
+      "example": "Learning a language requires patience and hard work.",
+      "meaning": "需要",
+      "phonetic": "/rɪˈkwaɪər/",
+      "pos": "v.",
+      "word": "require"
+    },
+    {
+      "example": "We should be responsible for our own choices.",
+      "meaning": "负责的",
+      "phonetic": "/rɪˈspɑnsəbl/",
+      "pos": "adj.",
+      "word": "responsible"
+    },
+    {
+      "example": "Hard work often results in success and happiness.",
+      "meaning": "结果",
+      "phonetic": "/rɪˈzʌlt/",
+      "pos": "n.",
+      "word": "result"
+    },
+    {
+      "example": "Good grades cannot satisfy our need for real knowledge.",
+      "meaning": "满足",
+      "phonetic": "/ˈsætɪsfaɪ/",
+      "pos": "v.",
+      "word": "satisfy"
+    },
+    {
+      "example": "It is significant to protect the environment.",
+      "meaning": "重要的，显著的",
+      "phonetic": "/sɪɡˈnɪfɪkənt/",
+      "pos": "adj.",
+      "word": "significant"
+    },
+    {
+      "example": "Similarly, we should protect animals in nature.",
+      "meaning": "类似地",
+      "phonetic": "/ˈsɪmɪlərli/",
+      "pos": "adv.",
+      "word": "similarly"
+    },
+    {
+      "example": "In this situation, we should stay calm and think carefully.",
+      "meaning": "情况，局面",
+      "phonetic": "/ˌsɪtʃuˈeɪʃn/",
+      "pos": "n.",
+      "word": "situation"
+    },
+    {
+      "example": "Our society needs more kind and honest people.",
+      "meaning": "社会",
+      "phonetic": "/səˈsaɪəti/",
+      "pos": "n.",
+      "word": "society"
+    },
+    {
+      "example": "We should find a solution to this serious problem.",
+      "meaning": "解决办法",
+      "phonetic": "/səˈluːʃn/",
+      "pos": "n.",
+      "word": "solution"
+    },
+    {
+      "example": "We need a good strategy to improve our English.",
+      "meaning": "策略",
+      "phonetic": "/ˈstrætədʒi/",
+      "pos": "n.",
+      "word": "strategy"
+    },
+    {
+      "example": "Teamwork can strengthen our friendship and confidence.",
+      "meaning": "加强",
+      "phonetic": "/ˈstreŋθn/",
+      "pos": "v.",
+      "word": "strengthen"
+    },
+    {
+      "example": "Only by working hard can we succeed in life.",
+      "meaning": "成功",
+      "phonetic": "/səkˈsiːd/",
+      "pos": "v.",
+      "word": "succeed"
+    },
+    {
+      "example": "We have sufficient time to finish the task well.",
+      "meaning": "足够的，充足的",
+      "phonetic": "/səˈfɪʃnt/",
+      "pos": "adj.",
+      "word": "sufficient"
+    },
+    {
+      "example": "Parents should support their children in pursuing dreams.",
+      "meaning": "支持",
+      "phonetic": "/səˈpɔːrt/",
+      "pos": "v.",
+      "word": "support"
+    },
+    {
+      "example": "We should develop sustainable ways to use natural resources.",
+      "meaning": "可持续的",
+      "phonetic": "/səˈsteɪnəbl/",
+      "pos": "adj.",
+      "word": "sustainable"
+    },
+    {
+      "example": "He was ill; therefore, he did not go to school.",
+      "meaning": "因此",
+      "phonetic": "/ˈðerfɔːr/",
+      "pos": "adv.",
+      "word": "therefore"
+    },
+    {
+      "example": "We need a thorough understanding of the problem first.",
+      "meaning": "彻底的，深入的",
+      "phonetic": "/ˈθʌrə/",
+      "pos": "adj.",
+      "word": "thorough"
+    },
+    {
+      "example": "We should respect every tradition of different cultures.",
+      "meaning": "传统",
+      "phonetic": "/trəˈdɪʃn/",
+      "pos": "n.",
+      "word": "tradition"
+    },
+    {
+      "example": "Education can transform our life and our future.",
+      "meaning": "改变，转变",
+      "phonetic": "/trænsˈfɔːrm/",
+      "pos": "v.",
+      "word": "transform"
+    },
+    {
+      "example": "The project has made tremendous progress in recent years.",
+      "meaning": "巨大的",
+      "phonetic": "/trɪˈmendəs/",
+      "pos": "adj.",
+      "word": "tremendous"
+    },
+    {
+      "example": "Ultimately, hard work will lead us to success.",
+      "meaning": "最终",
+      "phonetic": "/ˈʌltɪmətli/",
+      "pos": "adv.",
+      "word": "ultimately"
+    },
+    {
+      "example": "We should understand others before judging them.",
+      "meaning": "理解",
+      "phonetic": "/ˌʌndərˈstænd/",
+      "pos": "v.",
+      "word": "understand"
+    },
+    {
+      "example": "Each person has a unique talent waiting to be discovered.",
+      "meaning": "独特的",
+      "phonetic": "/juːˈniːk/",
+      "pos": "adj.",
+      "word": "unique"
+    },
+    {
+      "example": "Education is a universal right for every child.",
+      "meaning": "普遍的，全世界的",
+      "phonetic": "/ˌjuːnɪˈvɝːsl/",
+      "pos": "adj.",
+      "word": "universal"
+    },
+    {
+      "example": "Reading is a valuable habit for every student.",
+      "meaning": "有价值的",
+      "phonetic": "/ˈvæljuəbl/",
+      "pos": "adj.",
+      "word": "valuable"
+    },
+    {
+      "example": "We can learn various skills from different activities.",
+      "meaning": "各种各样的",
+      "phonetic": "/ˈveriəs/",
+      "pos": "adj.",
+      "word": "various"
+    },
+    {
+      "example": "The vast majority of students support the new rule.",
+      "meaning": "巨大的，广阔的",
+      "phonetic": "/væst/",
+      "pos": "adj.",
+      "word": "vast"
+    },
+    {
+      "example": "From my viewpoint, health is more important than wealth.",
+      "meaning": "观点，看法",
+      "phonetic": "/ˈvjuːpɔɪnt/",
+      "pos": "n.",
+      "word": "viewpoint"
+    },
+    {
+      "example": "Many students volunteer to help old people every weekend.",
+      "meaning": "自愿做，志愿服务",
+      "phonetic": "/ˌvɑlənˈtɪr/",
+      "pos": "v.",
+      "word": "volunteer"
+    },
+    {
+      "example": "Mobile phones are widespread among teenagers today.",
+      "meaning": "普遍的，广泛的",
+      "phonetic": "/ˈwaɪdspred/",
+      "pos": "adj.",
+      "word": "widespread"
+    },
+    {
+      "example": "We are willing to help those in need anytime.",
+      "meaning": "愿意的，乐意的",
+      "phonetic": "/ˈwɪlɪŋ/",
+      "pos": "adj.",
+      "word": "willing"
+    }
+  ]
+}
