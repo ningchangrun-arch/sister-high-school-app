@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "1.1.16",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.16/UP-v1.1.16.apk",
-  "changelog": "英语发音：单词本和单元单词点喇叭听单词，录音全部换成美式发音，音标也改成美式；英语知识点排版：词汇点逐条显示，带圈数字分行"
+  "versionCode": 31,
+  "versionName": "1.1.17",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.17/UP-v1.1.17.apk",
+  "changelog": "进度同步改成 GitHub：不用再注册 LeanCloud；设置 → 进度同步（GitHub）填仓库和令牌，两台设备填同一个同步码就能同步"
 }
