@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.1.18",
-  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.18/UP-v1.1.18.apk",
-  "changelog": "单词本喇叭换成真正的喇叭图标；知识目录点节直接出整节知识点，一页往下看，间距改紧凑，不再有点按钮"
+  "versionCode": 33,
+  "versionName": "1.1.19",
+  "apkUrl": "https://github.com/ningchangrun-arch/sister-high-school-app/releases/download/v1.1.19/UP-v1.1.19.apk",
+  "changelog": "更新、内容刷新、同步全部改走 Gitee，国内网也能更新和同步；单词本喇叭图标、知识目录点节直出整节内容"
 }
